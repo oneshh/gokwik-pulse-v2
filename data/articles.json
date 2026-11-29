@@ -1,4 +1,25 @@
 {
+ "9d31a3a3a2cfb2a8": {
+  "id": "9d31a3a3a2cfb2a8",
+  "title": "D2C spending rises 63% during the first 12 hours of Black Friday to Cyber Monday sale",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ3VVeFliVE5Qcm1sWVBNSHhVNGhUSVU5alRhT2MyZnlNWnlhR0dNTHZOUVJUUkFLdXRza29iM0hzbXlVZEtiRWdWcUFQSVhBQzZGWExfNWJwbnp2dFp4ekJxaC1YSWhZeHlGTHJQOEJkOXYyS2ljVld4T2hrTXhveldXSkZrU0lZOEc4QWpEcWZqMHZhVjdhY0pYNklRQVRQRV9MVGJnZ3BVdDFFSkxQeFJ2U2JvNW9BMGZpOHVzWk5qbU94Vzl3QlpFZlpPUmxFb3h4aGZhQ3dPLWtkdWFPcFZnYjZjWXQ3U3lLTmFB0gHzAUFVX3lxTE90VHAxazUza0NiNVBVZ3BYY3M0Y1dZdktWaUd1VmlJRFFMNmliUlRCZVdPX2EzbXZ3Q25xZjBCX1Jqcm9Yb25nd0hFZFRKcWloRUVwTW5pbXRRV3hzc0pUZ3h6eHZSS2NYOEhGT2h3b0Z3dmVSbTNwQjNteDhjb0luaTBwN2JueEtDWnBLUlR6MXJzaVRYRU1yRmo3am1JUnVpZ1NyX3J0Q0N1OW56bzBZS0FKSEs0aFJfa0lKekctSDc0UW5NWWZiLVhUeE1yZnlzaTEyZlhqOGxRMnlNRzlGZm1qc3QweVJUcEJJaDRJM1RFbw?oc=5",
+  "publisher": "ET BrandEquity",
+  "published": "2026-11-27T13:29:50+00:00",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "ET BrandEquity"
+  ],
+  "relevance": {
+   "gokwik": "mention"
+  }
+ },
  "03d5cc84ca63f6f3": {
   "id": "03d5cc84ca63f6f3",
   "title": "Non-metro shoppers drive 63% surge in early Black Friday spending: GoKwik",
@@ -200,7 +221,7 @@
   "publisher": "SheThePeople",
   "published": "2026-11-23T01:05:00+00:00",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -786,7 +807,7 @@
   "publisher": "BusinessLine",
   "published": "2026-09-26T07:00:00+00:00",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -828,7 +849,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-09-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -849,7 +870,7 @@
   "publisher": "Social Samosa",
   "published": "2026-09-24T07:00:00+00:00",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -870,7 +891,7 @@
   "publisher": "IMPACT Magazine",
   "published": "2026-09-11T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -912,7 +933,7 @@
   "publisher": "MediaBrief",
   "published": "2026-09-03T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1038,7 +1059,7 @@
   "publisher": "IBS Intelligence",
   "published": "2026-07-29T07:00:00+00:00",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1164,7 +1185,7 @@
   "publisher": "YourStory.com",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1206,7 +1227,7 @@
   "publisher": "Inc42",
   "published": "2026-07-18T19:55:52+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1313,7 +1334,7 @@
   "publisher": "Indian Startup Times",
   "published": "2026-07-08T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1334,7 +1355,7 @@
   "publisher": "Adgully",
   "published": "2026-07-08T07:00:00+00:00",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1420,7 +1441,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2026-06-18T07:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1441,7 +1462,7 @@
   "publisher": "Fortune India",
   "published": "2026-06-18T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1453,6 +1474,27 @@
   ],
   "relevance": {
    "gokwik": "headline"
+  }
+ },
+ "75e50fc86275201e": {
+  "id": "75e50fc86275201e",
+  "title": "Data shows 83% of festive Whatsapp orders came from first-time buyers",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQalRYVEFjUFFVb2lTZUlsQTVDUUlNb3JpWTJ6ZGZYYWZJeTl0a0NuYXowVGJlTWlzQnpUOHR3c3A0dW5PS0ZLbTJyMjIzYlZRS0ZhaEdLSEhsR1E0WnZzMlRPNUZXTmNQaHRYdWY2aWdXRUdsSFBDVzMxb0RHY1ZYOUNSN3hhUWpaSVJSckw4NHgwSUEzR1JldExfcERuc3hIOHVyOGhfQUFZN3ExVzZN?oc=5",
+  "publisher": "Adgully",
+  "published": "2026-06-18T07:00:00+00:00",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Adgully"
+  ],
+  "relevance": {
+   "gokwik": "mention"
   }
  },
  "263147f6d0417376": {
@@ -1567,7 +1609,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-06-04T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1588,7 +1630,7 @@
   "publisher": "MediaBrief",
   "published": "2026-06-03T14:06:30+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1672,7 +1714,7 @@
   "publisher": "afaqs!",
   "published": "2026-06-03T07:00:00+00:00",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -1694,7 +1736,7 @@
   "publisher": "MediaBrief",
   "published": "2026-05-08T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -2333,7 +2375,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-04-15T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -2503,7 +2545,7 @@
   "publisher": "Social Samosa",
   "published": "2026-03-09T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -2566,7 +2608,7 @@
   "publisher": "MediaNews4U",
   "published": "2025-12-30T08:00:00+00:00",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -2651,7 +2693,7 @@
   "publisher": "IMPACT Magazine",
   "published": "2025-12-11T08:00:00+00:00",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -2672,7 +2714,7 @@
   "publisher": "Exchange4Media",
   "published": "2025-12-11T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -2735,7 +2777,7 @@
   "publisher": "MediaNews4U",
   "published": "2025-11-10T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -2840,7 +2882,7 @@
   "publisher": "Indian Startup Times",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -3307,7 +3349,7 @@
   "publisher": "CXO Digitalpulse",
   "published": "2025-08-18T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -3553,6 +3595,27 @@
    "simpl": "mention"
   }
  },
+ "0fca44fca9e0404a": {
+  "id": "0fca44fca9e0404a",
+  "title": "BNPL firm Simpl under ED lens for Rs 913 Cr FDI violations",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWo3eWVnYUllcWlZaE5RTXRfZlp1bTlFQnFGQ0hraDl3Ymp5bmhyUU1tZTkxRjZZZ3dNcTFkQ2xOODVtNVNGZEdsdjhHakZhdXdaVHN1aTN2MktkZDVKelJ6eTR1bGJjY1ZEYlNuaTlaZy01d2o0ZWhpdlJHaHhRa2pDcWM4VXFodXpDbldjYWtiU0pWb2Yw0gGXAUFVX3lxTE5hajd5ZWdhSWVxaVloTlFNdF9mWnVtOUVCcUZDSGtoOXdianluaHJRTW1lOTFGNllnd01xMWRDbE44NW01U0ZkR2x2OEdqRmF1d1pUc3VpM3YyS2RkNUp6Unp5NHVsYmNjVkRiU25pOVpnLTV3ajRlaGl2UkdoeFFrakNxYzhVcWh1ekNuV2Nha2JTSlZvZjA?oc=5",
+  "publisher": "Entrackr",
+  "published": "2025-07-24T07:00:00+00:00",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Entrackr"
+  ],
+  "relevance": {
+   "simpl": "headline"
+  }
+ },
  "5b2fc825ebe57c72": {
   "id": "5b2fc825ebe57c72",
   "title": "ED files plaint against fintech firm SIMPL for FDI policy violation",
@@ -3728,7 +3791,7 @@
   "publisher": "VCCircle",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -3812,7 +3875,7 @@
   "publisher": "Entrackr",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -3854,7 +3917,7 @@
   "publisher": "CXO Digitalpulse",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -3952,6 +4015,27 @@
    "gokwik": "headline"
   }
  },
+ "560f26b3c4adc8fe": {
+  "id": "560f26b3c4adc8fe",
+  "title": "GoKwik Boosts Leadership Team With New Product Executive",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnJudzF4NGlBb20zVTFscWRXNlJSaVI5WmNRQ0lPdnNSbW1WcjMxalkwdmgxbkloQmw0THFIOVFHSjhpVWRIQ0NsQ0RZbXVNWHJ6X0gyc3RXdkdQS0c5QkptazJUZDdIeWNkLS1EM2YzeGsxLVVfRjk2V1NpWVhVVExZLXdiU0E?oc=5",
+  "publisher": "Inc42",
+  "published": "2024-11-13T08:00:00+00:00",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Inc42"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "a2e614914d7a4396": {
   "id": "a2e614914d7a4396",
   "title": "Ensuring frictionless payments shoppers can bank on",
@@ -3980,7 +4064,7 @@
   "publisher": "YourStory.com",
   "published": "2024-09-10T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -4001,7 +4085,7 @@
   "publisher": "The Financial Express",
   "published": "2024-09-10T03:39:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -4043,7 +4127,7 @@
   "publisher": "Inc42",
   "published": "2024-07-30T18:32:09+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -4106,7 +4190,7 @@
   "publisher": "MediaNews4U",
   "published": "2024-07-09T07:00:00+00:00",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -4427,7 +4511,7 @@
   "publisher": "BW Disrupt",
   "published": "2024-05-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -4532,7 +4616,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2024-04-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-29",
   "companies": [
    "simpl"
   ],
@@ -4748,7 +4832,7 @@
   "publisher": "Forbes India",
   "published": "2024-02-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -4938,7 +5022,7 @@
   "publisher": "BW Marketing World",
   "published": "2023-11-29T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -4959,7 +5043,7 @@
   "publisher": "The Times of India",
   "published": "2023-11-14T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -5169,7 +5253,7 @@
   "publisher": "afaqs!",
   "published": "2023-07-25T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -5359,7 +5443,7 @@
   "publisher": "Forbes India",
   "published": "2022-11-29T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -5506,7 +5590,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-09-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],
@@ -6103,7 +6187,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-04-11T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "companies": [
    "gokwik"
   ],

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:51:11+00:00",
+ "generated_at": "2026-11-29T10:48:24+00:00",
  "today": "2026-11-29",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,44 +33,44 @@
   }
  ],
  "totals": {
-  "articles": 330,
+  "articles": 334,
   "by_company": {
-   "gokwik": 148,
+   "gokwik": 151,
    "shopflo": 49,
-   "simpl": 120,
+   "simpl": 121,
    "razorpay_magic": 16
   },
   "by_company_headline": {
-   "gokwik": 131,
+   "gokwik": 132,
    "shopflo": 46,
-   "simpl": 107,
+   "simpl": 108,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 44.4,
-   "shopflo": 14.7,
-   "simpl": 36.0,
-   "razorpay_magic": 4.8
+   "gokwik": 44.8,
+   "shopflo": 14.5,
+   "simpl": 35.9,
+   "razorpay_magic": 4.7
   },
-  "added_today": 1,
-  "last_30_days": 30
+  "added_today": 5,
+  "last_30_days": 31
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-07",
   "counts": {
-   "gokwik": 33,
+   "gokwik": 34,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 6
   },
   "shares": {
-   "gokwik": 78.6,
-   "shopflo": 4.8,
-   "simpl": 2.4,
-   "razorpay_magic": 14.3
+   "gokwik": 79.1,
+   "shopflo": 4.7,
+   "simpl": 2.3,
+   "razorpay_magic": 14.0
   },
-  "total": 42
+  "total": 43
  },
  "window_headline": {
   "weeks": 12,
@@ -458,7 +458,7 @@
    "label": "23 Nov",
    "is_current": true,
    "counts": {
-    "gokwik": 10,
+    "gokwik": 11,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -469,7 +469,7 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 10,
+   "total": 11,
    "headline": {
     "counts": {
      "gokwik": 8,
@@ -761,12 +761,12 @@
   {
    "date": "2026-11-27",
    "counts": {
-    "gokwik": 4,
+    "gokwik": 5,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 4
+   "total": 5
   },
   {
    "date": "2026-11-28",
@@ -790,6 +790,26 @@
   }
  ],
  "latest": [
+  {
+   "id": "9d31a3a3a2cfb2a8",
+   "title": "D2C spending rises 63% during the first 12 hours of Black Friday to Cyber Monday sale",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ3VVeFliVE5Qcm1sWVBNSHhVNGhUSVU5alRhT2MyZnlNWnlhR0dNTHZOUVJUUkFLdXRza29iM0hzbXlVZEtiRWdWcUFQSVhBQzZGWExfNWJwbnp2dFp4ekJxaC1YSWhZeHlGTHJQOEJkOXYyS2ljVld4T2hrTXhveldXSkZrU0lZOEc4QWpEcWZqMHZhVjdhY0pYNklRQVRQRV9MVGJnZ3BVdDFFSkxQeFJ2U2JvNW9BMGZpOHVzWk5qbU94Vzl3QlpFZlpPUmxFb3h4aGZhQ3dPLWtkdWFPcFZnYjZjWXQ3U3lLTmFB0gHzAUFVX3lxTE90VHAxazUza0NiNVBVZ3BYY3M0Y1dZdktWaUd1VmlJRFFMNmliUlRCZVdPX2EzbXZ3Q25xZjBCX1Jqcm9Yb25nd0hFZFRKcWloRUVwTW5pbXRRV3hzc0pUZ3h6eHZSS2NYOEhGT2h3b0Z3dmVSbTNwQjNteDhjb0luaTBwN2JueEtDWnBLUlR6MXJzaVRYRU1yRmo3am1JUnVpZ1NyX3J0Q0N1OW56bzBZS0FKSEs0aFJfa0lKekctSDc0UW5NWWZiLVhUeE1yZnlzaTEyZlhqOGxRMnlNRzlGZm1qc3QweVJUcEJJaDRJM1RFbw?oc=5",
+   "publisher": "ET BrandEquity",
+   "published": "2026-11-27T13:29:50+00:00",
+   "first_seen": "2026-11-29",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "ET BrandEquity"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "mention"
+   }
+  },
   {
    "id": "03d5cc84ca63f6f3",
    "title": "Non-metro shoppers drive 63% surge in early Black Friday spending: GoKwik",
@@ -1182,28 +1202,6 @@
    ],
    "relevance": {
     "razorpay_magic": "mention"
-   }
-  },
-  {
-   "id": "f90d0c5bc3ac856e",
-   "title": "GoKwik\u2019s ESOP Twist, New CEO At Unacademy & More",
-   "url": "https://inc42.com/buzz/gokwiks-esop-twist-new-ceo-at-unacademy-more/",
-   "publisher": "Inc42",
-   "published": "2026-11-11T16:00:00+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "Inc42",
-    "Newspoint on MSN"
-   ],
-   "sources": [
-    "google",
-    "bing"
-   ],
-   "relevance": {
-    "gokwik": "headline"
    }
   }
  ],
@@ -1624,30 +1622,30 @@
   }
  ],
  "review": {
-  "company_articles": 333,
-  "headline": 288,
-  "mention_only": 45,
+  "company_articles": 337,
+  "headline": 290,
+  "mention_only": 47,
   "excluded": 2,
   "duplicates": 0,
   "same_story_other_outlets": 62
  },
  "health": {
   "last_run": {
-   "run_at": "2026-11-28T21:51:11+00:00",
+   "run_at": "2026-11-29T10:48:24+00:00",
    "status": "ok",
-   "fetched": 253,
-   "new": 1,
+   "fetched": 286,
+   "new": 4,
    "per_company": {
     "gokwik": {
-     "fetched": 89,
-     "new": 0
+     "fetched": 127,
+     "new": 3
     },
     "shopflo": {
-     "fetched": 49,
+     "fetched": 47,
      "new": 0
     },
     "simpl": {
-     "fetched": 100,
+     "fetched": 97,
      "new": 1
     },
     "razorpay_magic": {
@@ -1659,34 +1657,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-14T09:15:02+00:00",
-    "status": "warn",
-    "fetched": 174,
-    "new": 4,
-    "per_company": {
-     "gokwik": {
-      "fetched": 69,
-      "new": 2
-     },
-     "shopflo": {
-      "fetched": 33,
-      "new": 1
-     },
-     "simpl": {
-      "fetched": 59,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 13,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": [
-     "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
-    ]
-   },
    {
     "run_at": "2026-11-14T19:24:42+00:00",
     "status": "ok",
@@ -2431,6 +2401,32 @@
      },
      "simpl": {
       "fetched": 100,
+      "new": 1
+     },
+     "razorpay_magic": {
+      "fetched": 15,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-11-29T10:48:24+00:00",
+    "status": "ok",
+    "fetched": 286,
+    "new": 4,
+    "per_company": {
+     "gokwik": {
+      "fetched": 127,
+      "new": 3
+     },
+     "shopflo": {
+      "fetched": 47,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 97,
       "new": 1
      },
      "razorpay_magic": {
