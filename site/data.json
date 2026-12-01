@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T04:54:35+00:00",
- "today": "2026-12-01",
+ "generated_at": "2026-12-01T19:43:47+00:00",
+ "today": "2026-12-02",
  "tracking_since": "2026-11-13",
  "companies": [
   {
@@ -33,61 +33,61 @@
   }
  ],
  "totals": {
-  "articles": 340,
+  "articles": 347,
   "by_company": {
-   "gokwik": 153,
+   "gokwik": 159,
    "shopflo": 49,
    "simpl": 125,
-   "razorpay_magic": 16
+   "razorpay_magic": 17
   },
   "by_company_headline": {
-   "gokwik": 134,
+   "gokwik": 138,
    "shopflo": 46,
    "simpl": 111,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 44.6,
-   "shopflo": 14.3,
-   "simpl": 36.4,
-   "razorpay_magic": 4.7
+   "gokwik": 45.4,
+   "shopflo": 14.0,
+   "simpl": 35.7,
+   "razorpay_magic": 4.9
   },
-  "added_today": 1,
-  "last_30_days": 31
+  "added_today": 7,
+  "last_30_days": 36
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-14",
   "counts": {
-   "gokwik": 32,
+   "gokwik": 38,
    "shopflo": 2,
    "simpl": 1,
-   "razorpay_magic": 6
+   "razorpay_magic": 7
   },
   "shares": {
-   "gokwik": 78.0,
-   "shopflo": 4.9,
-   "simpl": 2.4,
+   "gokwik": 79.2,
+   "shopflo": 4.2,
+   "simpl": 2.1,
    "razorpay_magic": 14.6
   },
-  "total": 41
+  "total": 48
  },
  "window_headline": {
   "weeks": 12,
   "from": "2026-09-14",
   "counts": {
-   "gokwik": 18,
+   "gokwik": 22,
    "shopflo": 1,
    "simpl": 1,
    "razorpay_magic": 0
   },
   "shares": {
-   "gokwik": 90.0,
-   "shopflo": 5.0,
-   "simpl": 5.0,
+   "gokwik": 91.7,
+   "shopflo": 4.2,
+   "simpl": 4.2,
    "razorpay_magic": 0.0
   },
-  "total": 20
+  "total": 24
  },
  "weeks": [
   {
@@ -326,7 +326,7 @@
    "label": "02 Nov",
    "is_current": false,
    "counts": {
-    "gokwik": 2,
+    "gokwik": 3,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -337,10 +337,10 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 2,
+   "total": 3,
    "headline": {
     "counts": {
-     "gokwik": 2,
+     "gokwik": 3,
      "shopflo": 0,
      "simpl": 0,
      "razorpay_magic": 0
@@ -351,7 +351,7 @@
      "simpl": 0.0,
      "razorpay_magic": 0.0
     },
-    "total": 2
+    "total": 3
    }
   },
   {
@@ -425,7 +425,7 @@
    "label": "23 Nov",
    "is_current": false,
    "counts": {
-    "gokwik": 11,
+    "gokwik": 12,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -436,7 +436,7 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 11,
+   "total": 12,
    "headline": {
     "counts": {
      "gokwik": 8,
@@ -458,55 +458,45 @@
    "label": "30 Nov",
    "is_current": true,
    "counts": {
-    "gokwik": 0,
+    "gokwik": 4,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 0
+    "razorpay_magic": 1
    },
    "shares": {
-    "gokwik": 0.0,
+    "gokwik": 80.0,
     "shopflo": 0.0,
     "simpl": 0.0,
-    "razorpay_magic": 0.0
+    "razorpay_magic": 20.0
    },
-   "total": 0,
+   "total": 5,
    "headline": {
     "counts": {
-     "gokwik": 0,
+     "gokwik": 3,
      "shopflo": 0,
      "simpl": 0,
      "razorpay_magic": 0
     },
     "shares": {
-     "gokwik": 0.0,
+     "gokwik": 100.0,
      "shopflo": 0.0,
      "simpl": 0.0,
      "razorpay_magic": 0.0
     },
-    "total": 0
+    "total": 3
    }
   }
  ],
  "daily": [
   {
-   "date": "2026-11-02",
-   "counts": {
-    "gokwik": 2,
-    "shopflo": 0,
-    "simpl": 0,
-    "razorpay_magic": 0
-   },
-   "total": 2
-  },
-  {
    "date": "2026-11-03",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 0
+   "total": 1
   },
   {
    "date": "2026-11-04",
@@ -741,12 +731,12 @@
   {
    "date": "2026-11-27",
    "counts": {
-    "gokwik": 5,
+    "gokwik": 6,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 5
+   "total": 6
   },
   {
    "date": "2026-11-28",
@@ -771,15 +761,25 @@
   {
    "date": "2026-11-30",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 0
+   "total": 1
   },
   {
    "date": "2026-12-01",
+   "counts": {
+    "gokwik": 3,
+    "shopflo": 0,
+    "simpl": 0,
+    "razorpay_magic": 1
+   },
+   "total": 4
+  },
+  {
+   "date": "2026-12-02",
    "counts": {
     "gokwik": 0,
     "shopflo": 0,
@@ -790,6 +790,109 @@
   }
  ],
  "latest": [
+  {
+   "id": "eff881ee3fa2b6f8",
+   "title": "GoKwik BFCM Wrapped Reveals India's Evolving Shopping Trends",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU0I5NnNnVUZGdElWYkx4b0JSckc4T0xuUF9pMWw3ZnplMHpQX2o2dVZDT2trWVRTTkNNV1VJelFPWWZxbGtIV08yTkU1VUNudW04VzN6RjM2M2JTbGJ3WUNlcTFwQXlNRlhXaUVvRmE2QmVSTE1oNmNtcG1zel84Ni1LR3RLb2pZTG1JY3ZTdXl3OF95OVlZMGptU2NmQndjcm5FN29fVGlZOXIxTElUWWpHVHFkalBNc01xOTZvVTF3TkpkakRGYVZvS0hibmVqWTZwNEJTUGZIbjZxS3AyRXF2SC1qWVIwUGZWQ21iUGpKOUZVSkVucjJVRE9QN2FG?oc=5",
+   "publisher": "Passionate In Marketing",
+   "published": "2026-12-01T09:29:30+00:00",
+   "first_seen": "2026-12-02",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Passionate In Marketing"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
+  {
+   "id": "12d7b20854c24166",
+   "title": "9 Best Shopify Checkout Apps to Boost Conversions in 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sbXlUeWxSbGgxNWtIcU1McWFMYXBuaEREMGpxczFXdk1ZOHhzUVRrc0xpc1FKem1FYWpmVEVqbFJBdkxJbnp2TXBLX2RHQ3RpZ25EVzhJVXZobWJYemVmMkhjY2RfM2xReVlj?oc=5",
+   "publisher": "Business Outreach Magazine",
+   "published": "2026-12-01T06:46:50+00:00",
+   "first_seen": "2026-12-02",
+   "companies": [
+    "razorpay_magic"
+   ],
+   "outlets": [
+    "Business Outreach Magazine"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "razorpay_magic": "mention"
+   }
+  },
+  {
+   "id": "8aa95078e2892abd",
+   "title": "D2C Growth Playbook: Building Brands That Last",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTlUb2ZWQnpGb0dobmV2MncxdmYyRzg1UkNYaC1fOUdaVmhjMWNDZEVScjI2dC12TTV1MUlGVmVxNDU0UUxQTENQdzc2VFhvMk05ZGt5OFlvb29SSmxxRjZOeXVMbUV4MDhBSzZCUzdOaWpjdmVQUjJNaElaU1hFMDY1UmI3UkNkUldGX1F2UzlkdFFqblB6MXNnUFNnVU1vMXpVYw?oc=5",
+   "publisher": "SheThePeople",
+   "published": "2026-12-01T04:13:47+00:00",
+   "first_seen": "2026-12-02",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "SheThePeople"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "mention"
+   }
+  },
+  {
+   "id": "416ab9eaa9434955",
+   "title": "Non-metro India emerges as D2C\u2019s mainstream market as high-value orders double in smaller towns: GoKwik report",
+   "url": "https://bestmediainfo.com/insights/non-metro-india-emerges-as-d2cs-mainstream-market-as-high-value-orders-double-in-smaller-towns-gokwik-report-12856536",
+   "publisher": "BMI",
+   "published": "2026-12-01T02:12:00+00:00",
+   "first_seen": "2026-12-02",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "BMI",
+    "Best Media Info"
+   ],
+   "sources": [
+    "google",
+    "bing"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
+  {
+   "id": "8408a927ecbddedb",
+   "title": "India's D2C Black Friday Sales Cross Rs 400 Cr, Small Town Orders Drive Growth: GoKwik",
+   "url": "https://www.bwmarketingworld.com/article/india-s-d2c-black-friday-sales-cross-rs-400-cr-small-town-orders-drive-growth-gokwik-636085",
+   "publisher": "BW Marketing World",
+   "published": "2026-11-30T16:00:00+00:00",
+   "first_seen": "2026-12-02",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "BW Marketing World"
+   ],
+   "sources": [
+    "google",
+    "bing"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
   {
    "id": "9d31a3a3a2cfb2a8",
    "title": "D2C spending rises 63% during the first 12 hours of Black Friday to Cyber Monday sale",
@@ -828,6 +931,26 @@
    ],
    "relevance": {
     "gokwik": "headline"
+   }
+  },
+  {
+   "id": "20891d4295ce30cb",
+   "title": "Black Friday D2C Sales Up 46% as UPI Apps Spend Big",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzJqcFJQY3AwU0syNHhaX01JQnRYclJDTHMwcU91czNYZ1I1SHhtUGFXcTlDSnZGb19rcDhvQ0V3UWhxdTFEVFcxSUg0c2l4UlY4Q3RoUl9qT0hMbldtUjAzUmJRcjNhdVd5T2w1RzV4akRwOXZDUkluV0gtNndCSEFBSzE2Q29XWFdWdmFn?oc=5",
+   "publisher": "shattered.io",
+   "published": "2026-11-27T10:00:42+00:00",
+   "first_seen": "2026-12-02",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "shattered.io"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "mention"
    }
   },
   {
@@ -1079,133 +1202,72 @@
    "relevance": {
     "gokwik": "mention"
    }
-  },
+  }
+ ],
+ "latest_headline": [
   {
-   "id": "a212a1179181b7d9",
-   "title": "HiveSchool follows another strong placement season as it looks to break into India's top 20 B-schools",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSlpZaUVuTUcxMl9ralczczM2c3VhRG1vZmxyWjI2dU1OWUphQU9kQkhLYkVUbE5KM0luaWdoRkxCTzRFZFphT2hOWVhHZlc2VzBVUl9pTTNrUTgxOExteG1mWTJ5TFAyc2dQTEZDb1pYMFNwc0VOWnNtQ1E1VDFIbGlnbm94ejVkQXBPYzgzcWhRLVdMRkVKWnVudTVBNlNrZmRYSFA2S05GWjd6NTJRNHJ4bUoxcEtTSy1seDZvM1YyUVVXd2ZPT2VOeV9uXzFkX3VmTHZPVlFCNm9HYnc?oc=5",
-   "publisher": "Big News Network.com",
-   "published": "2026-11-16T10:51:00+00:00",
-   "first_seen": "2026-11-17",
+   "id": "eff881ee3fa2b6f8",
+   "title": "GoKwik BFCM Wrapped Reveals India's Evolving Shopping Trends",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU0I5NnNnVUZGdElWYkx4b0JSckc4T0xuUF9pMWw3ZnplMHpQX2o2dVZDT2trWVRTTkNNV1VJelFPWWZxbGtIV08yTkU1VUNudW04VzN6RjM2M2JTbGJ3WUNlcTFwQXlNRlhXaUVvRmE2QmVSTE1oNmNtcG1zel84Ni1LR3RLb2pZTG1JY3ZTdXl3OF95OVlZMGptU2NmQndjcm5FN29fVGlZOXIxTElUWWpHVHFkalBNc01xOTZvVTF3TkpkakRGYVZvS0hibmVqWTZwNEJTUGZIbjZxS3AyRXF2SC1qWVIwUGZWQ21iUGpKOUZVSkVucjJVRE9QN2FG?oc=5",
+   "publisher": "Passionate In Marketing",
+   "published": "2026-12-01T09:29:30+00:00",
+   "first_seen": "2026-12-02",
    "companies": [
     "gokwik"
    ],
    "outlets": [
-    "Big News Network.com"
+    "Passionate In Marketing"
    ],
    "sources": [
     "google"
    ],
    "relevance": {
-    "gokwik": "mention"
+    "gokwik": "headline"
    }
   },
   {
-   "id": "2a07fb900dc71752",
-   "title": "Top 10 Best Checkout Optimisation Platforms In India In 2027",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3VsdEF4YzNMQjRSUVlYUEVMRk1GTFhRRnZpcEJVeHY1aXFVZDFLQkZvRGZwTkNzbzhtMkxjbnJpM1czNnc0em5NNXlfZjA4d1NYeXZvQ1JzTmxXS1UyQ3F0TVpaYlNBR1JsV0RmM0ZsVE56UzlpenZNeVpLSnhmVzQwVF9rLTJPTUZsRDNqWXFHQTU0aGpiNXJ4MEc?oc=5",
-   "publisher": "Inventiva",
-   "published": "2026-11-14T06:37:24+00:00",
-   "first_seen": "2026-11-16",
+   "id": "416ab9eaa9434955",
+   "title": "Non-metro India emerges as D2C\u2019s mainstream market as high-value orders double in smaller towns: GoKwik report",
+   "url": "https://bestmediainfo.com/insights/non-metro-india-emerges-as-d2cs-mainstream-market-as-high-value-orders-double-in-smaller-towns-gokwik-report-12856536",
+   "publisher": "BMI",
+   "published": "2026-12-01T02:12:00+00:00",
+   "first_seen": "2026-12-02",
    "companies": [
-    "gokwik",
-    "razorpay_magic"
+    "gokwik"
    ],
    "outlets": [
-    "Inventiva"
+    "BMI",
+    "Best Media Info"
    ],
    "sources": [
-    "google"
+    "google",
+    "bing"
    ],
    "relevance": {
-    "gokwik": "mention",
-    "razorpay_magic": "mention"
+    "gokwik": "headline"
    }
   },
   {
-   "id": "1e440d904b13099b",
-   "title": "Razorpay announces Vulcan AI catching 8x more international card fraud",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGlRRldvSVZEaFNmQVE0N2gxZ3lseVVkMEVOUWRialotalFDYWUzS3NtSjV3MVNUcXlMLWxiZUx2N0s2SEN5NzZpb0xab0hvTXBTcHdwVjV2M3hzbGl1TkZIeU5kMXlQbUdVNGFkSEJidllpdDRVZG1icDF4eVhTVHdzb2t0TXMzR19XZXlFMTZtTFFDaE43YXduRVAtOXBZeEtwSms5ZHZRWFJ5bFFNT08xYUlXb0hBNWc?oc=5",
-   "publisher": "NewsBytes",
-   "published": "2026-11-13T10:47:05+00:00",
-   "first_seen": "2026-11-13",
+   "id": "8408a927ecbddedb",
+   "title": "India's D2C Black Friday Sales Cross Rs 400 Cr, Small Town Orders Drive Growth: GoKwik",
+   "url": "https://www.bwmarketingworld.com/article/india-s-d2c-black-friday-sales-cross-rs-400-cr-small-town-orders-drive-growth-gokwik-636085",
+   "publisher": "BW Marketing World",
+   "published": "2026-11-30T16:00:00+00:00",
+   "first_seen": "2026-12-02",
    "companies": [
-    "razorpay_magic"
+    "gokwik"
    ],
    "outlets": [
-    "NewsBytes"
+    "BW Marketing World"
    ],
    "sources": [
-    "google"
+    "google",
+    "bing"
    ],
    "relevance": {
-    "razorpay_magic": "mention"
+    "gokwik": "headline"
    }
   },
-  {
-   "id": "13349046e97b15cc",
-   "title": "Razorpay claims Vulcan AI model detects 8x more international card fraud",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOEFONmt1cUl3ZzY3aUNWeWQwZm50WW44OVdyaXc0YVV1TDE2WjVqajlleVRXZ0dSUER6TVhfNVFMR2xvUzJuTmVHb21rN296bWZ3TU5qbUFpbThWZ0ZDWU5OUmVMXzBpVTRSQ0NEWlZ1MnY2VlV0Y19iMGFYcnNzMFR0Qnp1ZWtNR2ttV0IxQ1dBZkhreGF1REZTSGNKOFRmSVFLWVd2ZFVKRVdjVDhPcThrUVZCbmV6eURibmJmQ21sZ0x4c3ltVHJrQXZtemRMM2lZQTl3MUpyTjFUYkhIRlV1N01PRUhTV0NR0gHwAUFVX3lxTE9yUW5JSkhUWXl3Y09NM04zRHFfb3NKTkp1RnhYTXBQQ2pnMmN3clNxMnBlX21rMi13WHRHTTNFNlBIVnhFeG9OQkNtYmJybk1TaVpsY3dUMFJIRGJ6YmhfWW90cGoyaHN5M2lyMVh2WnBjaUlHM095T2Z0c3h6djNIRlFCV1JkYlU5TjEyX3BlX2RsVHRSOHNjazFhSzZuWUNRT0xjdnpOb1NyNjNCU1JqSTFvNXkzRmdXNnl3Nzhuc1lNYWhkVmp6ZkZyaTY0eHJYNUI5Y3BwU2NvMEY1ZjN2OTFQOEt4a01jMkZnOC1xUQ?oc=5",
-   "publisher": "The Economic Times",
-   "published": "2026-11-13T08:00:00+00:00",
-   "first_seen": "2026-11-18",
-   "companies": [
-    "razorpay_magic"
-   ],
-   "outlets": [
-    "The Economic Times"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "razorpay_magic": "mention"
-   }
-  },
-  {
-   "id": "abda31fe62463571",
-   "title": "When every second counts: How Razorpay powers Comet's sneaker drops",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2p2XzlJMmdtOGZZU3lWS2k4Y1dabXVtNzdZVHBXTGNVR3h5Y28yc0hXLWlhUmFrOFhDUTBNb0tiRmRCTExqeXp2LURYSF9sV0lkYjg3azNGclEzTEtHWU9ZQjY1UFQtSENSWW9xU3F1MUEwWFJPNTB1UTB2cEhoel9xNVZDMW40UUhEYjR4WU5tTVVja0UzNFU2VQ?oc=5",
-   "publisher": "YourStory.com",
-   "published": "2026-11-13T07:37:37+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "razorpay_magic"
-   ],
-   "outlets": [
-    "YourStory.com"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "razorpay_magic": "mention"
-   }
-  },
-  {
-   "id": "111bdc4d96462c40",
-   "title": "8x More International Card Fraud Stopped: Early Results from Razorpay's Vulcan AI Payments Model",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONUladG1MM1Fid2UweGVlX1VqUy11S1BQdEZOMTYwTHNvbk9XNUl6VWR1NVBHNXZkX1dZVkVTSkdvWjhOQ0EzMGFNTVZlQTZEY1JOU29Ob1VNU0hHRTJsTzNkc2FvMGhwZjBjV0d1WEFqaTRPY3BZUEhrQ1A4eVRSd0tLQ1lXUnpaNmZUaG9LUWp0ME8xQnlEY1lZdjN2bGEzQ3J4TUx4UkxuM2RjVGlnUUhNRERNdUo0R1FGMF9XZ3dQQlRNdHNYdkp5VG5oNWpyRG04dWd6R01ueTgzQW11eDlGMHhGQldjeE1Sd3VGUnNtNnVlSDg0RXYyOWxjUFFjUlE4WDFfQm1EQm4z0gGMAkFVX3lxTE41SVp0bUwzUWJ3ZTB4ZWVfVWpTLXVLUFB0Rk4xNjBMc29uT1c1SXpVZHU1UEc1dmRfV1lWRVNKR29aOE5DQTMwYU1NVmVBNkRjUk5Tb05vVU1TSEdFMmxPM2RzYW8waHBmMGNXR3VYQWppNE9jcFlQSGtDUDh5VFJ3S0tDWVdSelo2ZlRob0tRanQwTzFCeURjWVl2M3ZsYTNDcnhNTHhSTG4zZGNUaWdRSE1ERE11SjRHUUYwX1dnd1BCVE10c1h2SnlUbmg1anJEbTh1Z3pHTW55ODNBbXV4OUYweEZCV2N4TVJ3dUZSc202dWVIODRFdjI5bGNQUWNSUThYMV9CbURCbjM?oc=5",
-   "publisher": "Business Standard",
-   "published": "2026-11-13T07:05:07+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "razorpay_magic"
-   ],
-   "outlets": [
-    "Business Standard",
-    "TheWire.in",
-    "Outlook Business"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "razorpay_magic": "mention"
-   }
-  }
- ],
- "latest_headline": [
   {
    "id": "03d5cc84ca63f6f3",
    "title": "Non-metro shoppers drive 63% surge in early Black Friday spending: GoKwik",
@@ -1456,6 +1518,26 @@
    }
   },
   {
+   "id": "a41ff7572cf3c8ba",
+   "title": "GoKwik Announces \u20b97.57 Crore Employee ESOP Liquidity",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGN0bXNHdVRNT0dMQkZtR2ZldkZsLTRFZXFTNVpibDJxVkV5b3J5ZVdHQkJ6eVlBVTRvTFNoeXVJS1dDeXlXNTlUVWFDUkpvVHA3SWhaZzJnYXJQbjFWR25DZkhWV293eTF1ZUM2TmpFR2xNYV9oZEF4X1Etd1NKcFc3Rl8tWDRHRmtRcVZDOTg2czhuZ0RuMVRvMkNScHJSd2NBUm9sRmZCZk5ObkNDVlRETFVVR0xma3ZJODZ1RTd6Yk5ldUl4dEFnUE5Qam14d2NBU0FMdGdYcjRU?oc=5",
+   "publisher": "Passionate In Marketing",
+   "published": "2026-11-03T06:38:37+00:00",
+   "first_seen": "2026-12-02",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Passionate In Marketing"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
+  {
    "id": "6f0e6df4959877b5",
    "title": "GoKwik Offers Rs 7.57 Cr ESOP Liquidity To 69 Employees",
    "url": "https://www.bwpeople.in/article/gokwik-offers-rs-7-57-cr-esop-liquidity-to-69-employees-631850",
@@ -1538,153 +1620,44 @@
    "relevance": {
     "gokwik": "headline"
    }
-  },
-  {
-   "id": "017bacc1d776f64a",
-   "title": "GoKwik appoints Aashima Chowdhry as Brand Manager",
-   "url": "https://www.exchange4media.com/people-movement-news/gokwik-appoints-aashima-chowdhry-as-brand-manager-159441.html",
-   "publisher": "Exchange4Media",
-   "published": "2026-10-23T07:00:00+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "Exchange4Media"
-   ],
-   "sources": [
-    "google",
-    "bing"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
-  },
-  {
-   "id": "0ac6d7ece3fbafa9",
-   "title": "GoKwik leverages its festive data to rank revenue opportunities for D2C brands",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZk1EU1NaZzcweU9PZzlPcF9LZWpBVlRmd1d1YzBlSlQ4a3oyY3RvNVFjSXgtcHJ5dEZBaFhBQjR3cE01UmQ5dW5fb2tYY0JFTXdxOEJWRDZFMkRNNHBJVFRxRzRXdGtDemhzWldPc0NadWdtMk1uMlFCdkFiZDV5eDFicjktWFB4T3BzdklRTWVxSVk5bUNzSUhUX0pHd25DZjVaZlRUZzFxRXNxZXcybXNLdTZTQQ?oc=5",
-   "publisher": "CXOToday.com",
-   "published": "2026-10-15T07:00:00+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "CXOToday.com"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
-  },
-  {
-   "id": "513518b06aeef2db",
-   "title": "GoKwik launches new brand film on checkout trust",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGVwbWZmdHFEN19sNnYydmZzQW9BUlNMYUlVYmxKMXlDYWsxb2J3UFNFRmNoaDRnRFdDTGdfcGlqRjhMckYwelYtZEtEMW9sdGhYUnRaMWRkQUZMellxSm9sUVBWT0NBaVdmTWtDLVJ2NEdoSnJTWVRQY1ZVSGx1d2g5OWU1Ym1KaGlvT1JOM0UyOTdBRHlNMy12Vl9iYlQ1WGhqTG9FeU9KbmRLUGREbG9B?oc=5",
-   "publisher": "Campaign India",
-   "published": "2026-09-25T06:36:53+00:00",
-   "first_seen": "2026-11-24",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "Campaign India"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
-  },
-  {
-   "id": "b3270fecc7abb763",
-   "title": "D2C brands using AI voice calls double abandoned-cart recoveries: GoKwik",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjhmSDMxSGZST21teFNUSHkxT2t1T05aMUFqaDYwOHdFaklwSmVyT2ZQVjBic1RDSnZLcV9mdnAwWmRINDZjT3Y0N3FaT3lQbUR5M1RnVjhVc0NpUFpSVm90ZGV3RzJlRm9Vb0ZrME81cVJhYUdTMmxTbXRCU2hCOHJhMTV6alctMGlPd2p2NkVQNkdIQzdtLWpyeGpzQkc1WEE?oc=5",
-   "publisher": "MediaNews4U",
-   "published": "2026-09-24T07:00:00+00:00",
-   "first_seen": "2026-11-24",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "MediaNews4U"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
   }
  ],
  "review": {
-  "company_articles": 343,
-  "headline": 295,
-  "mention_only": 48,
+  "company_articles": 350,
+  "headline": 299,
+  "mention_only": 51,
   "excluded": 2,
   "duplicates": 0,
   "same_story_other_outlets": 65
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-01T04:54:35+00:00",
-   "status": "warn",
-   "fetched": 238,
-   "new": 1,
+   "run_at": "2026-12-01T19:43:47+00:00",
+   "status": "ok",
+   "fetched": 217,
+   "new": 7,
    "per_company": {
     "gokwik": {
-     "fetched": 89,
-     "new": 1
+     "fetched": 96,
+     "new": 6
     },
     "shopflo": {
-     "fetched": 33,
+     "fetched": 45,
      "new": 0
     },
     "simpl": {
-     "fetched": 100,
+     "fetched": 59,
      "new": 0
     },
     "razorpay_magic": {
-     "fetched": 16,
-     "new": 0
+     "fetched": 17,
+     "new": 1
     }
    },
    "problems": [],
-   "warnings": [
-    "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
-   ]
+   "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-16T10:00:27+00:00",
-    "status": "ok",
-    "fetched": 189,
-    "new": 5,
-    "per_company": {
-     "gokwik": {
-      "fetched": 69,
-      "new": 2
-     },
-     "shopflo": {
-      "fetched": 46,
-      "new": 2
-     },
-     "simpl": {
-      "fetched": 60,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 14,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-16T23:28:42+00:00",
     "status": "ok",
@@ -2440,6 +2413,32 @@
     "warnings": [
      "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
     ]
+   },
+   {
+    "run_at": "2026-12-01T19:43:47+00:00",
+    "status": "ok",
+    "fetched": 217,
+    "new": 7,
+    "per_company": {
+     "gokwik": {
+      "fetched": 96,
+      "new": 6
+     },
+     "shopflo": {
+      "fetched": 45,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 59,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 17,
+      "new": 1
+     }
+    },
+    "problems": [],
+    "warnings": []
    }
   ]
  }
