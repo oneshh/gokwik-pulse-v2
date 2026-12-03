@@ -308,7 +308,7 @@
   "publisher": "Mediabrief",
   "published": "2026-11-25T16:00:00+00:00",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-03",
   "companies": [
    "gokwik"
   ],
@@ -1252,7 +1252,7 @@
   "publisher": "MediaBrief",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-03",
   "companies": [
    "gokwik"
   ],
@@ -2036,7 +2036,7 @@
   "publisher": "CNBC TV18",
   "published": "2026-04-29T07:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-03",
   "companies": [
    "shopflo"
   ],
@@ -2311,7 +2311,7 @@
   "publisher": "BusinessLine",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-03",
   "companies": [
    "shopflo"
   ],
@@ -2636,7 +2636,7 @@
   "publisher": "Dailyhunt",
   "published": "2026-03-17T15:02:56+00:00",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -2806,7 +2806,7 @@
   "publisher": "The New Indian Express",
   "published": "2026-02-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -2818,6 +2818,27 @@
   ],
   "relevance": {
    "simpl": "mention"
+  }
+ },
+ "e355ca552db12760": {
+  "id": "e355ca552db12760",
+  "title": "Simpl: The One-Stop Gateway For All Payments",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZElKRURfS1FicTlBSHRFNzFzSU5UTDdiNThjemp2RlEzSmhqY0pqMFE2cV9fclZUN3p6SkloN1VlRjVEc3FVbmtNZV93VzFUYlB4S2FnUWk3ZHJ1MmdkeU56OTRneVZpUk5DMnJOVUtkaHZHSDJYYTZVVFVIbGlRVGZmSWtyNzFQZGxpVTlQSVR5UFkyZDR3WGh1NlFnanRnOU9qRWppLTRwazlsek1BbmhfeFFOcjBYb0djOWNJSENqcFhqcXlheTlvY0FvMjNXSE5NRUFnZDZXM1ZidWNjNA?oc=5",
+  "publisher": "Siliconindia",
+  "published": "2026-01-07T20:52:28+00:00",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Siliconindia"
+  ],
+  "relevance": {
+   "simpl": "headline"
   }
  },
  "9311d14771dae403": {
@@ -3017,7 +3038,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2025-11-04T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -3122,7 +3143,7 @@
   "publisher": "Indian Startup News",
   "published": "2025-10-03T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -3375,7 +3396,7 @@
   "publisher": "Startup Pedia",
   "published": "2025-09-26T07:00:00+00:00",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -3419,7 +3440,7 @@
   "publisher": "TICE News",
   "published": "2025-09-26T01:57:30+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -3505,7 +3526,7 @@
   "publisher": "The Economic Times",
   "published": "2025-09-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -3610,7 +3631,7 @@
   "publisher": "BusinessLine",
   "published": "2025-08-06T07:00:00+00:00",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-11-21",
+  "last_seen": "2026-12-03",
   "companies": [
    "gokwik"
   ],
@@ -3842,7 +3863,7 @@
   "publisher": "The New Indian Express",
   "published": "2025-07-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -3905,7 +3926,7 @@
   "publisher": "The Economic Times",
   "published": "2025-07-23T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -3947,7 +3968,7 @@
   "publisher": "Inc42",
   "published": "2025-07-12T07:00:00+00:00",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4389,7 +4410,7 @@
   "publisher": "Business Standard",
   "published": "2024-09-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4494,7 +4515,7 @@
   "publisher": "Business Standard",
   "published": "2024-06-27T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4506,6 +4527,27 @@
   ],
   "relevance": {
    "simpl": "mention"
+  }
+ },
+ "c9dfc48cb7617d4c": {
+  "id": "c9dfc48cb7617d4c",
+  "title": "Twid and GoKwik Partner to Boost D2C Brand Growth",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXB6TjZlNlpJa3hzdW03RkVzZXBxcEd2LXRpWGNhSFFmM1dWUml3M0tEaGxyN203aTFWR1lVUnVCQ0ZHalBjeUpZQW9aMTNnVFR3enhBSHJRemlqMEhHN0ZpSThTdl9yMUFGSHk3UEVSTWM0TzFGZTNMNVVFb2tqMldiSjA2V0UwWUNJLVlUZ204WFNWZmfSAaMBQVVfeXFMUHZFbUY4Z1cwSExzVmtNLUwzMndVR1NHcFZpWTVMR2ViVldqaW0yYVU1djZsSEdLbUsxVC1LSUxBZXRVWENPdkp6NXBoaEhDUVVLbEM3cGc5bW1Xc290Vy01OERGc2NRcTExSjdXMHdhdkVqZXd1T3JFT0d1SUR3RTBnbjBlZ1BkZjVxc21mZ0lxMERvTmI4eG9vRnRiSEcwY3AzYw?oc=5",
+  "publisher": "Outlook Business",
+  "published": "2024-06-14T07:00:00+00:00",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Outlook Business"
+  ],
+  "relevance": {
+   "gokwik": "headline"
   }
  },
  "ab46bffd97cd9c94": {
@@ -4580,7 +4622,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2024-06-06T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4594,27 +4636,6 @@
    "simpl": "headline"
   }
  },
- "4858280c73312a4f": {
-  "id": "4858280c73312a4f",
-  "title": "BNPL startup Simpl lays off more staff amid cash strain",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemZKWGdyam9qTWtjeXV3WlhBLTV6Sm4xNzlxLTdab3JXZmRCWndBMENtd3RrWGRwVGpiTjdMTDVodHhSd2I3c21IMmoyUHU2R3RVYjA4QWVONXVxZDV0YnJ4MHRiQ3F3bTNBZ0laalFacUR0OC11RG85NGlTQmpFQVJQNWRLVkZTRmJTQlJ3?oc=5",
-  "publisher": "YourStory.com",
-  "published": "2024-06-06T07:00:00+00:00",
-  "first_seen": "2026-11-19",
-  "last_seen": "2026-11-23",
-  "companies": [
-   "simpl"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "YourStory.com"
-  ],
-  "relevance": {
-   "simpl": "headline"
-  }
- },
  "421cf8266ce3fa3b": {
   "id": "421cf8266ce3fa3b",
   "title": "RBI cracks down on payment frauds; layoffs at Simpl",
@@ -4622,7 +4643,7 @@
   "publisher": "The Economic Times",
   "published": "2024-06-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4631,6 +4652,29 @@
   ],
   "outlets": [
    "The Economic Times"
+  ],
+  "relevance": {
+   "simpl": "headline"
+  }
+ },
+ "4858280c73312a4f": {
+  "id": "4858280c73312a4f",
+  "title": "BNPL startup Simpl lays off more staff amid cash strain",
+  "url": "https://yourstory.com/2024/06/bnpl-startup-simpl-lays-off-more-staff-amid-cash-strain",
+  "publisher": "YourStory.com",
+  "published": "2024-06-06T04:05:00+00:00",
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-12-03",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "YourStory.com",
+   "Your Story"
   ],
   "relevance": {
    "simpl": "headline"
@@ -4687,7 +4731,7 @@
   "publisher": "The Times of India",
   "published": "2024-05-10T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4878,7 +4922,7 @@
   "publisher": "BMI",
   "published": "2024-04-25T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4920,7 +4964,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2024-04-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -4962,7 +5006,7 @@
   "publisher": "Business Standard",
   "published": "2024-04-12T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5094,7 +5138,7 @@
   "publisher": "Exchange4Media",
   "published": "2024-03-22T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5115,7 +5159,7 @@
   "publisher": "Business Standard",
   "published": "2024-03-07T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5178,7 +5222,7 @@
   "publisher": "India Retailing",
   "published": "2024-01-09T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5199,7 +5243,7 @@
   "publisher": "The Financial Express",
   "published": "2024-01-08T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5241,7 +5285,7 @@
   "publisher": "ET HospitalityWorld",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5263,7 +5307,7 @@
   "publisher": "CNBC TV18",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5515,7 +5559,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2023-07-26T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5601,7 +5645,7 @@
   "publisher": "NewsBytes",
   "published": "2023-06-14T07:00:00+00:00",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5664,7 +5708,7 @@
   "publisher": "Inshorts",
   "published": "2023-04-20T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5748,7 +5792,7 @@
   "publisher": "afaqs!",
   "published": "2023-01-25T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -5895,7 +5939,7 @@
   "publisher": "Indiatimes",
   "published": "2022-11-03T04:39:00+00:00",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-03",
   "companies": [
    "gokwik"
   ],
@@ -5916,7 +5960,7 @@
   "publisher": "ANI News",
   "published": "2022-10-15T07:00:00+00:00",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -6233,7 +6277,7 @@
   "publisher": "dtnext",
   "published": "2022-05-11T20:45:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "shopflo"
   ],
@@ -6380,7 +6424,7 @@
   "publisher": "Business Standard",
   "published": "2022-05-11T04:37:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "shopflo"
   ],
@@ -6465,7 +6509,7 @@
   "publisher": "Indiatimes",
   "published": "2022-05-10T21:02:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "shopflo"
   ],
@@ -6555,7 +6599,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-04-07T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -6639,7 +6683,7 @@
   "publisher": "MediaNews4U",
   "published": "2022-03-08T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -6891,7 +6935,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2021-12-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -6954,7 +6998,7 @@
   "publisher": "FF News",
   "published": "2021-12-01T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -6998,7 +7042,7 @@
   "publisher": "YourStory.com",
   "published": "2021-12-01T08:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -7082,7 +7126,7 @@
   "publisher": "Mint",
   "published": "2021-11-17T02:49:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-03",
   "companies": [
    "gokwik"
   ],
@@ -7420,7 +7464,7 @@
   "publisher": "Livemint",
   "published": "2019-07-10T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -7462,7 +7506,7 @@
   "publisher": "Gadgets 360",
   "published": "2017-10-05T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
@@ -7504,7 +7548,7 @@
   "publisher": "Gadgets 360",
   "published": "2016-12-01T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "companies": [
    "simpl"
   ],
