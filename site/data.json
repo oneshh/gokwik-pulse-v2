@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T03:27:00+00:00",
- "today": "2026-12-04",
+ "generated_at": "2026-12-04T22:08:00+00:00",
+ "today": "2026-12-05",
  "tracking_since": "2026-11-13",
  "companies": [
   {
@@ -33,44 +33,44 @@
   }
  ],
  "totals": {
-  "articles": 356,
+  "articles": 359,
   "by_company": {
-   "gokwik": 163,
+   "gokwik": 165,
    "shopflo": 50,
    "simpl": 128,
-   "razorpay_magic": 18
+   "razorpay_magic": 19
   },
   "by_company_headline": {
-   "gokwik": 142,
+   "gokwik": 143,
    "shopflo": 47,
    "simpl": 114,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 45.4,
-   "shopflo": 13.9,
-   "simpl": 35.7,
-   "razorpay_magic": 5.0
+   "gokwik": 45.6,
+   "shopflo": 13.8,
+   "simpl": 35.4,
+   "razorpay_magic": 5.2
   },
-  "added_today": 1,
-  "last_30_days": 35
+  "added_today": 3,
+  "last_30_days": 37
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-14",
   "counts": {
-   "gokwik": 38,
+   "gokwik": 39,
    "shopflo": 2,
    "simpl": 1,
-   "razorpay_magic": 7
+   "razorpay_magic": 8
   },
   "shares": {
-   "gokwik": 79.2,
-   "shopflo": 4.2,
-   "simpl": 2.1,
-   "razorpay_magic": 14.6
+   "gokwik": 78.0,
+   "shopflo": 4.0,
+   "simpl": 2.0,
+   "razorpay_magic": 16.0
   },
-  "total": 48
+  "total": 50
  },
  "window_headline": {
   "weeks": 12,
@@ -458,18 +458,18 @@
    "label": "30 Nov",
    "is_current": true,
    "counts": {
-    "gokwik": 4,
+    "gokwik": 5,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 1
+    "razorpay_magic": 2
    },
    "shares": {
-    "gokwik": 80.0,
+    "gokwik": 71.4,
     "shopflo": 0.0,
     "simpl": 0.0,
-    "razorpay_magic": 20.0
+    "razorpay_magic": 28.6
    },
-   "total": 5,
+   "total": 7,
    "headline": {
     "counts": {
      "gokwik": 3,
@@ -488,16 +488,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-05",
-   "counts": {
-    "gokwik": 0,
-    "shopflo": 0,
-    "simpl": 0,
-    "razorpay_magic": 0
-   },
-   "total": 0
-  },
   {
    "date": "2026-11-06",
    "counts": {
@@ -771,12 +761,12 @@
   {
    "date": "2026-12-03",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 0
+    "razorpay_magic": 1
    },
-   "total": 0
+   "total": 2
   },
   {
    "date": "2026-12-04",
@@ -787,9 +777,59 @@
     "razorpay_magic": 0
    },
    "total": 0
+  },
+  {
+   "date": "2026-12-05",
+   "counts": {
+    "gokwik": 0,
+    "shopflo": 0,
+    "simpl": 0,
+    "razorpay_magic": 0
+   },
+   "total": 0
   }
  ],
  "latest": [
+  {
+   "id": "df7c63b51c018b30",
+   "title": "Online ordering demand spikes from small towns during recent festival season as tier-2 & 3 cities race ahead",
+   "url": "https://www.msn.com/en-in/news/other/online-ordering-demand-spikes-from-small-towns-during-recent-festival-season-as-tier-2-3-cities-race-ahead/ar-AA2iNZ0E",
+   "publisher": "ET Now on MSN",
+   "published": "2026-12-03T09:01:38+00:00",
+   "first_seen": "2026-12-05",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "ET Now on MSN"
+   ],
+   "sources": [
+    "bing"
+   ],
+   "relevance": {
+    "gokwik": "mention"
+   }
+  },
+  {
+   "id": "46894673fec23f57",
+   "title": "Razorpay launches AI-powered payments foundation model \u2018Vulcan\u2019 for more reliable, secure transactions",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNC1DT09OVVdmYkpBRUtfMXp5MTFUZDZMcmd3NTAySkNBakVCeU41OW0tcUpvU2tiYjBkZVhnbVJwM2hxUXZ6N09PTGhNalNZbjU2Q2hET0tVbkhiTTQtM0hJRV9PX01ZeFNUVFl6WG1nZXdBeEJaYzVsS1ZpZjh2VVZqMXY3eU1GSmFaclpUX2Q4ODJBdkQ0QXozR2N2dmhtbjhjbVVvYVh1Z09ZNWwwQlN2bnU3NXg5U1lQaklYWFdlZUU?oc=5",
+   "publisher": "DD News",
+   "published": "2026-12-03T06:17:27+00:00",
+   "first_seen": "2026-12-05",
+   "companies": [
+    "razorpay_magic"
+   ],
+   "outlets": [
+    "DD News"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "razorpay_magic": "mention"
+   }
+  },
   {
    "id": "eff881ee3fa2b6f8",
    "title": "GoKwik BFCM Wrapped Reveals India's Evolving Shopping Trends",
@@ -1158,48 +1198,6 @@
    ],
    "relevance": {
     "razorpay_magic": "mention",
-    "gokwik": "mention"
-   }
-  },
-  {
-   "id": "c8427bf3db89e6c5",
-   "title": "Alivus Life Sciences to host investor meetings with SIMPL and HSBC",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkQzRFhxQnF6ZVBHcHZnNWduLTVvUHlmY1dfYXJhODg3YkpDZDZLc0t3QjVXT3lmZ2p2T3BNT25fekhVTUxoazRRdUR1OXVURlhEZTdybEMyMWctZ1NiYkJvdEs5b3BWUjhtTzhldXNOR3U2aU1vdFJNNjM3TFpOVHJKejczZGE3TnNnM1drSGpWb0V5aEtoR3NuSWNGeTZmeGRpWG1mVk9GRWVMb2tRbg?oc=5",
-   "publisher": "scanx.trade",
-   "published": "2026-11-19T12:13:11+00:00",
-   "first_seen": "2026-11-20",
-   "companies": [
-    "simpl"
-   ],
-   "outlets": [
-    "scanx.trade"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "simpl": "headline"
-   }
-  },
-  {
-   "id": "a6b39ed8c0c33900",
-   "title": "India's e-commerce map gets bigger: 43% of BFCM orders come from beyond top 50 districts",
-   "url": "https://economictimes.indiatimes.com/industry/services/retail/indias-e-commerce-map-gets-bigger-43-of-bfcm-orders-come-from-beyond-top-50-districts/articleshow/135956074.cms",
-   "publisher": "The Economic Times",
-   "published": "2026-11-18T00:34:00+00:00",
-   "first_seen": "2026-11-18",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "The Economic Times",
-    "India Brand Equity Foundation"
-   ],
-   "sources": [
-    "google",
-    "bing"
-   ],
-   "relevance": {
     "gokwik": "mention"
    }
   }
@@ -1623,70 +1621,41 @@
   }
  ],
  "review": {
-  "company_articles": 359,
-  "headline": 307,
-  "mention_only": 52,
+  "company_articles": 362,
+  "headline": 308,
+  "mention_only": 54,
   "excluded": 2,
   "duplicates": 0,
-  "same_story_other_outlets": 70
+  "same_story_other_outlets": 71
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-04T03:27:00+00:00",
-   "status": "warn",
-   "fetched": 231,
-   "new": 1,
+   "run_at": "2026-12-04T22:08:00+00:00",
+   "status": "ok",
+   "fetched": 286,
+   "new": 3,
    "per_company": {
     "gokwik": {
-     "fetched": 116,
-     "new": 1
+     "fetched": 124,
+     "new": 2
     },
     "shopflo": {
-     "fetched": 37,
+     "fetched": 45,
      "new": 0
     },
     "simpl": {
-     "fetched": 61,
+     "fetched": 100,
      "new": 0
     },
     "razorpay_magic": {
      "fetched": 17,
-     "new": 0
+     "new": 1
     }
    },
    "problems": [],
-   "warnings": [
-    "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
-    "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
-   ]
+   "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-18T22:15:47+00:00",
-    "status": "ok",
-    "fetched": 195,
-    "new": 2,
-    "per_company": {
-     "gokwik": {
-      "fetched": 73,
-      "new": 0
-     },
-     "shopflo": {
-      "fetched": 47,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 62,
-      "new": 2
-     },
-     "razorpay_magic": {
-      "fetched": 13,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-19T10:36:46+00:00",
     "status": "ok",
@@ -2447,6 +2416,32 @@
      "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
      "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
     ]
+   },
+   {
+    "run_at": "2026-12-04T22:08:00+00:00",
+    "status": "ok",
+    "fetched": 286,
+    "new": 3,
+    "per_company": {
+     "gokwik": {
+      "fetched": 124,
+      "new": 2
+     },
+     "shopflo": {
+      "fetched": 45,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 100,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 17,
+      "new": 1
+     }
+    },
+    "problems": [],
+    "warnings": []
    }
   ]
  }

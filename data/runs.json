@@ -1125,5 +1125,31 @@
    "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
    "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
   ]
+ },
+ {
+  "run_at": "2026-12-04T22:08:00+00:00",
+  "status": "ok",
+  "fetched": 286,
+  "new": 3,
+  "per_company": {
+   "gokwik": {
+    "fetched": 124,
+    "new": 2
+   },
+   "shopflo": {
+    "fetched": 45,
+    "new": 0
+   },
+   "simpl": {
+    "fetched": 100,
+    "new": 0
+   },
+   "razorpay_magic": {
+    "fetched": 17,
+    "new": 1
+   }
+  },
+  "problems": [],
+  "warnings": []
  }
 ]
