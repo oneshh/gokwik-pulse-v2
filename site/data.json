@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:00:32+00:00",
- "today": "2026-12-05",
+ "generated_at": "2026-12-05T21:58:36+00:00",
+ "today": "2026-12-06",
  "tracking_since": "2026-11-13",
  "companies": [
   {
@@ -33,61 +33,61 @@
   }
  ],
  "totals": {
-  "articles": 367,
+  "articles": 368,
   "by_company": {
-   "gokwik": 173,
+   "gokwik": 174,
    "shopflo": 50,
    "simpl": 128,
    "razorpay_magic": 19
   },
   "by_company_headline": {
-   "gokwik": 151,
+   "gokwik": 152,
    "shopflo": 47,
    "simpl": 114,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 46.8,
+   "gokwik": 46.9,
    "shopflo": 13.5,
-   "simpl": 34.6,
+   "simpl": 34.5,
    "razorpay_magic": 5.1
   },
-  "added_today": 11,
+  "added_today": 1,
   "last_30_days": 37
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-14",
   "counts": {
-   "gokwik": 39,
+   "gokwik": 40,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 8
   },
   "shares": {
-   "gokwik": 78.0,
-   "shopflo": 4.0,
+   "gokwik": 78.4,
+   "shopflo": 3.9,
    "simpl": 2.0,
-   "razorpay_magic": 16.0
+   "razorpay_magic": 15.7
   },
-  "total": 50
+  "total": 51
  },
  "window_headline": {
   "weeks": 12,
   "from": "2026-09-14",
   "counts": {
-   "gokwik": 22,
+   "gokwik": 23,
    "shopflo": 1,
    "simpl": 1,
    "razorpay_magic": 0
   },
   "shares": {
-   "gokwik": 91.7,
-   "shopflo": 4.2,
-   "simpl": 4.2,
+   "gokwik": 92.0,
+   "shopflo": 4.0,
+   "simpl": 4.0,
    "razorpay_magic": 0.0
   },
-  "total": 24
+  "total": 25
  },
  "weeks": [
   {
@@ -293,32 +293,32 @@
    "label": "26 Oct",
    "is_current": false,
    "counts": {
-    "gokwik": 2,
+    "gokwik": 3,
     "shopflo": 1,
     "simpl": 0,
     "razorpay_magic": 0
    },
    "shares": {
-    "gokwik": 66.7,
-    "shopflo": 33.3,
+    "gokwik": 75.0,
+    "shopflo": 25.0,
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 3,
+   "total": 4,
    "headline": {
     "counts": {
-     "gokwik": 1,
+     "gokwik": 2,
      "shopflo": 1,
      "simpl": 0,
      "razorpay_magic": 0
     },
     "shares": {
-     "gokwik": 50.0,
-     "shopflo": 50.0,
+     "gokwik": 66.7,
+     "shopflo": 33.3,
      "simpl": 0.0,
      "razorpay_magic": 0.0
     },
-    "total": 2
+    "total": 3
    }
   },
   {
@@ -488,16 +488,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-06",
-   "counts": {
-    "gokwik": 0,
-    "shopflo": 0,
-    "simpl": 0,
-    "razorpay_magic": 0
-   },
-   "total": 0
-  },
   {
    "date": "2026-11-07",
    "counts": {
@@ -780,6 +770,16 @@
   },
   {
    "date": "2026-12-05",
+   "counts": {
+    "gokwik": 0,
+    "shopflo": 0,
+    "simpl": 0,
+    "razorpay_magic": 0
+   },
+   "total": 0
+  },
+  {
+   "date": "2026-12-06",
    "counts": {
     "gokwik": 0,
     "shopflo": 0,
@@ -1580,6 +1580,26 @@
    }
   },
   {
+   "id": "62a14aca2e1d3757",
+   "title": "GoKwik Startup Deep Dive: Business Model, Funding, Risks",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ONVJ1MUhhd3AwS1kxUHhWamNmaWJxRDBNcG9hNTI3LXBfdGQ3Z29NNlhYbTQ3WHU4Wno5Q2RHTWNxbDlqTDFfZWFZWFNuS3hGdzJJMFlSZmppQWxaTk51VkIyOE1PeWVSQVN0LV94UVYxTFJ1cjdtazBB?oc=5",
+   "publisher": "Indian Startup Times",
+   "published": "2026-10-30T08:26:47+00:00",
+   "first_seen": "2026-12-06",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Indian Startup Times"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
+  {
    "id": "8d844f88d6bc7a30",
    "title": "D2C brands don't need an AI team to get discovered and grow, says Shopflo",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelBMdU91SlRKeXI2eFdhVjcwTFYxQlJCUlZmT1ZqcmlHV3g3LU5jOEpiT3YxQW55dnNfYjdsWC1PQjRvNTgxa2tOMWp0R19FQ3dFOGlUZDVlbWRqV1QyOXJiSmhULVhBck9vWktPTHU5cnduOGh3ajRJODZFeVo0MDNvM0ptMUFSQlBxYmxocw?oc=5",
@@ -1598,31 +1618,11 @@
    "relevance": {
     "shopflo": "headline"
    }
-  },
-  {
-   "id": "7177fd8b6c4350e8",
-   "title": "Karwa Chauth shopping spreads beyond north India as GoKwik records 64% D2C sales growth",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdko5SG95REdodjhldE5DVVFxdU9iR2FoM0dJa3pPNzkzX1FFTl90UnpycHlJT0taeUs3RkxhdTB3all2SFU4dTlnU2puWjVmZGRyMTdBMk5GcG1rZTlxM01jWGhvVUZRMUxRbDFLU2dRV2MxdVQ3UlA1OWJDVC1hbzkzVzY2ZXpkeFIzcjl4bHJpZlhGbUk0N0x3RThROEJQdkF6b3JPOGM4enMzM3kxOU1CdDYzRVhQbk9QWkY0a05RaHM?oc=5",
-   "publisher": "Passionate In Marketing",
-   "published": "2026-10-29T07:00:00+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "Passionate In Marketing"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
   }
  ],
  "review": {
-  "company_articles": 370,
-  "headline": 316,
+  "company_articles": 371,
+  "headline": 317,
   "mention_only": 54,
   "excluded": 2,
   "duplicates": 0,
@@ -1630,17 +1630,17 @@
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-05T11:00:32+00:00",
+   "run_at": "2026-12-05T21:58:36+00:00",
    "status": "ok",
-   "fetched": 284,
-   "new": 8,
+   "fetched": 278,
+   "new": 1,
    "per_company": {
     "gokwik": {
      "fetched": 123,
-     "new": 8
+     "new": 1
     },
     "shopflo": {
-     "fetched": 46,
+     "fetched": 42,
      "new": 0
     },
     "simpl": {
@@ -1648,7 +1648,7 @@
      "new": 0
     },
     "razorpay_magic": {
-     "fetched": 18,
+     "fetched": 16,
      "new": 0
     }
    },
@@ -1656,32 +1656,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-19T22:24:03+00:00",
-    "status": "ok",
-    "fetched": 195,
-    "new": 2,
-    "per_company": {
-     "gokwik": {
-      "fetched": 71,
-      "new": 0
-     },
-     "shopflo": {
-      "fetched": 47,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 63,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 14,
-      "new": 1
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-20T10:17:56+00:00",
     "status": "ok",
@@ -2437,6 +2411,32 @@
      },
      "razorpay_magic": {
       "fetched": 18,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-05T21:58:36+00:00",
+    "status": "ok",
+    "fetched": 278,
+    "new": 1,
+    "per_company": {
+     "gokwik": {
+      "fetched": 123,
+      "new": 1
+     },
+     "shopflo": {
+      "fetched": 42,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 97,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 16,
       "new": 0
      }
     },
