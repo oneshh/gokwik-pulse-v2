@@ -679,7 +679,7 @@
   "publisher": "BW Disrupt",
   "published": "2026-11-10T05:11:43+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-05",
   "companies": [
    "gokwik"
   ],
@@ -785,7 +785,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-11-03T06:38:37+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-05",
   "companies": [
    "gokwik"
   ],
@@ -873,7 +873,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-10-29T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-12-05",
   "companies": [
    "gokwik"
   ],
@@ -1098,6 +1098,27 @@
    "gokwik": "headline"
   }
  },
+ "2a66fb9aebbc3b4a": {
+  "id": "2a66fb9aebbc3b4a",
+  "title": "GoKwik’s New Brand Film Says It All in One Line: “Yahan Check Nahi, Seedha Checkout Karo”",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZXNXb0JIRExad3RZOUFpNUprMEU3ZEExS1lWMWlsdEVPM0p0SG0wNUdqR2JRSTA5WjdmdS05MUZJamlDVW12SUJfX0c1Y1Q5WXFnaU1ZcEpFa2NkZWRXZGc5SUFNblR4Snh0OEZOMC1IZWdmVzBkZURDdmhtdWJiU2FWSmpSdEJfNUZLaVczdzdWaGt0Y2xVeTZxdFBBZENMdXFtck9WXzRjb0VkbkhwcTlaTXI1SUJrVEZSNW9ZU0Q?oc=5",
+  "publisher": "Passionate In Marketing",
+  "published": "2026-09-11T07:00:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Passionate In Marketing"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "4bdf4286e3f7d967": {
   "id": "4bdf4286e3f7d967",
   "title": "GoKwik releases brand film on e-commerce checkout trust",
@@ -1135,6 +1156,27 @@
   ],
   "outlets": [
    "MediaBrief"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "c6461fde424f1403": {
+  "id": "c6461fde424f1403",
+  "title": "Sales of Raksha Bandhan merchandise up 46% year-on-year: GoKwik",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZnA0U3dqNUtUYXM2WGRienZVSElRdDR4T0lPVkFRZWI1OXZ3d1Y4TlBENUtYYWZoVkNESnpaSHU1ZkRFTGc0cVpSc0FQYmtoUmM3V1gxT2RELWFScXNab0pCUHB4LW1YUmpodlhaZHlVZXdGMURDQnBCTzlORGlDRXltbjRYaGo2TlBpejYtNTUzZnNNek9taEhJZHRpQTMxSW50dHliaHBRLS0teURDTUNyN3d1dGZMNXR6TFdEMEJNdF9qd3ZTSG02aF8wV0ZkaVRlM0NqONIB3AFBVV95cUxOLTRjMHFqdWVrSE9jOTRYcWg3R1lXR3dBaXZ0WktqVXU3Sm14TUViRFVGLWRsLU9oYmxXVG9LRWxfQWQ1aU5XbmdBTjh1MU1yeXlRZlJKM3VmeV9LNmJBWUJvQlQwcUtwLW95WlNZRHBGa3NpeXZERWNFd1VVa3RiRDVzRFA1bzdGTU1zcnF3dFAwc21sakt0UmhOMlFvSVoySFRiTXNjQk9xOWNlZDR4aGc2X29JZU5haFhvOElUWS1aUTBCU1NtaklKYVJzUk5xODBoRjZQblMzYnFM?oc=5",
+  "publisher": "The Economic Times",
+  "published": "2026-09-01T07:00:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "The Economic Times"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -1240,6 +1282,27 @@
   ],
   "outlets": [
    "IBS Intelligence"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "04cc864aea0d85dc": {
+  "id": "04cc864aea0d85dc",
+  "title": "ChatGPT now a shopping destination: What GoKwik and PayU's ChatGPT integration means for online shopping in India",
+  "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUjRSZWY0V2d4d2laUFd5S3NkQy1aZkJobFBTMUpUTHVMM21hOWk4WnNFUDRad0VsS0huQUhsU3hqZV9NakpaQzVIcGd3RXBJR1drQ1FNZEhJZnAwdmNOWThPZjZ2M3B5VGtxOGdVWTB1aV9EN3YtVVlsaE85NjJKVDR5UVhBNGJZZnhtQ1Z4bENaMWZKN0xJdUpQTzVBT0FwMW1wRnMzaVJRMENZVlVmdnM4VW04OGljYnYwSVI4LXBMWG5sY1A5LUNESDlHRHJfWDd6Q3Y4U015VmlhdWZvbnQ0QWVGckIxNm5DOEd6SGV5TC1QeGttUGdzaWEyN1FVN3FwNWN3blZ4YUstZXRiYzlCT0VTeFQxalJnTWRVeHVIRTFTVFHSAasCQVVfeXFMTUdaS3I3U1NUdXpPMy1NcVB6RGFHU2l4c1hmaUhWaHNHUThncWJtV3ViNVlwekZIQW5KUEI3LVRwMGZfa3J0ZTZlQ3ZBejNZRmdUbTQ1LS1vYzV5WGdRUlZ5R0R5UFRmeXBXUERxcHpybmt5NUpjUkFHckUtSU8zMk5famhrNTBCUkJ2UlRxVi1oaWZWc2ktVmZEU0xjV1QzZ0hzQXlPT3llclZnYll6VnBQX2RUWGFCRVhCWm9tdzlRZkpTVUFCSC1lWHhIeE9TM0pVbXVnTV9sMWNXcGQzZ2hnZHB6dHZQSGFZMWNTVVpIQVdOWlBXWjV5THM5a1lRekMzLUcwTlFKR1VPSE83OHhzaTFYck93cE52QnZOYjg5cmE2VHU0Wmt1Tjg?oc=5",
+  "publisher": "Business Today",
+  "published": "2026-07-29T07:00:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Business Today"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -1408,6 +1471,27 @@
   ],
   "outlets": [
    "CNBC TV18"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "6c20b0add537d38d": {
+  "id": "6c20b0add537d38d",
+  "title": "GoKwik and PayU Launch ChatGPT D2C Commerce Experience",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTEtXRmZ2V1dENVg5SURaamZ0NHVrZGQ1OFRmZ3hGOVUwSUVrODBLWWlMMy1SbUVLQzlwVVcxT2hFNUdLS0ZaTjd0MU9MTUtzb1dyRGZObEZMTHdJWmEtVnZlUVQzaDZKZjhiRzI0OXRhZ3NMSFEzWUxUSTdNNlhTQ0dFeGNVUjBuSWZzaEhDY1pTbmFPYVZ6RFpjNGxkYXNOanFIUkM3bUNnQ19xSlZYT1FrQzVVYXFrT1lNUFlLZ2JpbGhnZGxaYlBPYWRicHBrd0RIellQZVJPVHczV19nYWRfY3lObHA0NkhtazdVNFFRV2U2dnh2TnZWbTBXdw?oc=5",
+  "publisher": "Passionate In Marketing",
+  "published": "2026-07-28T07:00:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Passionate In Marketing"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -1961,6 +2045,48 @@
   ],
   "outlets": [
    "MediaBrief"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "7bbb57e49960acd2": {
+  "id": "7bbb57e49960acd2",
+  "title": "GoKwik Launches Kwik Ship: AI-Powered Shipping Platform to Transform Last-Mile Delivery for D2C Brands",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSDFVSXd2eUo0TFBwVmZpam5lT1Rzc1VYTWJidWZNamRkeU1iMmtQVy1YY1UtSkJqZFRnVk9uSTV5cW5weDNVY3RpYjUtT3IxMEFBZUtmWWU0YVFreEtkQ1JVZjlWV0haY1h4VWdScWU3LXMyV3cweVdWWEZXWHhzaFFoYnlnVl94blozVGJqcE9VNENjbktsWGc2WXZLT0dGLURYTTZERGNLRzdZR3hSRGNUMVlhRXd6Xzl0cDlkcTJpaE1rQ0xNdkhFSHl2ei1LdVlhbUlyOA?oc=5",
+  "publisher": "Passionate In Marketing",
+  "published": "2026-05-08T07:00:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Passionate In Marketing"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "231568bf8d5d2ad8": {
+  "id": "231568bf8d5d2ad8",
+  "title": "GoKwik launches AI-powered Kwik Ship for faster ecommerce deliveries in India",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaldOWTZXdEJ3Rk5CdVZfX185azhUM2w2RDI1VXJEVE5oajVlck80OGl1bExqS19uSEw4Ql9CYmdHSXZqdkx5YkxtaWxkQzZDbkNfWVpjUFJMbEZqdnVta3lFZzZpb21LcXJjR3JQWXlrUlpJc0VLYUZ3V082WnZxcVdhaE9lMmxqZXFVME5JSHRRekRRMm5VcWNkSk81NjFYTWVyUzdERkpOYWVKVHFfUTNWRllFTm1IMGYwMWE1dVFtYzlhSWlDQU9Yc1RDYy1RSlVTeGpRcHg4N1ZkbHfSAeMBQVVfeXFMT0UteTR5NVN2aFBGdWh3eVp0ejF2eUhPRU5BaGtEaGNrbnRTVTJpYUd0S3ROdGc4V3RwaE9HbkFjbGhEbGIzcmttb21PUHQ5WTh5d2RUaXA5YnBJcDRlanM4VlhYdjA5c29tQXI4aTlkMGJIWW54elVnYU9nQmFmSzNTQ0lOcmRFWHRCc3dYdk9QRUdaY0lxLVFkVjRtbFZRVUhjajZFRWU5N0NoTS1hVERlVTVNV1AtcDRtUUM5WGdtUTRzY1hFVDhIWXBjb3pCRjlJSnhKTnhvQ0RNYXJYSFJKc1k?oc=5",
+  "publisher": "The Economic Times",
+  "published": "2026-05-08T07:00:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "The Economic Times"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -3173,6 +3299,27 @@
   ],
   "outlets": [
    "Indian Startup Times"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "181abda8f14e70bb": {
+  "id": "181abda8f14e70bb",
+  "title": "GoKwik elevates Abhinav Midha to CBO; says, 'It’s about creating compounding value for...'",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUdibG12UVJOWkk1T2hiTXVTRE9mS1dWbm0wVDllSGw5NHdJX0VJbkFldHdsNDduZ3hiT2xoYTl0d0Nzd19NRS1LSmVJbm9hekRXT0xVRGRfTjJMT3pZNEVJRDk1dWRNX2NkdWtQSmhFQ1VxaTFCY1BuSDBZeElsemxlbWJqYjjSAYcBQVVfeXFMTXVHYmxtdlFSTlpJNU9oYk11U0RPZktXVm5tMFQ5ZUhsOTR3SV9FSW5BZXR3bDQ3bmd4Yk9saGE5dHdDc3dfTUUtS0plSW5vYXpEV09MVURkX04yTE96WTRFSUQ5NXVkTV9jZHVrUEpoRUNVcWkxQmNQbkgwWXhJbHpsZW1iamI4?oc=5",
+  "publisher": "Indian Startup News",
+  "published": "2025-11-03T08:00:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Indian Startup News"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -6361,7 +6508,7 @@
   "publisher": "dtnext",
   "published": "2022-05-11T20:45:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-05",
   "companies": [
    "shopflo"
   ],
@@ -6586,6 +6733,27 @@
    "shopflo": "headline"
   }
  },
+ "1c79e7e1c27e24df": {
+  "id": "1c79e7e1c27e24df",
+  "title": "E-commerce enabler GoKwik raises $35 million in Series B funding round",
+  "url": "https://www.moneycontrol.com/news/business/startup/e-commerce-enabler-gokwik-raises-35-million-in-series-b-funding-round-8486831.html",
+  "publisher": "moneycontrol.com",
+  "published": "2022-05-10T22:08:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "moneycontrol.com"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "cf756cb4282a10d1": {
   "id": "cf756cb4282a10d1",
   "title": "Tiger Global goes seed-stage, invests in ecommerce enablement startup Shopflo’s $2.6 million round",
@@ -6593,7 +6761,7 @@
   "publisher": "Indiatimes",
   "published": "2022-05-10T21:02:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-05",
   "companies": [
    "shopflo"
   ],
@@ -6826,19 +6994,21 @@
  "2ed48153e8085775": {
   "id": "2ed48153e8085775",
   "title": "How Razorpay’s Magic Checkout is unlocking growth for D2C businesses",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUUJhd29KQTNuVzdQUzlHUmFFSm9uZ2xnNFV1RExndVZRSXF3ZjlLR0NVdHB0MjZtNDBxYzYxalNNcW9nMm05c2ZfWVZ6R3VkUW9JcEVEZGdOazV2SW12aTN1Nk12Qm11OHRQUjFKNTg1d05BTENLNDhMRUJjZnRFY1kxaFE2WC00TWVwX0gycw?oc=5",
+  "url": "https://yourstory.com/2022/02/razorpays-magic-checkout-unlocking-growth-d2c-businesses",
   "publisher": "YourStory.com",
-  "published": "2022-02-08T08:00:00+00:00",
+  "published": "2022-02-08T01:47:00+00:00",
   "first_seen": "2026-11-15",
   "last_seen": "2026-12-05",
   "companies": [
    "razorpay_magic"
   ],
   "sources": [
-   "google"
+   "google",
+   "bing"
   ],
   "outlets": [
-   "YourStory.com"
+   "YourStory.com",
+   "Your Story"
   ],
   "relevance": {
    "razorpay_magic": "headline"
