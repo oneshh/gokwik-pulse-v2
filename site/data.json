@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:58:36+00:00",
+ "generated_at": "2026-12-06T10:41:17+00:00",
  "today": "2026-12-06",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,61 +33,61 @@
   }
  ],
  "totals": {
-  "articles": 368,
+  "articles": 370,
   "by_company": {
-   "gokwik": 174,
+   "gokwik": 175,
    "shopflo": 50,
-   "simpl": 128,
+   "simpl": 129,
    "razorpay_magic": 19
   },
   "by_company_headline": {
-   "gokwik": 152,
+   "gokwik": 153,
    "shopflo": 47,
-   "simpl": 114,
+   "simpl": 115,
    "razorpay_magic": 4
   },
   "shares": {
    "gokwik": 46.9,
-   "shopflo": 13.5,
-   "simpl": 34.5,
+   "shopflo": 13.4,
+   "simpl": 34.6,
    "razorpay_magic": 5.1
   },
-  "added_today": 1,
+  "added_today": 3,
   "last_30_days": 37
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-14",
   "counts": {
-   "gokwik": 40,
+   "gokwik": 41,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 8
   },
   "shares": {
-   "gokwik": 78.4,
-   "shopflo": 3.9,
-   "simpl": 2.0,
-   "razorpay_magic": 15.7
+   "gokwik": 78.8,
+   "shopflo": 3.8,
+   "simpl": 1.9,
+   "razorpay_magic": 15.4
   },
-  "total": 51
+  "total": 52
  },
  "window_headline": {
   "weeks": 12,
   "from": "2026-09-14",
   "counts": {
-   "gokwik": 23,
+   "gokwik": 24,
    "shopflo": 1,
    "simpl": 1,
    "razorpay_magic": 0
   },
   "shares": {
-   "gokwik": 92.0,
-   "shopflo": 4.0,
-   "simpl": 4.0,
+   "gokwik": 92.3,
+   "shopflo": 3.8,
+   "simpl": 3.8,
    "razorpay_magic": 0.0
   },
-  "total": 25
+  "total": 26
  },
  "weeks": [
   {
@@ -128,7 +128,7 @@
    "label": "21 Sep",
    "is_current": false,
    "counts": {
-    "gokwik": 4,
+    "gokwik": 5,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -139,10 +139,10 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 4,
+   "total": 5,
    "headline": {
     "counts": {
-     "gokwik": 2,
+     "gokwik": 3,
      "shopflo": 0,
      "simpl": 0,
      "razorpay_magic": 0
@@ -153,7 +153,7 @@
      "simpl": 0.0,
      "razorpay_magic": 0.0
     },
-    "total": 2
+    "total": 3
    }
   },
   {
@@ -978,7 +978,7 @@
    "title": "Black Friday D2C Sales Up 46% as UPI Apps Spend Big",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzJqcFJQY3AwU0syNHhaX01JQnRYclJDTHMwcU91czNYZ1I1SHhtUGFXcTlDSnZGb19rcDhvQ0V3UWhxdTFEVFcxSUg0c2l4UlY4Q3RoUl9qT0hMbldtUjAzUmJRcjNhdVd5T2w1RzV4akRwOXZDUkluV0gtNndCSEFBSzE2Q29XWFdWdmFn?oc=5",
    "publisher": "shattered.io",
-   "published": "2026-11-27T10:00:42+00:00",
+   "published": "2026-11-27T08:00:00+00:00",
    "first_seen": "2026-12-02",
    "companies": [
     "gokwik"
@@ -1621,8 +1621,8 @@
   }
  ],
  "review": {
-  "company_articles": 371,
-  "headline": 317,
+  "company_articles": 373,
+  "headline": 319,
   "mention_only": 54,
   "excluded": 2,
   "duplicates": 0,
@@ -1630,22 +1630,22 @@
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-05T21:58:36+00:00",
+   "run_at": "2026-12-06T10:41:17+00:00",
    "status": "ok",
-   "fetched": 278,
-   "new": 1,
+   "fetched": 274,
+   "new": 2,
    "per_company": {
     "gokwik": {
-     "fetched": 123,
+     "fetched": 124,
      "new": 1
     },
     "shopflo": {
-     "fetched": 42,
+     "fetched": 39,
      "new": 0
     },
     "simpl": {
-     "fetched": 97,
-     "new": 0
+     "fetched": 95,
+     "new": 1
     },
     "razorpay_magic": {
      "fetched": 16,
@@ -1656,32 +1656,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-20T10:17:56+00:00",
-    "status": "ok",
-    "fetched": 193,
-    "new": 3,
-    "per_company": {
-     "gokwik": {
-      "fetched": 73,
-      "new": 2
-     },
-     "shopflo": {
-      "fetched": 45,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 61,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 14,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-20T21:55:48+00:00",
     "status": "ok",
@@ -2434,6 +2408,32 @@
      "simpl": {
       "fetched": 97,
       "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 16,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-06T10:41:17+00:00",
+    "status": "ok",
+    "fetched": 274,
+    "new": 2,
+    "per_company": {
+     "gokwik": {
+      "fetched": 124,
+      "new": 1
+     },
+     "shopflo": {
+      "fetched": 39,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 95,
+      "new": 1
      },
      "razorpay_magic": {
       "fetched": 16,
