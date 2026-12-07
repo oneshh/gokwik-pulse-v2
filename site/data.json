@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:01:12+00:00",
+ "generated_at": "2026-12-07T11:53:38+00:00",
  "today": "2026-12-07",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -958,7 +958,7 @@
    "title": "Non-metro shoppers drive 63% surge in early Black Friday spending: GoKwik",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQmhIcjRkQ0U2eWlIb0VzX2NzN1FpUGxoeDR0cDJzamlCOXNHVFNsT2ExOW9PRG0wOGZ4bzJWN0NlQks1NFJScUpxaUo5b0xtMmN5WGJWaU5HMFhUMDN2bThIa05iVklGUUFjT2Nqd0FtZVBja0gwSkhseG1ocGtZYV8wUl9BODFCdUV5bXBYU2xwaklNb0phZGVPeW9GZnMxVXRwRUFBaExhNEhWY09qTUVuZGVDMHQzMldBSk9UVDBpWm9Zd1AtSktDM1Y5dEx3Vnk4djV6SmRRbFdBV3lDUkItdGzSAeoBQVVfeXFMUG9SbDR6RkRfcnMtWG1WcmxpVUhVVGRzSE5MMHpDdG9IM05rTnR4d1RhWXZBQjZKRmNfcEFnUFZJRFZnYjBrVndQcHRvLTFEd0JldVdvVXZpVEw5ajRDX3pWdzREWlJfWmRMV1M5Y1o1b25BQzZLTVpqeGFlNzVZb3BGZDlYSWVqOV9NTWFhc0kwMjJYS2MwRk1ibC13WWF2SE5FQjJQMU9oX0N0bDc2TDdjVlFLNkk1emFmQTFra0ZoTWxXYnRaLWJ5SE1UNEJiQXhycW9ON1M4Ri1zY2FuamlBVzhNeG9uN1NB?oc=5",
    "publisher": "The Economic Times",
-   "published": "2026-11-27T11:03:15+00:00",
+   "published": "2026-11-27T08:00:00+00:00",
    "first_seen": "2026-11-27",
    "companies": [
     "gokwik"
@@ -1271,7 +1271,7 @@
    "title": "Non-metro shoppers drive 63% surge in early Black Friday spending: GoKwik",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQmhIcjRkQ0U2eWlIb0VzX2NzN1FpUGxoeDR0cDJzamlCOXNHVFNsT2ExOW9PRG0wOGZ4bzJWN0NlQks1NFJScUpxaUo5b0xtMmN5WGJWaU5HMFhUMDN2bThIa05iVklGUUFjT2Nqd0FtZVBja0gwSkhseG1ocGtZYV8wUl9BODFCdUV5bXBYU2xwaklNb0phZGVPeW9GZnMxVXRwRUFBaExhNEhWY09qTUVuZGVDMHQzMldBSk9UVDBpWm9Zd1AtSktDM1Y5dEx3Vnk4djV6SmRRbFdBV3lDUkItdGzSAeoBQVVfeXFMUG9SbDR6RkRfcnMtWG1WcmxpVUhVVGRzSE5MMHpDdG9IM05rTnR4d1RhWXZBQjZKRmNfcEFnUFZJRFZnYjBrVndQcHRvLTFEd0JldVdvVXZpVEw5ajRDX3pWdzREWlJfWmRMV1M5Y1o1b25BQzZLTVpqeGFlNzVZb3BGZDlYSWVqOV9NTWFhc0kwMjJYS2MwRk1ibC13WWF2SE5FQjJQMU9oX0N0bDc2TDdjVlFLNkk1emFmQTFra0ZoTWxXYnRaLWJ5SE1UNEJiQXhycW9ON1M4Ri1zY2FuamlBVzhNeG9uN1NB?oc=5",
    "publisher": "The Economic Times",
-   "published": "2026-11-27T11:03:15+00:00",
+   "published": "2026-11-27T08:00:00+00:00",
    "first_seen": "2026-11-27",
    "companies": [
     "gokwik"
@@ -1630,25 +1630,25 @@
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-06T22:01:12+00:00",
+   "run_at": "2026-12-07T11:53:38+00:00",
    "status": "ok",
-   "fetched": 273,
-   "new": 1,
+   "fetched": 270,
+   "new": 0,
    "per_company": {
     "gokwik": {
-     "fetched": 123,
-     "new": 1
+     "fetched": 124,
+     "new": 0
     },
     "shopflo": {
-     "fetched": 40,
+     "fetched": 39,
      "new": 0
     },
     "simpl": {
-     "fetched": 94,
+     "fetched": 92,
      "new": 0
     },
     "razorpay_magic": {
-     "fetched": 16,
+     "fetched": 15,
      "new": 0
     }
    },
@@ -1656,32 +1656,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-21T10:01:59+00:00",
-    "status": "ok",
-    "fetched": 193,
-    "new": 4,
-    "per_company": {
-     "gokwik": {
-      "fetched": 72,
-      "new": 2
-     },
-     "shopflo": {
-      "fetched": 46,
-      "new": 1
-     },
-     "simpl": {
-      "fetched": 61,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 14,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-21T20:38:29+00:00",
     "status": "ok",
@@ -2437,6 +2411,32 @@
      },
      "razorpay_magic": {
       "fetched": 16,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-07T11:53:38+00:00",
+    "status": "ok",
+    "fetched": 270,
+    "new": 0,
+    "per_company": {
+     "gokwik": {
+      "fetched": 124,
+      "new": 0
+     },
+     "shopflo": {
+      "fetched": 39,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 92,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 15,
       "new": 0
      }
     },
