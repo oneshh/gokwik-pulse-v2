@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:43:50+00:00",
+ "generated_at": "2026-12-08T13:33:20+00:00",
  "today": "2026-12-08",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -1630,10 +1630,10 @@
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-08T03:43:50+00:00",
-   "status": "warn",
-   "fetched": 264,
-   "new": 2,
+   "run_at": "2026-12-08T13:33:20+00:00",
+   "status": "ok",
+   "fetched": 275,
+   "new": 0,
    "per_company": {
     "gokwik": {
      "fetched": 124,
@@ -1641,11 +1641,11 @@
     },
     "shopflo": {
      "fetched": 38,
-     "new": 1
+     "new": 0
     },
     "simpl": {
-     "fetched": 86,
-     "new": 1
+     "fetched": 97,
+     "new": 0
     },
     "razorpay_magic": {
      "fetched": 16,
@@ -1653,37 +1653,9 @@
     }
    },
    "problems": [],
-   "warnings": [
-    "bing/simpl: bad XML from bing: not well-formed (invalid token): line 1, column 41"
-   ]
+   "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-22T10:04:02+00:00",
-    "status": "ok",
-    "fetched": 196,
-    "new": 5,
-    "per_company": {
-     "gokwik": {
-      "fetched": 74,
-      "new": 1
-     },
-     "shopflo": {
-      "fetched": 45,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 62,
-      "new": 3
-     },
-     "razorpay_magic": {
-      "fetched": 15,
-      "new": 1
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-22T20:48:41+00:00",
     "status": "ok",
@@ -2446,6 +2418,32 @@
     "warnings": [
      "bing/simpl: bad XML from bing: not well-formed (invalid token): line 1, column 41"
     ]
+   },
+   {
+    "run_at": "2026-12-08T13:33:20+00:00",
+    "status": "ok",
+    "fetched": 275,
+    "new": 0,
+    "per_company": {
+     "gokwik": {
+      "fetched": 124,
+      "new": 0
+     },
+     "shopflo": {
+      "fetched": 38,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 97,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 16,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
    }
   ]
  }

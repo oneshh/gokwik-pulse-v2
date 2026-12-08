@@ -1309,5 +1309,31 @@
   "warnings": [
    "bing/simpl: bad XML from bing: not well-formed (invalid token): line 1, column 41"
   ]
+ },
+ {
+  "run_at": "2026-12-08T13:33:20+00:00",
+  "status": "ok",
+  "fetched": 275,
+  "new": 0,
+  "per_company": {
+   "gokwik": {
+    "fetched": 124,
+    "new": 0
+   },
+   "shopflo": {
+    "fetched": 38,
+    "new": 0
+   },
+   "simpl": {
+    "fetched": 97,
+    "new": 0
+   },
+   "razorpay_magic": {
+    "fetched": 16,
+    "new": 0
+   }
+  },
+  "problems": [],
+  "warnings": []
  }
 ]
