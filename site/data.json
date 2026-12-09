@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:55:33+00:00",
+ "generated_at": "2026-12-09T15:15:16+00:00",
  "today": "2026-12-09",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,12 +33,12 @@
   }
  ],
  "totals": {
-  "articles": 374,
+  "articles": 375,
   "by_company": {
    "gokwik": 177,
    "shopflo": 51,
    "simpl": 130,
-   "razorpay_magic": 19
+   "razorpay_magic": 20
   },
   "by_company_headline": {
    "gokwik": 154,
@@ -47,13 +47,13 @@
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 46.9,
+   "gokwik": 46.8,
    "shopflo": 13.5,
-   "simpl": 34.5,
-   "razorpay_magic": 5.0
+   "simpl": 34.4,
+   "razorpay_magic": 5.3
   },
-  "added_today": 1,
-  "last_30_days": 35
+  "added_today": 2,
+  "last_30_days": 36
  },
  "window": {
   "weeks": 12,
@@ -62,15 +62,15 @@
    "gokwik": 41,
    "shopflo": 2,
    "simpl": 1,
-   "razorpay_magic": 8
+   "razorpay_magic": 9
   },
   "shares": {
-   "gokwik": 78.8,
+   "gokwik": 77.4,
    "shopflo": 3.8,
    "simpl": 1.9,
-   "razorpay_magic": 15.4
+   "razorpay_magic": 17.0
   },
-  "total": 52
+  "total": 53
  },
  "window_headline": {
   "weeks": 12,
@@ -461,15 +461,15 @@
     "gokwik": 0,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 0
+    "razorpay_magic": 1
    },
    "shares": {
     "gokwik": 0.0,
     "shopflo": 0.0,
     "simpl": 0.0,
-    "razorpay_magic": 0.0
+    "razorpay_magic": 100.0
    },
-   "total": 0,
+   "total": 1,
    "headline": {
     "counts": {
      "gokwik": 0,
@@ -784,12 +784,32 @@
     "gokwik": 0,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 0
+    "razorpay_magic": 1
    },
-   "total": 0
+   "total": 1
   }
  ],
  "latest": [
+  {
+   "id": "bd2bdeaaea5b26fe",
+   "title": "Best WooCommerce Checkout Plugins to Boost Conversions and Reduce COD Returns in 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XeGtENk0xZUt2cHF1LUlTdG5rQmhYck9uRzNTUDFVSEszQ18zWWU1bEpUbnF6UTNnN3oweHRzd3drblc2TE9aU3pDU1JUenIxXzZwRnRNeWFlVndKbTJETzQzemRQN2tjMmpIckd3Q3d1NXfSAXhBVV95cUxOVm5GTDk4MkRMbDdLTW1rU1pYZVZvWmxaQmV2cGJhbUx0VDN6Zmd3UXpPOUIzakFLa0xLaWR4ajVqRkFqdUdza1B3M3puaThXMWs4UHlvTU5tQTQ1MmtHbFg3V3NBS1M4ekVYM1JsSVZuT0FyLUtDZEo?oc=5",
+   "publisher": "Shiprocket",
+   "published": "2026-12-09T07:06:23+00:00",
+   "first_seen": "2026-12-09",
+   "companies": [
+    "razorpay_magic"
+   ],
+   "outlets": [
+    "Shiprocket"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "razorpay_magic": "mention"
+   }
+  },
   {
    "id": "df7c63b51c018b30",
    "title": "Online ordering demand spikes from small towns during recent festival season as tier-2 & 3 cities race ahead",
@@ -1176,28 +1196,6 @@
     "google"
    ],
    "relevance": {
-    "gokwik": "mention"
-   }
-  },
-  {
-   "id": "c00126cd54dac549",
-   "title": "10 Best RTO Reduction Tools for D2C Brands in India (2026)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZU1HTlhxaVJNVzZXY2k1OVItc2RWcnYyNlpwQThEbF9TMWZCRk1sOTZoaXFJQkNDVndqLXRrZk9GOXNaYTBzYkY1T3VsQWJXUTdSbVNIT0NBSnB4ZWc?oc=5",
-   "publisher": "ClickPost",
-   "published": "2026-11-19T15:43:08+00:00",
-   "first_seen": "2026-11-20",
-   "companies": [
-    "razorpay_magic",
-    "gokwik"
-   ],
-   "outlets": [
-    "ClickPost"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "razorpay_magic": "mention",
     "gokwik": "mention"
    }
   }
@@ -1621,67 +1619,41 @@
   }
  ],
  "review": {
-  "company_articles": 377,
+  "company_articles": 378,
   "headline": 322,
-  "mention_only": 55,
+  "mention_only": 56,
   "excluded": 2,
   "duplicates": 0,
   "same_story_other_outlets": 71
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-09T00:55:33+00:00",
+   "run_at": "2026-12-09T15:15:16+00:00",
    "status": "ok",
-   "fetched": 272,
+   "fetched": 271,
    "new": 1,
    "per_company": {
     "gokwik": {
-     "fetched": 123,
-     "new": 1
+     "fetched": 122,
+     "new": 0
     },
     "shopflo": {
      "fetched": 38,
      "new": 0
     },
     "simpl": {
-     "fetched": 96,
+     "fetched": 95,
      "new": 0
     },
     "razorpay_magic": {
-     "fetched": 15,
-     "new": 0
+     "fetched": 16,
+     "new": 1
     }
    },
    "problems": [],
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-23T11:00:16+00:00",
-    "status": "ok",
-    "fetched": 199,
-    "new": 2,
-    "per_company": {
-     "gokwik": {
-      "fetched": 75,
-      "new": 2
-     },
-     "shopflo": {
-      "fetched": 48,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 61,
-      "new": 0
-     },
-     "razorpay_magic": {
-      "fetched": 15,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-24T01:50:23+00:00",
     "status": "ok",
@@ -2440,6 +2412,32 @@
      "razorpay_magic": {
       "fetched": 15,
       "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-09T15:15:16+00:00",
+    "status": "ok",
+    "fetched": 271,
+    "new": 1,
+    "per_company": {
+     "gokwik": {
+      "fetched": 122,
+      "new": 0
+     },
+     "shopflo": {
+      "fetched": 38,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 95,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 16,
+      "new": 1
      }
     },
     "problems": [],
