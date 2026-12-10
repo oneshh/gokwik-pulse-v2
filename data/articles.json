@@ -20,29 +20,6 @@
    "razorpay_magic": "mention"
   }
  },
- "df7c63b51c018b30": {
-  "id": "df7c63b51c018b30",
-  "title": "Online ordering demand spikes from small towns during recent festival season as tier-2 & 3 cities race ahead",
-  "url": "https://www.msn.com/en-in/news/other/online-ordering-demand-spikes-from-small-towns-during-recent-festival-season-as-tier-2-3-cities-race-ahead/ar-AA2iNZ0E",
-  "publisher": "ET Now on MSN",
-  "published": "2026-12-03T09:01:38+00:00",
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
-  "companies": [
-   "gokwik"
-  ],
-  "sources": [
-   "bing",
-   "google"
-  ],
-  "outlets": [
-   "ET Now on MSN",
-   "ET Now"
-  ],
-  "relevance": {
-   "gokwik": "mention"
-  }
- },
  "46894673fec23f57": {
   "id": "46894673fec23f57",
   "title": "Razorpay launches AI-powered payments foundation model ‘Vulcan’ for more reliable, secure transactions",
@@ -62,6 +39,29 @@
   ],
   "relevance": {
    "razorpay_magic": "mention"
+  }
+ },
+ "df7c63b51c018b30": {
+  "id": "df7c63b51c018b30",
+  "title": "Online ordering demand spikes from small towns during recent festival season as tier-2 & 3 cities race ahead",
+  "url": "https://www.msn.com/en-in/news/other/online-ordering-demand-spikes-from-small-towns-during-recent-festival-season-as-tier-2-3-cities-race-ahead/ar-AA2iNZ0E",
+  "publisher": "ET Now on MSN",
+  "published": "2026-12-02T18:03:00+00:00",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-10",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "bing",
+   "google"
+  ],
+  "outlets": [
+   "ET Now on MSN",
+   "ET Now"
+  ],
+  "relevance": {
+   "gokwik": "mention"
   }
  },
  "eff881ee3fa2b6f8": {
@@ -230,6 +230,27 @@
   ],
   "outlets": [
    "shattered.io"
+  ],
+  "relevance": {
+   "gokwik": "mention"
+  }
+ },
+ "8a1d9760347069de": {
+  "id": "8a1d9760347069de",
+  "title": "Black is good for Indian companies to make more money",
+  "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNaTlnLXNuWEcwMmdhMThTSEZGNW1UNlQtaEFvZEtYNGR0WmRUNEs2M3lhWnRsQ3luczdPN3AxdjFTcU5weHVXNURoLUlXMEJXQkZQa1lMYUhWbFZ4elIyRUdSSEVWR1ozNW5VWlJvazg0blRWb29UdXBaalpqY2JlZkFKV1dXWE1hVUpTU1JpZHY2bi1GSjIxbkdhZU54RnZ0REJKYUlMY0h5aVE0WXdaZDlsNzZwNk9xMEJ3cXZ5UTNaUXBSRWtWOTVYc1ZSM2RQLUxLVzYyV2xnYTFuSTROczhwZVY3NDRELWJMX1NkZHVWRmg0azRxZVRUaEgxRHQwYnVLN0RpN3publgzcjdFalJ4eE1BaTVvMTVDdUkySzZUekFzaC1ac0w0Sm1KMmsybV9PUzFyakp6bmNRWmxzX09SM3IyemY2QmxBa1U4bWNKb3ZLMzNMVlVlUWRaelpGbGJ4MUlMWkZVYWhoWWoyWkJjYWZUNkR0cmMtM1IydnFRVmpQM29BX3lWZnJaUTJ4RDRUc3hNdkFLeFZrZ1dtLVI0d0s1UdIBqwNBVV95cUxNaWMxOGRmQzRXeW1BVnNBZzJtakdYR295VkpUaHROUEhLRzcxQV9veXlYc0k4ZGZSMVhLSDhYeUlJSHNSZTVCRzhSRmpzelBrTzZHQU9wMFBRd29zSzUxYkctNFdaTVZMdFFPOXdVNlFLNnVjYTFZMUtLd3BTQVJjWnkyOEZrZng3NnpZdXgyRm9yM0Y3cjJQdERuUWdoRjJpRTFBTy1qMndMNGVrY2sybFNfT0gtSEpqZ0QtMFZXVTRqaDZrZHpsbXl3dzgtUXVMTFhYUUZRLW8xdzZQcExGdlJ1WHJzZkJiZm1DTDA2WFRSUDNtUlJDa196YVEwV2RDQkU0ZFVpU0U4LVVsUTBDSmFqdlRhdElCSGlUVEVKZHA3M1hJeXBiYk1TV2N4NENtYzcyMzc4d3M2U3ZvbldKd1hpVlk1RTBkUmhGZ3NkLU5wLWJBbm1tYlhtQVRWbVhYSUtlcUEwYXhwU2Rud1hRVDN1S3BLVGdILUM0RTR3UF9sZFFXakFMRFdmaF9tWll0SEk2Q0dlTG5WaFJoSWZLTWdxMlRCR05ZaXg0?oc=5",
+  "publisher": "The Economic Times",
+  "published": "2026-11-27T08:00:00+00:00",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "The Economic Times"
   ],
   "relevance": {
    "gokwik": "mention"
@@ -4075,7 +4096,7 @@
   "publisher": "Retail4growth",
   "published": "2025-07-29T07:00:00+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -4664,7 +4685,7 @@
   "publisher": "ET BrandEquity",
   "published": "2024-11-13T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -5218,7 +5239,7 @@
   "publisher": "BW Disrupt",
   "published": "2024-05-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -5239,7 +5260,7 @@
   "publisher": "Adgully",
   "published": "2024-05-01T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -5729,7 +5750,7 @@
   "publisher": "BW People",
   "published": "2023-12-18T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -5771,7 +5792,7 @@
   "publisher": "BW Marketing World",
   "published": "2023-11-29T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -5792,7 +5813,7 @@
   "publisher": "Adgully",
   "published": "2023-11-28T08:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -6003,7 +6024,7 @@
   "publisher": "ET Retail",
   "published": "2023-07-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -6424,7 +6445,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-09-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -6433,6 +6454,27 @@
   ],
   "outlets": [
    "ETHRWorld.com"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "29c345e2ea7a1a05": {
+  "id": "29c345e2ea7a1a05",
+  "title": "Gokwik names Adit Agrawal as Senior Director, Data Science",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVE9ueVhvSm4xWDVjN09tTUdCT01nUXdkb2w2cG54QzJNM1puV0JFUmhybDNSVVR5UjFwS2szcURDSzJzbGhEYWlxUVZOeFJJaHUxVVRwUUExNDlxV3lTLWlHM3ZQRFNZVlQycU5NQ3NIaGlwN09JWDN5X1VfQWMzdGxvdmYyOVRfelUxRXNtY3NLNS05bzh1NGk1Q1ptNU44QjcxcnlkUGpwVUY4elZKQllyVzlfUE9BWElrbnBR?oc=5",
+  "publisher": "Exchange4Media",
+  "published": "2022-09-06T07:00:00+00:00",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Exchange4Media"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -6508,7 +6550,7 @@
   "publisher": "Comunicaffe International",
   "published": "2022-08-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-10",
   "companies": [
    "simpl"
   ],
@@ -6657,7 +6699,7 @@
   "publisher": "afaqs!",
   "published": "2022-06-15T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -6690,6 +6732,27 @@
   ],
   "relevance": {
    "simpl": "headline"
+  }
+ },
+ "33c468d8642639b9": {
+  "id": "33c468d8642639b9",
+  "title": "E-commerce company GoKwik names Vikas Shukla as Senior Vice President - Engineering",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVFKR1JsSmFReEhmQzZoR2dPWEtBcjNEeFhsTGtPZW1IdWs2R0U3VXRUbWJ0Tmd1azhDS0RtcGI0Nlc5X0hWejdsajNMWmZTSW12U2tDRHhFUnBGZU4ya0E3UUJRVVdpelBreTRZR1RoS1lGQy12TUxXTGVvRnlfLWZ2dERVZ1pMUjA4c0lEUzBYUDBvT0dJdzFLaHlEQkdTV1NwQjUya19lNTlhY0lDeE54MktmWUg2bVlhbXoxcEhCTmFTekHSAcsBQVVfeXFMUEp1R2lYeWM1a1J6dFJMR0RtN2NjNUxXaUFpUV9YYnV1Y1hoTXBqZzBuNkFyaW1ocjNYTkZNX1FqdnNCd1NSaEVWZWFWRXVwd29WUVYzdjNNd0ptRUhaeW94TkhFaHZmNEdtREppZ0wtRjJTWU1WTlU3bGtBYzhMZjlaY3hra0JFem9FYXJJSnpfandJRmxPYzd4ZWFWUURrRmpkWGEtQVNXeUQ0c2dONk05bXBBY1BLTDQtbUE4VWFmTUdsRHlBVEUwSGM?oc=5",
+  "publisher": "Tech Observer Magazine",
+  "published": "2022-05-31T07:00:00+00:00",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Tech Observer Magazine"
+  ],
+  "relevance": {
+   "gokwik": "headline"
   }
  },
  "9c34fa5a4511094e": {
@@ -6825,7 +6888,7 @@
   "publisher": "People Matters - HR News",
   "published": "2022-05-11T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],
@@ -7019,7 +7082,7 @@
   "publisher": "ET BrandEquity",
   "published": "2022-05-01T23:57:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "companies": [
    "gokwik"
   ],

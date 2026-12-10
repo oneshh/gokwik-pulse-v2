@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:12:10+00:00",
+ "generated_at": "2026-12-10T17:06:45+00:00",
  "today": "2026-12-10",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,44 +33,44 @@
   }
  ],
  "totals": {
-  "articles": 377,
+  "articles": 380,
   "by_company": {
-   "gokwik": 178,
+   "gokwik": 181,
    "shopflo": 51,
    "simpl": 130,
    "razorpay_magic": 21
   },
   "by_company_headline": {
-   "gokwik": 155,
+   "gokwik": 157,
    "shopflo": 48,
    "simpl": 116,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 46.8,
-   "shopflo": 13.4,
-   "simpl": 34.2,
+   "gokwik": 47.3,
+   "shopflo": 13.3,
+   "simpl": 33.9,
    "razorpay_magic": 5.5
   },
-  "added_today": 2,
-  "last_30_days": 32
+  "added_today": 5,
+  "last_30_days": 33
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-21",
   "counts": {
-   "gokwik": 41,
+   "gokwik": 42,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 9
   },
   "shares": {
-   "gokwik": 77.4,
-   "shopflo": 3.8,
+   "gokwik": 77.8,
+   "shopflo": 3.7,
    "simpl": 1.9,
-   "razorpay_magic": 17.0
+   "razorpay_magic": 16.7
   },
-  "total": 53
+  "total": 54
  },
  "window_headline": {
   "weeks": 12,
@@ -392,7 +392,7 @@
    "label": "23 Nov",
    "is_current": false,
    "counts": {
-    "gokwik": 12,
+    "gokwik": 13,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -403,7 +403,7 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 12,
+   "total": 13,
    "headline": {
     "counts": {
      "gokwik": 8,
@@ -651,12 +651,12 @@
   {
    "date": "2026-11-27",
    "counts": {
-    "gokwik": 6,
+    "gokwik": 7,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 6
+   "total": 7
   },
   {
    "date": "2026-11-28",
@@ -701,22 +701,22 @@
   {
    "date": "2026-12-02",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 0
+   "total": 1
   },
   {
    "date": "2026-12-03",
    "counts": {
-    "gokwik": 1,
+    "gokwik": 0,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 1
    },
-   "total": 2
+   "total": 1
   },
   {
    "date": "2026-12-04",
@@ -811,28 +811,6 @@
    }
   },
   {
-   "id": "df7c63b51c018b30",
-   "title": "Online ordering demand spikes from small towns during recent festival season as tier-2 & 3 cities race ahead",
-   "url": "https://www.msn.com/en-in/news/other/online-ordering-demand-spikes-from-small-towns-during-recent-festival-season-as-tier-2-3-cities-race-ahead/ar-AA2iNZ0E",
-   "publisher": "ET Now on MSN",
-   "published": "2026-12-03T09:01:38+00:00",
-   "first_seen": "2026-12-05",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "ET Now on MSN",
-    "ET Now"
-   ],
-   "sources": [
-    "bing",
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "mention"
-   }
-  },
-  {
    "id": "46894673fec23f57",
    "title": "Razorpay launches AI-powered payments foundation model \u2018Vulcan\u2019 for more reliable, secure transactions",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNC1DT09OVVdmYkpBRUtfMXp5MTFUZDZMcmd3NTAySkNBakVCeU41OW0tcUpvU2tiYjBkZVhnbVJwM2hxUXZ6N09PTGhNalNZbjU2Q2hET0tVbkhiTTQtM0hJRV9PX01ZeFNUVFl6WG1nZXdBeEJaYzVsS1ZpZjh2VVZqMXY3eU1GSmFaclpUX2Q4ODJBdkQ0QXozR2N2dmhtbjhjbVVvYVh1Z09ZNWwwQlN2bnU3NXg5U1lQaklYWFdlZUU?oc=5",
@@ -850,6 +828,28 @@
    ],
    "relevance": {
     "razorpay_magic": "mention"
+   }
+  },
+  {
+   "id": "df7c63b51c018b30",
+   "title": "Online ordering demand spikes from small towns during recent festival season as tier-2 & 3 cities race ahead",
+   "url": "https://www.msn.com/en-in/news/other/online-ordering-demand-spikes-from-small-towns-during-recent-festival-season-as-tier-2-3-cities-race-ahead/ar-AA2iNZ0E",
+   "publisher": "ET Now on MSN",
+   "published": "2026-12-02T18:03:00+00:00",
+   "first_seen": "2026-12-05",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "ET Now on MSN",
+    "ET Now"
+   ],
+   "sources": [
+    "bing",
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "mention"
    }
   },
   {
@@ -1007,6 +1007,26 @@
    ],
    "outlets": [
     "shattered.io"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "mention"
+   }
+  },
+  {
+   "id": "8a1d9760347069de",
+   "title": "Black is good for Indian companies to make more money",
+   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNaTlnLXNuWEcwMmdhMThTSEZGNW1UNlQtaEFvZEtYNGR0WmRUNEs2M3lhWnRsQ3luczdPN3AxdjFTcU5weHVXNURoLUlXMEJXQkZQa1lMYUhWbFZ4elIyRUdSSEVWR1ozNW5VWlJvazg0blRWb29UdXBaalpqY2JlZkFKV1dXWE1hVUpTU1JpZHY2bi1GSjIxbkdhZU54RnZ0REJKYUlMY0h5aVE0WXdaZDlsNzZwNk9xMEJ3cXZ5UTNaUXBSRWtWOTVYc1ZSM2RQLUxLVzYyV2xnYTFuSTROczhwZVY3NDRELWJMX1NkZHVWRmg0azRxZVRUaEgxRHQwYnVLN0RpN3publgzcjdFalJ4eE1BaTVvMTVDdUkySzZUekFzaC1ac0w0Sm1KMmsybV9PUzFyakp6bmNRWmxzX09SM3IyemY2QmxBa1U4bWNKb3ZLMzNMVlVlUWRaelpGbGJ4MUlMWkZVYWhoWWoyWkJjYWZUNkR0cmMtM1IydnFRVmpQM29BX3lWZnJaUTJ4RDRUc3hNdkFLeFZrZ1dtLVI0d0s1UdIBqwNBVV95cUxNaWMxOGRmQzRXeW1BVnNBZzJtakdYR295VkpUaHROUEhLRzcxQV9veXlYc0k4ZGZSMVhLSDhYeUlJSHNSZTVCRzhSRmpzelBrTzZHQU9wMFBRd29zSzUxYkctNFdaTVZMdFFPOXdVNlFLNnVjYTFZMUtLd3BTQVJjWnkyOEZrZng3NnpZdXgyRm9yM0Y3cjJQdERuUWdoRjJpRTFBTy1qMndMNGVrY2sybFNfT0gtSEpqZ0QtMFZXVTRqaDZrZHpsbXl3dzgtUXVMTFhYUUZRLW8xdzZQcExGdlJ1WHJzZkJiZm1DTDA2WFRSUDNtUlJDa196YVEwV2RDQkU0ZFVpU0U4LVVsUTBDSmFqdlRhdElCSGlUVEVKZHA3M1hJeXBiYk1TV2N4NENtYzcyMzc4d3M2U3ZvbldKd1hpVlk1RTBkUmhGZ3NkLU5wLWJBbm1tYlhtQVRWbVhYSUtlcUEwYXhwU2Rud1hRVDN1S3BLVGdILUM0RTR3UF9sZFFXakFMRFdmaF9tWll0SEk2Q0dlTG5WaFJoSWZLTWdxMlRCR05ZaXg0?oc=5",
+   "publisher": "The Economic Times",
+   "published": "2026-11-27T08:00:00+00:00",
+   "first_seen": "2026-12-10",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "The Economic Times"
    ],
    "sources": [
     "google"
@@ -1174,27 +1194,6 @@
     "Exchange4Media"
    ],
    "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "mention"
-   }
-  },
-  {
-   "id": "10dfd1a0ee1e78a6",
-   "title": "D2C Growth Playbook: What Does It Take To Build And Scale A D2C Brand?",
-   "url": "https://www.shethepeople.tv/women-entrepreneurs/d2c-growth-playbook-what-does-it-take-to-build-and-scale-a-d2c-brand-12833681",
-   "publisher": "SheThePeople",
-   "published": "2026-11-23T01:05:00+00:00",
-   "first_seen": "2026-11-23",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "SheThePeople"
-   ],
-   "sources": [
-    "bing",
     "google"
    ],
    "relevance": {
@@ -1621,67 +1620,41 @@
   }
  ],
  "review": {
-  "company_articles": 380,
-  "headline": 323,
-  "mention_only": 57,
+  "company_articles": 383,
+  "headline": 325,
+  "mention_only": 58,
   "excluded": 2,
   "duplicates": 0,
-  "same_story_other_outlets": 71
+  "same_story_other_outlets": 73
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-10T05:12:10+00:00",
+   "run_at": "2026-12-10T17:06:45+00:00",
    "status": "ok",
-   "fetched": 270,
-   "new": 2,
+   "fetched": 267,
+   "new": 3,
    "per_company": {
     "gokwik": {
-     "fetched": 120,
-     "new": 1
+     "fetched": 119,
+     "new": 3
     },
     "shopflo": {
-     "fetched": 39,
+     "fetched": 38,
      "new": 0
     },
     "simpl": {
-     "fetched": 94,
+     "fetched": 93,
      "new": 0
     },
     "razorpay_magic": {
      "fetched": 17,
-     "new": 1
+     "new": 0
     }
    },
    "problems": [],
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-24T12:47:33+00:00",
-    "status": "ok",
-    "fetched": 249,
-    "new": 1,
-    "per_company": {
-     "gokwik": {
-      "fetched": 123,
-      "new": 0
-     },
-     "shopflo": {
-      "fetched": 50,
-      "new": 1
-     },
-     "simpl": {
-      "fetched": 60,
-      "new": 0
-     },
-     "razorpay_magic": {
-      "fetched": 16,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-24T23:37:17+00:00",
     "status": "ok",
@@ -2440,6 +2413,32 @@
      "razorpay_magic": {
       "fetched": 17,
       "new": 1
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-10T17:06:45+00:00",
+    "status": "ok",
+    "fetched": 267,
+    "new": 3,
+    "per_company": {
+     "gokwik": {
+      "fetched": 119,
+      "new": 3
+     },
+     "shopflo": {
+      "fetched": 38,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 93,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 17,
+      "new": 0
      }
     },
     "problems": [],
