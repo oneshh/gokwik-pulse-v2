@@ -1465,5 +1465,34 @@
   },
   "problems": [],
   "warnings": []
+ },
+ {
+  "run_at": "2026-12-11T18:31:27+00:00",
+  "status": "warn",
+  "fetched": 254,
+  "new": 0,
+  "per_company": {
+   "gokwik": {
+    "fetched": 120,
+    "new": 0
+   },
+   "shopflo": {
+    "fetched": 30,
+    "new": 0
+   },
+   "simpl": {
+    "fetched": 87,
+    "new": 0
+   },
+   "razorpay_magic": {
+    "fetched": 17,
+    "new": 0
+   }
+  },
+  "problems": [],
+  "warnings": [
+   "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41",
+   "bing/simpl: bad XML from bing: not well-formed (invalid token): line 1, column 41"
+  ]
  }
 ]
