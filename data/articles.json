@@ -179,7 +179,7 @@
   "publisher": "ET BrandEquity",
   "published": "2026-11-27T13:29:50+00:00",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -1774,27 +1774,6 @@
    "gokwik": "headline"
   }
  },
- "505c9765f04d4c8a": {
-  "id": "505c9765f04d4c8a",
-  "title": "GoKwik appoints Aseem Goyal as Vice President - Business for Kwik Ship",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFRDR3pvb2d4NVU1WnR0dkxMaWNqZnlDR2NWa2liMWFQUk1BdVdBQ2FGQ1ZrYWR3X29RS0k1REtKcklSNlg0akhQVGlMa2I4TDJTcnJ3Ui1MOUNYNDZtTnJrTFdVd2Fual9JQVRTbnBtRW5XOU9JQVNOTkVWVnhOdEpGcUZDSWF3c2dsWmJXYnA1dGxiUTJIeFFvT3lwV2xlN0h5Yl9BdXdYZjZHZ2tObTlORWUtbWtscThYN1BFcXF6VlJja2RiWWtXUnNvZ9IBzgFBVV95cUxQdFRDR3pvb2d4NVU1WnR0dkxMaWNqZnlDR2NWa2liMWFQUk1BdVdBQ2FGQ1ZrYWR3X29RS0k1REtKcklSNlg0akhQVGlMa2I4TDJTcnJ3Ui1MOUNYNDZtTnJrTFdVd2Fual9JQVRTbnBtRW5XOU9JQVNOTkVWVnhOdEpGcUZDSWF3c2dsWmJXYnA1dGxiUTJIeFFvT3lwV2xlN0h5Yl9BdXdYZjZHZ2tObTlORWUtbWtscThYN1BFcXF6VlJja2RiWWtXUnNvZw?oc=5",
-  "publisher": "BMI",
-  "published": "2026-07-08T07:00:00+00:00",
-  "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
-  "companies": [
-   "gokwik"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "BMI"
-  ],
-  "relevance": {
-   "gokwik": "headline"
-  }
- },
  "2cfb8026bccc984a": {
   "id": "2cfb8026bccc984a",
   "title": "GoKwik appoints Aseem Goyal as Vice President of Business for ‘Kwik Ship’",
@@ -1813,6 +1792,29 @@
   "outlets": [
    "Exchange4Media",
    "Exchange 4 Media"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "505c9765f04d4c8a": {
+  "id": "505c9765f04d4c8a",
+  "title": "GoKwik appoints Aseem Goyal as Vice President - Business for Kwik Ship",
+  "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/gokwik-appoints-aseem-goyal-as-vice-president-business-for-kwik-ship-12145224",
+  "publisher": "BMI",
+  "published": "2026-07-08T01:57:00+00:00",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "BMI",
+   "Best Media"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -1909,7 +1911,7 @@
   "publisher": "Adgully",
   "published": "2026-06-18T07:00:00+00:00",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -1972,7 +1974,7 @@
   "publisher": "Business Standard",
   "published": "2026-06-11T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "shopflo"
   ],
@@ -2479,7 +2481,7 @@
   "publisher": "newsbytesapp.com",
   "published": "2026-04-26T07:08:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "shopflo"
   ],
@@ -2564,7 +2566,7 @@
   "publisher": "money.rediff",
   "published": "2026-04-25T08:00:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "shopflo"
   ],
@@ -2586,7 +2588,7 @@
   "publisher": "rediff.com",
   "published": "2026-04-25T07:58:00+00:00",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "shopflo"
   ],
@@ -4930,6 +4932,27 @@
    "simpl": "mention"
   }
  },
+ "ad57a80202d6fdd4": {
+  "id": "ad57a80202d6fdd4",
+  "title": "Travel leads consumer spending online with 73% growth in H1’24; Gen X, Boomers power growth: Simpl’s Checkout Scan",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGR0hnSEhDTC1CN3BVT1c1SUZvS0FQUVZtYk9zRURReWRXRFdWNE05dlpkLVN5bzh1bUVDbDZCR21aLWdIV1EzVjd3QmlITUFzREhSOEFkZFhjYllQTUFEQVUxQi1FaFFSWlNzdkFiM0VEeThZaGc?oc=5",
+  "publisher": "MediaBrief",
+  "published": "2024-06-26T07:00:00+00:00",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "MediaBrief"
+  ],
+  "relevance": {
+   "simpl": "headline"
+  }
+ },
  "c9dfc48cb7617d4c": {
   "id": "c9dfc48cb7617d4c",
   "title": "Twid and GoKwik Partner to Boost D2C Brand Growth",
@@ -5644,7 +5667,7 @@
   "publisher": "Business Standard",
   "published": "2024-01-24T08:00:00+00:00",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "simpl"
   ],
@@ -5728,7 +5751,7 @@
   "publisher": "ET HospitalityWorld",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "simpl"
   ],
@@ -5843,6 +5866,27 @@
   ],
   "outlets": [
    "Adgully"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "a7db2e40b2b98384": {
+  "id": "a7db2e40b2b98384",
+  "title": "afaqs! Pause - Chirag Taneja, Co-Founder and CEO, GoKwik",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFM5ejFrbktOVlh0dzdGSi0wMjZjY0E5UHJSeVhLWUJOZ1NvcUN0RGwyaVI2LWJYbUJPWkZxSFVoUkExYzBNMEVOejd4X1lENWRKUHhCX0RBQXJsQnM3aE11WXphWVNuOG44clQ4d0lOTFk0cm5YNWYtakNNZVJPSVplOUhwTnVfSVFhR3pB?oc=5",
+  "publisher": "afaqs!",
+  "published": "2023-11-24T08:00:00+00:00",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "afaqs!"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -7036,7 +7080,7 @@
   "publisher": "The Free Press Journal",
   "published": "2022-05-10T22:50:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "shopflo"
   ],
@@ -7115,6 +7159,27 @@
   ],
   "relevance": {
    "shopflo": "headline"
+  }
+ },
+ "afcf6854ec446ecb": {
+  "id": "afcf6854ec446ecb",
+  "title": "GoKwik appoints Home Credit’s Joyeeta Ghosal as director of brand marketing",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkVPN1JTRkZJUG1UNDUtanVZWWF4SkZaX1I4d0JoUldzS0p6SnE5OVRiMjhXYzBBYWFoV2pSaXBncWVIRkRoTWw5djlZQVNXLW1acEVteDZLQ21BTUFGRzF3TlBLVEtFNVZ2MzB6Umh0ejVtWmlFeVZOQXNzOVMxb3VPeTJ2RThjM2ktZlV2aVAtYjFVNXZ2M0hHZTJvUUJJaEs1cjR2UEZYc2VMSXV4S0xIanRmeGEwM2drYnRXMkRtQ3BJZHc?oc=5",
+  "publisher": "People Matters - HR News",
+  "published": "2022-05-02T07:00:00+00:00",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "People Matters - HR News"
+  ],
+  "relevance": {
+   "gokwik": "headline"
   }
  },
  "7baaff1fb5c46027": {
@@ -7359,7 +7424,7 @@
   "publisher": "People Matters - HR News",
   "published": "2022-01-18T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -7648,27 +7713,6 @@
    "simpl": "headline"
   }
  },
- "11af18b845ad1aa0": {
-  "id": "11af18b845ad1aa0",
-  "title": "Ecommerce Enablement Startup GoKwik Raises $15 Mn In Series A Funding From Sequoia, Matrix",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHd5ZmJCTUd5U3dHVnNUTF9kX0hUcGRQeThTX2VWRE1FeHJaZ3l4cmhuUGhMdDMzYkk1QWdwakYtbnFvcGRydUU1Vzl2S2M2V1hHazJpMFQwVHdMUHJCdGNaTTZTNlN1Sl9JWU9OS0NUWFFzTHlGVHhQOWRyZGFwczdpSndKaFZkcHUwaWN3N3pfQQ?oc=5",
-  "publisher": "Inc42",
-  "published": "2021-11-17T08:00:00+00:00",
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-11-29",
-  "companies": [
-   "gokwik"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "Inc42"
-  ],
-  "relevance": {
-   "gokwik": "headline"
-  }
- },
  "a36fc0309342e868": {
   "id": "a36fc0309342e868",
   "title": "E-commerce enablement company GoKwik raises ₹112 crore in a Series A round",
@@ -7706,6 +7750,29 @@
   ],
   "outlets": [
    "Mint"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "11af18b845ad1aa0": {
+  "id": "11af18b845ad1aa0",
+  "title": "Ecommerce Enablement Startup GoKwik Raises $15 Mn In Series A Funding From Sequoia, Matrix",
+  "url": "https://inc42.com/buzz/gokwik-raises-15-mn-in-series-a-funding-for-ecommerce-enablement/",
+  "publisher": "Inc42",
+  "published": "2021-11-16T10:30:00+00:00",
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-12-12",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "Inc42",
+   "inc42.com"
   ],
   "relevance": {
    "gokwik": "headline"
