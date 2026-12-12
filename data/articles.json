@@ -351,7 +351,7 @@
   "publisher": "MediaBrief",
   "published": "2026-11-26T03:54:30+00:00",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -829,7 +829,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-11-03T06:38:37+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -938,7 +938,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-10-29T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -1191,7 +1191,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-09-11T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -1254,7 +1254,7 @@
   "publisher": "The Economic Times",
   "published": "2026-09-01T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -1401,7 +1401,7 @@
   "publisher": "Business Today",
   "published": "2026-07-29T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -1590,7 +1590,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -1769,6 +1769,27 @@
   ],
   "outlets": [
    "Adgully"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "505c9765f04d4c8a": {
+  "id": "505c9765f04d4c8a",
+  "title": "GoKwik appoints Aseem Goyal as Vice President - Business for Kwik Ship",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFRDR3pvb2d4NVU1WnR0dkxMaWNqZnlDR2NWa2liMWFQUk1BdVdBQ2FGQ1ZrYWR3X29RS0k1REtKcklSNlg0akhQVGlMa2I4TDJTcnJ3Ui1MOUNYNDZtTnJrTFdVd2Fual9JQVRTbnBtRW5XOU9JQVNOTkVWVnhOdEpGcUZDSWF3c2dsWmJXYnA1dGxiUTJIeFFvT3lwV2xlN0h5Yl9BdXdYZjZHZ2tObTlORWUtbWtscThYN1BFcXF6VlJja2RiWWtXUnNvZ9IBzgFBVV95cUxQdFRDR3pvb2d4NVU1WnR0dkxMaWNqZnlDR2NWa2liMWFQUk1BdVdBQ2FGQ1ZrYWR3X29RS0k1REtKcklSNlg0akhQVGlMa2I4TDJTcnJ3Ui1MOUNYNDZtTnJrTFdVd2Fual9JQVRTbnBtRW5XOU9JQVNOTkVWVnhOdEpGcUZDSWF3c2dsWmJXYnA1dGxiUTJIeFFvT3lwV2xlN0h5Yl9BdXdYZjZHZ2tObTlORWUtbWtscThYN1BFcXF6VlJja2RiWWtXUnNvZw?oc=5",
+  "publisher": "BMI",
+  "published": "2026-07-08T07:00:00+00:00",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "BMI"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -2164,7 +2185,7 @@
   "publisher": "MediaBrief",
   "published": "2026-05-08T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -2185,7 +2206,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-05-08T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -2206,7 +2227,7 @@
   "publisher": "The Economic Times",
   "published": "2026-05-08T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -3481,7 +3502,7 @@
   "publisher": "Indian Startup News",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "gokwik"
   ],
@@ -5044,7 +5065,7 @@
   "publisher": "YourStory.com",
   "published": "2024-06-06T04:05:00+00:00",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "simpl"
   ],
@@ -5196,7 +5217,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2024-05-08T06:49:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "simpl"
   ],
@@ -5218,7 +5239,7 @@
   "publisher": "Your Story",
   "published": "2024-05-08T03:53:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "companies": [
    "simpl"
   ],
@@ -5450,7 +5471,7 @@
   "publisher": "Inc42",
   "published": "2024-03-28T09:46:09+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "companies": [
    "shopflo",
    "simpl"
@@ -5539,7 +5560,7 @@
   "publisher": "Exchange4Media",
   "published": "2024-03-22T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "companies": [
    "simpl"
   ],
@@ -7867,7 +7888,7 @@
   "publisher": "orfonline.org",
   "published": "2020-11-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "companies": [
    "simpl"
   ],
