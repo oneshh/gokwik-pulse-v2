@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T05:16:30+00:00",
+ "generated_at": "2026-12-14T17:50:42+00:00",
  "today": "2026-12-14",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,44 +33,44 @@
   }
  ],
  "totals": {
-  "articles": 386,
+  "articles": 390,
   "by_company": {
-   "gokwik": 186,
-   "shopflo": 51,
+   "gokwik": 189,
+   "shopflo": 52,
    "simpl": 131,
    "razorpay_magic": 21
   },
   "by_company_headline": {
-   "gokwik": 162,
-   "shopflo": 48,
+   "gokwik": 164,
+   "shopflo": 49,
    "simpl": 117,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 47.8,
-   "shopflo": 13.1,
-   "simpl": 33.7,
-   "razorpay_magic": 5.4
+   "gokwik": 48.1,
+   "shopflo": 13.2,
+   "simpl": 33.3,
+   "razorpay_magic": 5.3
   },
-  "added_today": 0,
-  "last_30_days": 26
+  "added_today": 4,
+  "last_30_days": 27
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-28",
   "counts": {
-   "gokwik": 37,
+   "gokwik": 38,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 9
   },
   "shares": {
-   "gokwik": 75.5,
-   "shopflo": 4.1,
+   "gokwik": 76.0,
+   "shopflo": 4.0,
    "simpl": 2.0,
-   "razorpay_magic": 18.4
+   "razorpay_magic": 18.0
   },
-  "total": 49
+  "total": 50
  },
  "window_headline": {
   "weeks": 12,
@@ -359,7 +359,7 @@
    "label": "23 Nov",
    "is_current": false,
    "counts": {
-    "gokwik": 13,
+    "gokwik": 14,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -370,7 +370,7 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 13,
+   "total": 14,
    "headline": {
     "counts": {
      "gokwik": 8,
@@ -611,12 +611,12 @@
   {
    "date": "2026-11-27",
    "counts": {
-    "gokwik": 7,
+    "gokwik": 8,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 7
+   "total": 8
   },
   {
    "date": "2026-11-28",
@@ -1057,6 +1057,26 @@
    }
   },
   {
+   "id": "b59a044bd8fd26ec",
+   "title": "Festive carts swell 14% as Black Friday gives brands another shot at India's shopper",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUE9qXzlBaGNJMGthLVNWRWc2WG8yUXpfMGM3bDJvSV9OSnBfanVLUmRiaDlodGNHTGVvZXhUanNwYTY1bllsajlVMWJlUHlHUWFXMVlyc3VzcnVsUjBiR1lYQTFCXzIxMDBjRURVWVhZMjdFWlhlYndCbE5CYm1BbExxMUNmRC1XMkVoYlFLbzY1UVdUWDFhNkJydElpSUhxRHVxV3JXSXVETFV2WUpKUXlJczRqQU12OWN0VVQ1bTZnQzAxZEx0eU81RTlfZFdLenJ2U2dJMkhwU1nSAeABQVVfeXFMT3lieHl5MHpkNWtnLTc0aDRJc2Z2aURfMjR5cG9KQzgtR2JXLXA4VzJ5by1LeWs1MU5NQUFUWHYxbUFWTHdsZldwSUFaWC1xbXFPWmo1cF9sUmtwdFhlU3FZSEVKUFktTjhSN1VBZ21GWmt0eTR6dFZkQkp5d1YtLW1OU3RjZWhBUHZrMW5zbmhZNDA3ejVUYS1nWE8wU0ZFUHNCUDJVS01QTEkwclZsMVR5OG1IemtoT3p6MG1PQnd0RnNqdzFkcEttc0stSDlfSGw0UkNySjFUdmtYam1GODI?oc=5",
+   "publisher": "Storyboard18",
+   "published": "2026-11-27T03:03:45+00:00",
+   "first_seen": "2026-12-14",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Storyboard18"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "mention"
+   }
+  },
+  {
    "id": "e8e2397ac6a79884",
    "title": "GoKwik launches district-level e-commerce intelligence platform \u2018KwikAtlas\u2019 ahead of BFCM 2026",
    "url": "https://mediabrief.com/gokwik-launches-district-level-e-commerce-intelligence-platform-kwikatlas-ahead-of-bfcm-2026/",
@@ -1178,26 +1198,6 @@
    ],
    "relevance": {
     "gokwik": "headline"
-   }
-  },
-  {
-   "id": "237d0f6af1c25d3b",
-   "title": "How India's changing festive shopping habits are giving brands new stories to tell",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0MxN0lPTVZjOUJBQTF4di1ibTlLRkU1NmpVUGJwMXQySm1oZmE5M1VWeHRwX0dzakxnUjVZSkc2TnFRaVlEX25zRGFzRXl6eFREQVd6YzdpWW9OV3h4WVlGazY4MVFQbV9FY2ZaTElyUHdqcHREV1FyNDZhTmNET2ozcGVYak9IUnN1YUhLTGllSVZ6TVU3T3Zhc0ZzX2lFczlDZE03b2hSWHh0dXZmQUVheFVNN1A2c0ZTaEZyby1KeEFXbTJrWWNvRzBCRlBkQWlScnh6SGhFcWJq?oc=5",
-   "publisher": "Exchange4Media",
-   "published": "2026-11-25T04:00:03+00:00",
-   "first_seen": "2026-11-25",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "Exchange4Media"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "mention"
    }
   }
  ],
@@ -1620,34 +1620,34 @@
   }
  ],
  "review": {
-  "company_articles": 389,
-  "headline": 331,
-  "mention_only": 58,
+  "company_articles": 393,
+  "headline": 334,
+  "mention_only": 59,
   "excluded": 2,
   "duplicates": 0,
   "same_story_other_outlets": 78
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-14T05:16:30+00:00",
+   "run_at": "2026-12-14T17:50:42+00:00",
    "status": "ok",
-   "fetched": 272,
-   "new": 0,
+   "fetched": 276,
+   "new": 4,
    "per_company": {
     "gokwik": {
      "fetched": 121,
-     "new": 0
+     "new": 3
     },
     "shopflo": {
-     "fetched": 39,
-     "new": 0
+     "fetched": 43,
+     "new": 1
     },
     "simpl": {
-     "fetched": 97,
+     "fetched": 98,
      "new": 0
     },
     "razorpay_magic": {
-     "fetched": 15,
+     "fetched": 14,
      "new": 0
     }
    },
@@ -1655,32 +1655,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-28T10:44:18+00:00",
-    "status": "ok",
-    "fetched": 291,
-    "new": 5,
-    "per_company": {
-     "gokwik": {
-      "fetched": 128,
-      "new": 4
-     },
-     "shopflo": {
-      "fetched": 47,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 101,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 15,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-28T21:51:11+00:00",
     "status": "ok",
@@ -2443,6 +2417,32 @@
      },
      "razorpay_magic": {
       "fetched": 15,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-14T17:50:42+00:00",
+    "status": "ok",
+    "fetched": 276,
+    "new": 4,
+    "per_company": {
+     "gokwik": {
+      "fetched": 121,
+      "new": 3
+     },
+     "shopflo": {
+      "fetched": 43,
+      "new": 1
+     },
+     "simpl": {
+      "fetched": 98,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 14,
       "new": 0
      }
     },

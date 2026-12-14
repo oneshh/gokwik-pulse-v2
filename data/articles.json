@@ -179,7 +179,7 @@
   "publisher": "ET BrandEquity",
   "published": "2026-11-27T13:29:50+00:00",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -276,6 +276,27 @@
   ],
   "relevance": {
    "gokwik": "headline"
+  }
+ },
+ "b59a044bd8fd26ec": {
+  "id": "b59a044bd8fd26ec",
+  "title": "Festive carts swell 14% as Black Friday gives brands another shot at India's shopper",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUE9qXzlBaGNJMGthLVNWRWc2WG8yUXpfMGM3bDJvSV9OSnBfanVLUmRiaDlodGNHTGVvZXhUanNwYTY1bllsajlVMWJlUHlHUWFXMVlyc3VzcnVsUjBiR1lYQTFCXzIxMDBjRURVWVhZMjdFWlhlYndCbE5CYm1BbExxMUNmRC1XMkVoYlFLbzY1UVdUWDFhNkJydElpSUhxRHVxV3JXSXVETFV2WUpKUXlJczRqQU12OWN0VVQ1bTZnQzAxZEx0eU81RTlfZFdLenJ2U2dJMkhwU1nSAeABQVVfeXFMT3lieHl5MHpkNWtnLTc0aDRJc2Z2aURfMjR5cG9KQzgtR2JXLXA4VzJ5by1LeWs1MU5NQUFUWHYxbUFWTHdsZldwSUFaWC1xbXFPWmo1cF9sUmtwdFhlU3FZSEVKUFktTjhSN1VBZ21GWmt0eTR6dFZkQkp5d1YtLW1OU3RjZWhBUHZrMW5zbmhZNDA3ejVUYS1nWE8wU0ZFUHNCUDJVS01QTEkwclZsMVR5OG1IemtoT3p6MG1PQnd0RnNqdzFkcEttc0stSDlfSGw0UkNySjFUdmtYam1GODI?oc=5",
+  "publisher": "Storyboard18",
+  "published": "2026-11-27T03:03:45+00:00",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Storyboard18"
+  ],
+  "relevance": {
+   "gokwik": "mention"
   }
  },
  "e8e2397ac6a79884": {
@@ -3188,7 +3209,7 @@
   "publisher": "MediaNews4U",
   "published": "2025-12-30T08:00:00+00:00",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -3336,7 +3357,7 @@
   "publisher": "ET BrandEquity",
   "published": "2025-12-04T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -3462,7 +3483,7 @@
   "publisher": "Entrackr",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -3513,6 +3534,27 @@
   ],
   "outlets": [
    "Indian Startup News"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "e3f84bfd9ee9cca3": {
+  "id": "e3f84bfd9ee9cca3",
+  "title": "GoKwik’s Abhinav Midha steps up as CBO to propel next stage of growth amidst global expansion",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFBUdWN0M2NfcjY2V3lycWozVFE2X2tHYkp5dWY0LTRqWkFheWJvNGVOWDJHRklvRDByb1ZiQ1N3cE9BeWRhSW5NSXBidTRpOUlXVFpJMzdySDMtWUNqbDBTdEdLZk5nbS1HTEt2SXRuZVNvTGF4WlBnVlJZSldmWVFVYWVYV2xPMWo5a1dVNFpNWTFDUUN0QWVaMnBnUDJWR3dLNWRuQktXSHpMSUoxcm14RVYwMXphaWRuRkhPMXBDVFBt?oc=5",
+  "publisher": "Adgully",
+  "published": "2025-11-03T08:00:00+00:00",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Adgully"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -4119,7 +4161,7 @@
   "publisher": "Retail4growth",
   "published": "2025-07-29T07:00:00+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -4539,7 +4581,7 @@
   "publisher": "BMI",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -4699,6 +4741,27 @@
   ],
   "relevance": {
    "shopflo": "headline"
+  }
+ },
+ "198d2ed597d2de04": {
+  "id": "198d2ed597d2de04",
+  "title": "GoKwik aims to improve the shoppers’ experience from the first point of the checkout, right till its end for Plix",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdnNOZ2pMMTFFWWV2XzF4NzFlYnhNb1l4VFBtcm4yX1dKS1NmY0FzMmxZRXhpS2lnUWdLZmdIbkJ2RWlBenR4SVhGWUVoUFBvdUZkbENEV1daZnBSNEoyUW5paHdhTTNGdUtDQmQwaXVWVWpUeXZpN09LSHVMM3NVOFRKaHh2QjQ1ZlVfR2F5WUx6NlBQZFJNNjRjYmpfdkN6NW9KdmF6WWI3NWRyTUdkei02U2lpcHhOeEtxQUF6Zzh3QUpUTkZqR05ueERPWVJkRmtNWUpUWQ?oc=5",
+  "publisher": "MediaNews4U",
+  "published": "2025-03-17T07:00:00+00:00",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "MediaNews4U"
+  ],
+  "relevance": {
+   "gokwik": "headline"
   }
  },
  "6192e9fe65d67848": {
@@ -5067,7 +5130,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2024-06-06T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-14",
   "companies": [
    "simpl"
   ],
@@ -5304,7 +5367,7 @@
   "publisher": "BW Disrupt",
   "published": "2024-05-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -5325,7 +5388,7 @@
   "publisher": "Adgully",
   "published": "2024-05-01T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -5857,7 +5920,7 @@
   "publisher": "BW Marketing World",
   "published": "2023-11-29T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -5878,7 +5941,7 @@
   "publisher": "Adgully",
   "published": "2023-11-28T08:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -6503,6 +6566,27 @@
    "gokwik": "headline"
   }
  },
+ "5a5b9a327d728a16": {
+  "id": "5a5b9a327d728a16",
+  "title": "Klub partners with Shopflo to provide seamless checkout experience for its merchants",
+  "url": "https://indianstartupnews.com/news/klub-partners-with-shopflo-to-provide-seamless-checkout-experience-for-its-merchants/",
+  "publisher": "indianstartupnews",
+  "published": "2022-10-19T11:30:00+00:00",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "companies": [
+   "shopflo"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "indianstartupnews"
+  ],
+  "relevance": {
+   "shopflo": "headline"
+  }
+ },
  "b86a8590c8c5d3d8": {
   "id": "b86a8590c8c5d3d8",
   "title": "Simpl records highest growth from rentals and e-commerce in last 6 months",
@@ -6532,7 +6616,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-09-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -6700,7 +6784,7 @@
   "publisher": "Financial IT",
   "published": "2022-08-10T07:00:00+00:00",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-14",
   "companies": [
    "simpl"
   ],
@@ -6807,7 +6891,7 @@
   "publisher": "afaqs!",
   "published": "2022-06-15T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -6891,7 +6975,7 @@
   "publisher": "dtnext",
   "published": "2022-05-11T20:45:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "shopflo"
   ],
@@ -7144,7 +7228,7 @@
   "publisher": "Indiatimes",
   "published": "2022-05-10T21:02:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "shopflo"
   ],
@@ -7381,7 +7465,7 @@
   "publisher": "ET Retail",
   "published": "2022-02-08T08:00:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
@@ -7446,7 +7530,7 @@
   "publisher": "People Matters - HR News",
   "published": "2022-01-18T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "companies": [
    "gokwik"
   ],
