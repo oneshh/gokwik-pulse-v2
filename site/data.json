@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T17:50:42+00:00",
- "today": "2026-12-14",
+ "generated_at": "2026-12-15T11:38:07+00:00",
+ "today": "2026-12-15",
  "tracking_since": "2026-11-13",
  "companies": [
   {
@@ -33,44 +33,44 @@
   }
  ],
  "totals": {
-  "articles": 390,
+  "articles": 393,
   "by_company": {
-   "gokwik": 189,
+   "gokwik": 192,
    "shopflo": 52,
    "simpl": 131,
    "razorpay_magic": 21
   },
   "by_company_headline": {
-   "gokwik": 164,
+   "gokwik": 166,
    "shopflo": 49,
    "simpl": 117,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 48.1,
-   "shopflo": 13.2,
-   "simpl": 33.3,
+   "gokwik": 48.5,
+   "shopflo": 13.1,
+   "simpl": 33.1,
    "razorpay_magic": 5.3
   },
-  "added_today": 4,
-  "last_30_days": 27
+  "added_today": 3,
+  "last_30_days": 28
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-28",
   "counts": {
-   "gokwik": 38,
+   "gokwik": 39,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 9
   },
   "shares": {
-   "gokwik": 76.0,
-   "shopflo": 4.0,
+   "gokwik": 76.5,
+   "shopflo": 3.9,
    "simpl": 2.0,
-   "razorpay_magic": 18.0
+   "razorpay_magic": 17.6
   },
-  "total": 50
+  "total": 51
  },
  "window_headline": {
   "weeks": 12,
@@ -392,18 +392,18 @@
    "label": "30 Nov",
    "is_current": false,
    "counts": {
-    "gokwik": 5,
+    "gokwik": 6,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 2
    },
    "shares": {
-    "gokwik": 71.4,
+    "gokwik": 75.0,
     "shopflo": 0.0,
     "simpl": 0.0,
-    "razorpay_magic": 28.6
+    "razorpay_magic": 25.0
    },
-   "total": 7,
+   "total": 8,
    "headline": {
     "counts": {
      "gokwik": 3,
@@ -488,16 +488,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-15",
-   "counts": {
-    "gokwik": 0,
-    "shopflo": 0,
-    "simpl": 0,
-    "razorpay_magic": 0
-   },
-   "total": 0
-  },
   {
    "date": "2026-11-16",
    "counts": {
@@ -641,12 +631,12 @@
   {
    "date": "2026-11-30",
    "counts": {
-    "gokwik": 1,
+    "gokwik": 2,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 1
+   "total": 2
   },
   {
    "date": "2026-12-01",
@@ -780,6 +770,16 @@
   },
   {
    "date": "2026-12-14",
+   "counts": {
+    "gokwik": 0,
+    "shopflo": 0,
+    "simpl": 0,
+    "razorpay_magic": 0
+   },
+   "total": 0
+  },
+  {
+   "date": "2026-12-15",
    "counts": {
     "gokwik": 0,
     "shopflo": 0,
@@ -953,6 +953,26 @@
    ],
    "relevance": {
     "gokwik": "headline"
+   }
+  },
+  {
+   "id": "6bd58b08483eaa36",
+   "title": "Black Friday shopping spree: India sees 63% jump in D2C spending; US online sales hit $13.1 billion",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMVpUVEsyZjFwNFVFMUhEZHNIQkFTQWdKcnlGNkhWRjZWWlZsSEFwNW91dmRZQWp2RFJMdjN0ek9DTHNXUXZjOFFnbUJwMmRzei05cEM2eVluMHpyX0dYVC1pcFk5dEZ3TmJwMzZmaElYeEJJdnh2ZWxySkJwQkZPdmgwU2NLTWFwN0w0S0E2M284d1FyRzVxb2VBbkI4Rndka2RhYzFURm5zZ0RXOVJ2Y1RBaFUwZE1TYlZnR2JOU2RocGMzTWJFeUpaNkFTRy1md2VyeElzNW1iX3duSTlOVVEyVkdBU3RiaDVUN1dB0gHzAUFVX3lxTE5qTHlnWU9TLUZrUWEwUFh0QVV4MmVKQUxNLWZRTkFCNW1VUXRzTW9zNkQzTThkcHZJdENuTUlsSG1LM1k0bm5jZkZPcWJJcFlhS2hVTV85a0JEZ2pXY1FyQTVLREUtZnRLMlk5RmFMVEo4bmtNZkNJbTNXQkNXS0xlRU1vUlFJZU9YMGE4aEE2c0hvUUdrcHV3T3BWcEt5S1h4WEF3OTZnZ0YtVVhUblFINnd2bUV5XzZERFdjcmRDaFhCN1d1TWpkZU1BRDNhQVlLdWhMY3dUUkhiM0cyMEhETFVfamptc1ZSVGZoaGExMkFrTQ?oc=5",
+   "publisher": "Livemint",
+   "published": "2026-11-30T15:28:15+00:00",
+   "first_seen": "2026-12-15",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Livemint"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "gokwik": "mention"
    }
   },
   {
@@ -1174,26 +1194,6 @@
    ],
    "sources": [
     "google",
-    "bing"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
-  },
-  {
-   "id": "6da62cd4df38c3da",
-   "title": "GoKwik launches DealSwami to pool Black Friday deals from 20,000 D2C brands",
-   "url": "https://mediabrief.com/gokwik-launches-dealswami-to-pool-black-friday-deals-from-20000-d2c-brands/",
-   "publisher": "Mediabrief",
-   "published": "2026-11-25T16:00:00+00:00",
-   "first_seen": "2026-11-26",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "Mediabrief"
-   ],
-   "sources": [
     "bing"
    ],
    "relevance": {
@@ -1620,30 +1620,30 @@
   }
  ],
  "review": {
-  "company_articles": 393,
-  "headline": 334,
-  "mention_only": 59,
+  "company_articles": 396,
+  "headline": 336,
+  "mention_only": 60,
   "excluded": 2,
   "duplicates": 0,
   "same_story_other_outlets": 78
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-14T17:50:42+00:00",
+   "run_at": "2026-12-15T11:38:07+00:00",
    "status": "ok",
-   "fetched": 276,
-   "new": 4,
+   "fetched": 274,
+   "new": 3,
    "per_company": {
     "gokwik": {
      "fetched": 121,
      "new": 3
     },
     "shopflo": {
-     "fetched": 43,
-     "new": 1
+     "fetched": 42,
+     "new": 0
     },
     "simpl": {
-     "fetched": 98,
+     "fetched": 97,
      "new": 0
     },
     "razorpay_magic": {
@@ -1655,32 +1655,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-11-28T21:51:11+00:00",
-    "status": "ok",
-    "fetched": 253,
-    "new": 1,
-    "per_company": {
-     "gokwik": {
-      "fetched": 89,
-      "new": 0
-     },
-     "shopflo": {
-      "fetched": 49,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 100,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 15,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-11-29T10:48:24+00:00",
     "status": "ok",
@@ -2439,6 +2413,32 @@
      },
      "simpl": {
       "fetched": 98,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 14,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-15T11:38:07+00:00",
+    "status": "ok",
+    "fetched": 274,
+    "new": 3,
+    "per_company": {
+     "gokwik": {
+      "fetched": 121,
+      "new": 3
+     },
+     "shopflo": {
+      "fetched": 42,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 97,
       "new": 0
      },
      "razorpay_magic": {
