@@ -263,7 +263,7 @@
   "publisher": "The Economic Times",
   "published": "2026-11-27T08:00:00+00:00",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -829,7 +829,7 @@
   "publisher": "Business Standard",
   "published": "2026-11-09T08:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -1065,7 +1065,7 @@
   "publisher": "CXOToday.com",
   "published": "2026-10-15T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -3420,7 +3420,7 @@
   "publisher": "MediaNews4U",
   "published": "2025-11-20T08:00:00+00:00",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -3525,7 +3525,7 @@
   "publisher": "Entrackr",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -3588,7 +3588,7 @@
   "publisher": "Adgully",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -4203,7 +4203,7 @@
   "publisher": "Retail4growth",
   "published": "2025-07-29T07:00:00+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -4623,7 +4623,7 @@
   "publisher": "BMI",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -5409,7 +5409,7 @@
   "publisher": "BW Disrupt",
   "published": "2024-05-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -5430,7 +5430,7 @@
   "publisher": "Adgully",
   "published": "2024-05-01T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -5962,7 +5962,7 @@
   "publisher": "BW Marketing World",
   "published": "2023-11-29T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -5983,7 +5983,7 @@
   "publisher": "Adgully",
   "published": "2023-11-28T08:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -6004,7 +6004,7 @@
   "publisher": "afaqs!",
   "published": "2023-11-24T08:00:00+00:00",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -6679,7 +6679,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-09-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -6687,7 +6687,8 @@
    "google"
   ],
   "outlets": [
-   "ETHRWorld.com"
+   "ETHRWorld.com",
+   "ETHRWorld"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -6700,7 +6701,7 @@
   "publisher": "Exchange4Media",
   "published": "2022-09-06T07:00:00+00:00",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -6882,6 +6883,27 @@
    "gokwik": "headline"
   }
  },
+ "1e3155dc045e9e48": {
+  "id": "1e3155dc045e9e48",
+  "title": "Truecaller and GoKwik collaborate to enhance conversions and minimize returns for e-commerce brands",
+  "url": "https://www.afaqs.com/news/digital/truecaller-and-gokwik-collaborate-to-enhance-conversions-and-minimize-returns-for-e-commerce-brands",
+  "publisher": "AFAQS",
+  "published": "2022-08-04T04:16:00+00:00",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "AFAQS"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "a8ee67f27f59a439": {
   "id": "a8ee67f27f59a439",
   "title": "E-commerce enabler GoKwik appoints Amitt Sharma as its chief customer officer",
@@ -6954,7 +6976,7 @@
   "publisher": "afaqs!",
   "published": "2022-06-15T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -7396,6 +7418,27 @@
    "gokwik": "headline"
   }
  },
+ "bfe5a8ccae32b6fc": {
+  "id": "bfe5a8ccae32b6fc",
+  "title": "GoKwik appoints Amazon’s Pranav Merchant as Head of Operations",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnJtdU9acFBVMkRsSE01dm5tNmxwb2hTUGFQbzVPMXUtaVR5aHpMWUVfaFhQN3hpZ2JnUFNieUFSSnJvaTBXUDdWamdYLWM5RkNnQzZsM09UaE1rTTljX2MtcXlQMnd3Q2phYmprUEFOc3lqTl84VHUyMzNkOF9HRnMyS3kxanRyLUxnV0pMUkRJUTRVbE1GX3BUTWFSeWxCU0xaQ3ZtQjVERWlkS19jVlhYLVJkQS1RaTBFWVEtN3BERUk?oc=5",
+  "publisher": "Exchange4Media",
+  "published": "2022-04-11T07:00:00+00:00",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Exchange4Media"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "5a33cc89cb8b210f": {
   "id": "5a33cc89cb8b210f",
   "title": "Simpl appoints Chandresh Maithil as Director of Engineering",
@@ -7529,7 +7572,7 @@
   "publisher": "ET Retail",
   "published": "2022-02-08T08:00:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
@@ -7594,7 +7637,7 @@
   "publisher": "People Matters - HR News",
   "published": "2022-01-18T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "companies": [
    "gokwik"
   ],
