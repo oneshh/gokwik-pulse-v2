@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T08:42:33+00:00",
- "today": "2026-12-17",
+ "generated_at": "2026-12-17T19:13:45+00:00",
+ "today": "2026-12-18",
  "tracking_since": "2026-11-13",
  "companies": [
   {
@@ -33,44 +33,44 @@
   }
  ],
  "totals": {
-  "articles": 396,
+  "articles": 402,
   "by_company": {
-   "gokwik": 194,
+   "gokwik": 198,
    "shopflo": 52,
-   "simpl": 131,
+   "simpl": 133,
    "razorpay_magic": 22
   },
   "by_company_headline": {
-   "gokwik": 168,
+   "gokwik": 171,
    "shopflo": 49,
-   "simpl": 117,
+   "simpl": 119,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 48.6,
-   "shopflo": 13.0,
+   "gokwik": 48.9,
+   "shopflo": 12.8,
    "simpl": 32.8,
-   "razorpay_magic": 5.5
+   "razorpay_magic": 5.4
   },
-  "added_today": 1,
+  "added_today": 6,
   "last_30_days": 27
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-28",
   "counts": {
-   "gokwik": 39,
+   "gokwik": 40,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 10
   },
   "shares": {
-   "gokwik": 75.0,
+   "gokwik": 75.5,
    "shopflo": 3.8,
    "simpl": 1.9,
-   "razorpay_magic": 19.2
+   "razorpay_magic": 18.9
   },
-  "total": 52
+  "total": 53
  },
  "window_headline": {
   "weeks": 12,
@@ -458,18 +458,18 @@
    "label": "14 Dec",
    "is_current": true,
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
    "shares": {
-    "gokwik": 0.0,
+    "gokwik": 100.0,
     "shopflo": 0.0,
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 0,
+   "total": 1,
    "headline": {
     "counts": {
      "gokwik": 0,
@@ -488,16 +488,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-18",
-   "counts": {
-    "gokwik": 1,
-    "shopflo": 0,
-    "simpl": 0,
-    "razorpay_magic": 0
-   },
-   "total": 1
-  },
   {
    "date": "2026-11-19",
    "counts": {
@@ -771,12 +761,12 @@
   {
    "date": "2026-12-16",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 0
+   "total": 1
   },
   {
    "date": "2026-12-17",
@@ -787,9 +777,39 @@
     "razorpay_magic": 0
    },
    "total": 0
+  },
+  {
+   "date": "2026-12-18",
+   "counts": {
+    "gokwik": 0,
+    "shopflo": 0,
+    "simpl": 0,
+    "razorpay_magic": 0
+   },
+   "total": 0
   }
  ],
  "latest": [
+  {
+   "id": "2eb29667bac643d5",
+   "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+   "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+   "publisher": "YourStory",
+   "published": "2026-12-16T16:00:00+00:00",
+   "first_seen": "2026-12-18",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "YourStory"
+   ],
+   "sources": [
+    "bing"
+   ],
+   "relevance": {
+    "gokwik": "mention"
+   }
+  },
   {
    "id": "bd2bdeaaea5b26fe",
    "title": "Best WooCommerce Checkout Plugins to Boost Conversions and Reduce COD Returns in 2026",
@@ -1174,27 +1194,6 @@
    ],
    "sources": [
     "google"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
-  },
-  {
-   "id": "0cf46e365a31cf5e",
-   "title": "GoKwik launches DealSwami, aggregates Black Friday deals from 20,000+ Indian brands",
-   "url": "https://economictimes.indiatimes.com/industry/services/retail/gokwik-launches-dealswami-aggregates-black-friday-deals-from-20000-indian-brands/articleshow/136188737.cms",
-   "publisher": "The Economic Times",
-   "published": "2026-11-26T03:06:00+00:00",
-   "first_seen": "2026-11-27",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "The Economic Times"
-   ],
-   "sources": [
-    "google",
-    "bing"
    ],
    "relevance": {
     "gokwik": "headline"
@@ -1620,72 +1619,41 @@
   }
  ],
  "review": {
-  "company_articles": 399,
-  "headline": 338,
-  "mention_only": 61,
+  "company_articles": 405,
+  "headline": 343,
+  "mention_only": 62,
   "excluded": 2,
   "duplicates": 0,
-  "same_story_other_outlets": 79
+  "same_story_other_outlets": 80
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-17T08:42:33+00:00",
-   "status": "warn",
-   "fetched": 250,
-   "new": 1,
+   "run_at": "2026-12-17T19:13:45+00:00",
+   "status": "ok",
+   "fetched": 274,
+   "new": 6,
    "per_company": {
     "gokwik": {
-     "fetched": 111,
-     "new": 0
+     "fetched": 122,
+     "new": 4
     },
     "shopflo": {
-     "fetched": 31,
+     "fetched": 44,
      "new": 0
     },
     "simpl": {
      "fetched": 95,
-     "new": 0
+     "new": 2
     },
     "razorpay_magic": {
      "fetched": 13,
-     "new": 1
+     "new": 0
     }
    },
    "problems": [],
-   "warnings": [
-    "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
-    "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
-   ]
+   "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-02T12:37:39+00:00",
-    "status": "warn",
-    "fetched": 281,
-    "new": 3,
-    "per_company": {
-     "gokwik": {
-      "fetched": 131,
-      "new": 1
-     },
-     "shopflo": {
-      "fetched": 35,
-      "new": 1
-     },
-     "simpl": {
-      "fetched": 98,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 17,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": [
-     "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
-    ]
-   },
    {
     "run_at": "2026-12-03T00:52:04+00:00",
     "status": "ok",
@@ -2452,6 +2420,32 @@
      "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
      "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
     ]
+   },
+   {
+    "run_at": "2026-12-17T19:13:45+00:00",
+    "status": "ok",
+    "fetched": 274,
+    "new": 6,
+    "per_company": {
+     "gokwik": {
+      "fetched": 122,
+      "new": 4
+     },
+     "shopflo": {
+      "fetched": 44,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 95,
+      "new": 2
+     },
+     "razorpay_magic": {
+      "fetched": 13,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
    }
   ]
  }
