@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:17:34+00:00",
+ "generated_at": "2026-12-17T08:42:33+00:00",
  "today": "2026-12-17",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,12 +33,12 @@
   }
  ],
  "totals": {
-  "articles": 395,
+  "articles": 396,
   "by_company": {
    "gokwik": 194,
    "shopflo": 52,
    "simpl": 131,
-   "razorpay_magic": 21
+   "razorpay_magic": 22
   },
   "by_company_headline": {
    "gokwik": 168,
@@ -47,12 +47,12 @@
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 48.7,
-   "shopflo": 13.1,
-   "simpl": 32.9,
-   "razorpay_magic": 5.3
+   "gokwik": 48.6,
+   "shopflo": 13.0,
+   "simpl": 32.8,
+   "razorpay_magic": 5.5
   },
-  "added_today": 0,
+  "added_today": 1,
   "last_30_days": 27
  },
  "window": {
@@ -62,15 +62,15 @@
    "gokwik": 39,
    "shopflo": 2,
    "simpl": 1,
-   "razorpay_magic": 9
+   "razorpay_magic": 10
   },
   "shares": {
-   "gokwik": 76.5,
-   "shopflo": 3.9,
-   "simpl": 2.0,
-   "razorpay_magic": 17.6
+   "gokwik": 75.0,
+   "shopflo": 3.8,
+   "simpl": 1.9,
+   "razorpay_magic": 19.2
   },
-  "total": 51
+  "total": 52
  },
  "window_headline": {
   "weeks": 12,
@@ -164,15 +164,15 @@
     "gokwik": 1,
     "shopflo": 1,
     "simpl": 0,
-    "razorpay_magic": 0
+    "razorpay_magic": 1
    },
    "shares": {
-    "gokwik": 50.0,
-    "shopflo": 50.0,
+    "gokwik": 33.3,
+    "shopflo": 33.3,
     "simpl": 0.0,
-    "razorpay_magic": 0.0
+    "razorpay_magic": 33.3
    },
-   "total": 2,
+   "total": 3,
    "headline": {
     "counts": {
      "gokwik": 1,
@@ -1620,67 +1620,44 @@
   }
  ],
  "review": {
-  "company_articles": 398,
+  "company_articles": 399,
   "headline": 338,
-  "mention_only": 60,
+  "mention_only": 61,
   "excluded": 2,
   "duplicates": 0,
   "same_story_other_outlets": 79
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-16T22:17:34+00:00",
-   "status": "ok",
-   "fetched": 271,
-   "new": 0,
+   "run_at": "2026-12-17T08:42:33+00:00",
+   "status": "warn",
+   "fetched": 250,
+   "new": 1,
    "per_company": {
     "gokwik": {
-     "fetched": 122,
+     "fetched": 111,
      "new": 0
     },
     "shopflo": {
-     "fetched": 43,
+     "fetched": 31,
      "new": 0
     },
     "simpl": {
-     "fetched": 93,
+     "fetched": 95,
      "new": 0
     },
     "razorpay_magic": {
      "fetched": 13,
-     "new": 0
+     "new": 1
     }
    },
    "problems": [],
-   "warnings": []
+   "warnings": [
+    "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
+    "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
+   ]
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-01T19:43:47+00:00",
-    "status": "ok",
-    "fetched": 217,
-    "new": 7,
-    "per_company": {
-     "gokwik": {
-      "fetched": 96,
-      "new": 6
-     },
-     "shopflo": {
-      "fetched": 45,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 59,
-      "new": 0
-     },
-     "razorpay_magic": {
-      "fetched": 17,
-      "new": 1
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-12-02T12:37:39+00:00",
     "status": "warn",
@@ -2446,6 +2423,35 @@
     },
     "problems": [],
     "warnings": []
+   },
+   {
+    "run_at": "2026-12-17T08:42:33+00:00",
+    "status": "warn",
+    "fetched": 250,
+    "new": 1,
+    "per_company": {
+     "gokwik": {
+      "fetched": 111,
+      "new": 0
+     },
+     "shopflo": {
+      "fetched": 31,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 95,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 13,
+      "new": 1
+     }
+    },
+    "problems": [],
+    "warnings": [
+     "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
+     "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
+    ]
    }
   ]
  }
