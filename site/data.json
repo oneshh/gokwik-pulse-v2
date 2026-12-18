@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:13:45+00:00",
+ "generated_at": "2026-12-18T08:37:04+00:00",
  "today": "2026-12-18",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,61 +33,61 @@
   }
  ],
  "totals": {
-  "articles": 402,
+  "articles": 403,
   "by_company": {
-   "gokwik": 198,
+   "gokwik": 199,
    "shopflo": 52,
    "simpl": 133,
    "razorpay_magic": 22
   },
   "by_company_headline": {
-   "gokwik": 171,
+   "gokwik": 172,
    "shopflo": 49,
    "simpl": 119,
    "razorpay_magic": 4
   },
   "shares": {
-   "gokwik": 48.9,
+   "gokwik": 49.0,
    "shopflo": 12.8,
    "simpl": 32.8,
    "razorpay_magic": 5.4
   },
-  "added_today": 6,
-  "last_30_days": 27
+  "added_today": 7,
+  "last_30_days": 28
  },
  "window": {
   "weeks": 12,
   "from": "2026-09-28",
   "counts": {
-   "gokwik": 40,
+   "gokwik": 41,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 10
   },
   "shares": {
-   "gokwik": 75.5,
-   "shopflo": 3.8,
+   "gokwik": 75.9,
+   "shopflo": 3.7,
    "simpl": 1.9,
-   "razorpay_magic": 18.9
+   "razorpay_magic": 18.5
   },
-  "total": 53
+  "total": 54
  },
  "window_headline": {
   "weeks": 12,
   "from": "2026-09-28",
   "counts": {
-   "gokwik": 21,
+   "gokwik": 22,
    "shopflo": 1,
    "simpl": 1,
    "razorpay_magic": 0
   },
   "shares": {
-   "gokwik": 91.3,
-   "shopflo": 4.3,
-   "simpl": 4.3,
+   "gokwik": 91.7,
+   "shopflo": 4.2,
+   "simpl": 4.2,
    "razorpay_magic": 0.0
   },
-  "total": 23
+  "total": 24
  },
  "weeks": [
   {
@@ -458,7 +458,7 @@
    "label": "14 Dec",
    "is_current": true,
    "counts": {
-    "gokwik": 1,
+    "gokwik": 2,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -469,21 +469,21 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 1,
+   "total": 2,
    "headline": {
     "counts": {
-     "gokwik": 0,
+     "gokwik": 1,
      "shopflo": 0,
      "simpl": 0,
      "razorpay_magic": 0
     },
     "shares": {
-     "gokwik": 0.0,
+     "gokwik": 100.0,
      "shopflo": 0.0,
      "simpl": 0.0,
      "razorpay_magic": 0.0
     },
-    "total": 0
+    "total": 1
    }
   }
  ],
@@ -771,12 +771,12 @@
   {
    "date": "2026-12-17",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 0
+   "total": 1
   },
   {
    "date": "2026-12-18",
@@ -790,6 +790,27 @@
   }
  ],
  "latest": [
+  {
+   "id": "2d1ff8ff9a17e077",
+   "title": "Rewind 2026: GoKwik\u2019s Chirag Taneja decodes the major D2C shifts this year",
+   "url": "https://www.adgully.com/post/25228/rewind-2026-gokwiks-chirag-taneja-decodes-the-major-d2c-shifts-this-year",
+   "publisher": "Adgully",
+   "published": "2026-12-17T16:00:00+00:00",
+   "first_seen": "2026-12-18",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Adgully"
+   ],
+   "sources": [
+    "google",
+    "bing"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
   {
    "id": "2eb29667bac643d5",
    "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
@@ -1178,29 +1199,30 @@
    "relevance": {
     "gokwik": "headline"
    }
-  },
+  }
+ ],
+ "latest_headline": [
   {
-   "id": "c05ea2d58742c66e",
-   "title": "GoKwik DealSwami gathers Black Friday deals in one place",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNl9DSGdDQUJpNl96Uk5TejBZcXFKa01LVjZJV2dtRzBhUmJYQW9TazNrVjVBN3A3NWRPd3NuUUJ0NHFnczRGQnQyNkRDQmhBZVpodk8zczRhRmw4cFl4VTFsY3pwLVNzSWd0dXE2SU1QQVZSYWVtQ0prVmlnSnhzZGRZcVVnd3RrcVo0V3NVVnVBODN2TEEzeGZTNzhCaVU?oc=5",
-   "publisher": "MediaBrief",
-   "published": "2026-11-26T03:54:30+00:00",
-   "first_seen": "2026-11-26",
+   "id": "2d1ff8ff9a17e077",
+   "title": "Rewind 2026: GoKwik\u2019s Chirag Taneja decodes the major D2C shifts this year",
+   "url": "https://www.adgully.com/post/25228/rewind-2026-gokwiks-chirag-taneja-decodes-the-major-d2c-shifts-this-year",
+   "publisher": "Adgully",
+   "published": "2026-12-17T16:00:00+00:00",
+   "first_seen": "2026-12-18",
    "companies": [
     "gokwik"
    ],
    "outlets": [
-    "MediaBrief"
+    "Adgully"
    ],
    "sources": [
-    "google"
+    "google",
+    "bing"
    ],
    "relevance": {
     "gokwik": "headline"
    }
-  }
- ],
- "latest_headline": [
+  },
   {
    "id": "eff881ee3fa2b6f8",
    "title": "GoKwik BFCM Wrapped Reveals India's Evolving Shopping Trends",
@@ -1596,31 +1618,11 @@
    "relevance": {
     "gokwik": "headline"
    }
-  },
-  {
-   "id": "8d844f88d6bc7a30",
-   "title": "D2C brands don't need an AI team to get discovered and grow, says Shopflo",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOelBMdU91SlRKeXI2eFdhVjcwTFYxQlJCUlZmT1ZqcmlHV3g3LU5jOEpiT3YxQW55dnNfYjdsWC1PQjRvNTgxa2tOMWp0R19FQ3dFOGlUZDVlbWRqV1QyOXJiSmhULVhBck9vWktPTHU5cnduOGh3ajRJODZFeVo0MDNvM0ptMUFSQlBxYmxocw?oc=5",
-   "publisher": "YourStory.com",
-   "published": "2026-10-30T07:00:00+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "shopflo"
-   ],
-   "outlets": [
-    "YourStory.com"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "shopflo": "headline"
-   }
   }
  ],
  "review": {
-  "company_articles": 405,
-  "headline": 343,
+  "company_articles": 406,
+  "headline": 344,
   "mention_only": 62,
   "excluded": 2,
   "duplicates": 0,
@@ -1628,25 +1630,25 @@
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-17T19:13:45+00:00",
+   "run_at": "2026-12-18T08:37:04+00:00",
    "status": "ok",
-   "fetched": 274,
-   "new": 6,
+   "fetched": 264,
+   "new": 1,
    "per_company": {
     "gokwik": {
-     "fetched": 122,
-     "new": 4
+     "fetched": 120,
+     "new": 1
     },
     "shopflo": {
-     "fetched": 44,
+     "fetched": 43,
      "new": 0
     },
     "simpl": {
-     "fetched": 95,
-     "new": 2
+     "fetched": 89,
+     "new": 0
     },
     "razorpay_magic": {
-     "fetched": 13,
+     "fetched": 12,
      "new": 0
     }
    },
@@ -1654,32 +1656,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-03T00:52:04+00:00",
-    "status": "ok",
-    "fetched": 250,
-    "new": 3,
-    "per_company": {
-     "gokwik": {
-      "fetched": 131,
-      "new": 1
-     },
-     "shopflo": {
-      "fetched": 42,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 60,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 17,
-      "new": 1
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-12-03T16:48:30+00:00",
     "status": "ok",
@@ -2441,6 +2417,32 @@
      },
      "razorpay_magic": {
       "fetched": 13,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-18T08:37:04+00:00",
+    "status": "ok",
+    "fetched": 264,
+    "new": 1,
+    "per_company": {
+     "gokwik": {
+      "fetched": 120,
+      "new": 1
+     },
+     "shopflo": {
+      "fetched": 43,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 89,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 12,
       "new": 0
      }
     },
