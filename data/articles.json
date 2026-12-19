@@ -243,7 +243,7 @@
   "publisher": "ET BrandEquity",
   "published": "2026-11-27T13:29:50+00:00",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
@@ -1234,7 +1234,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-09-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
@@ -1528,7 +1528,7 @@
   "publisher": "https://www.fintechbiznews.com/",
   "published": "2026-07-28T07:21:04+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
@@ -2186,7 +2186,7 @@
   "publisher": "MediaBrief",
   "published": "2026-06-03T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
@@ -2285,6 +2285,27 @@
   ],
   "relevance": {
    "gokwik": "headline"
+  }
+ },
+ "e4d23b1abcc840b6": {
+  "id": "e4d23b1abcc840b6",
+  "title": "Pine Labs appoints Obhan Mason as legal counsel for acquisition of Shopflo",
+  "url": "https://www.financialexpress.com/business/news/pine-labs-appoints-obhan-mason-as-legal-counsel-for-acquisition-of-shopflo/4238530/",
+  "publisher": "The Financial Express",
+  "published": "2026-05-12T01:05:00+00:00",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "companies": [
+   "shopflo"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "The Financial Express"
+  ],
+  "relevance": {
+   "shopflo": "headline"
   }
  },
  "2995ee1110c3200a": {
@@ -2455,6 +2476,27 @@
    "shopflo": "headline"
   }
  },
+ "50ba9f5e31315bf1": {
+  "id": "50ba9f5e31315bf1",
+  "title": "Pine Labs: How Shopflo Acquisition Could Transform Its Margins and Boost Share Price Growth",
+  "url": "https://tradebrains.in/pine-labs-how-shopflo-acquisition-could-transform-its-margins-and-boost-share-price-growth/",
+  "publisher": "tradebrains",
+  "published": "2026-04-29T22:10:00+00:00",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "companies": [
+   "shopflo"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "tradebrains"
+  ],
+  "relevance": {
+   "shopflo": "headline"
+  }
+ },
  "29760bd7bc61e5c3": {
   "id": "29760bd7bc61e5c3",
   "title": "Pine Labs says Shopflo deal is product-led, focused on growth",
@@ -2576,6 +2618,27 @@
   ],
   "outlets": [
    "APAC Media"
+  ],
+  "relevance": {
+   "shopflo": "headline"
+  }
+ },
+ "e2aaff1e4242bda9": {
+  "id": "e2aaff1e4242bda9",
+  "title": "Pine Labs buys Shopflo to boost D2C platform",
+  "url": "https://ibsintelligence.com/ibsi-news/pine-labs-buys-shopflo-to-boost-d2c-platform/",
+  "publisher": "IBS",
+  "published": "2026-04-26T21:25:00+00:00",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "companies": [
+   "shopflo"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "IBS"
   ],
   "relevance": {
    "shopflo": "headline"
@@ -2704,27 +2767,6 @@
   ],
   "outlets": [
    "rediff.com"
-  ],
-  "relevance": {
-   "shopflo": "headline"
-  }
- },
- "c29406ec8db22406": {
-  "id": "c29406ec8db22406",
-  "title": "Pine Labs acquires ecommerce enabler Shopflo for Rs 88 crore",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeVZHZmlIeEpRQzk1a3hkOWlnbjRIS3dZeGRTM0hzLUZwMkRJZjZ5eEViNzFVY0NkcWJrT3ZaWXVTaUFRdUtpN2FxOWZ5WHZIRnkxNEViVmZuR3JESXZRRnBKSTM3WDVjSDg0emhYd1dEbjhJM0FkY3FUbGJ2VWxDYlVseUVyOWtjNS14MWdTU2lZM3dJRk94TEpaQmsyT2Y4WnN1cldLb25RREM0a2hlSzl4LUZCR3V2dUp3NXBlbVlJTFBPVE44NzNBN2VEQndGbHdKWXBuNXhMaFXSAeABQVVfeXFMUEtCNFg4dWFpUERFQ1hCTWpHc1ZfSTR0SWhwSjZfSTFocXBWUUJnenktQWt4bDlRV3pQRkdCVEFYS3NzVzlVYzJSdTZ0Z1dSWWFwY1NxNDFCMFY2ZTJYczh2dmpZcmp0UE9hRWZlUzFMX3dnaEt2MXdfRXpOR25CTlVpdFNWYVpEbk5COHkxWmZaaHBIaWFsSGpTcmttZlFEeEtaS1B6amxOamUwZzM0QmNtLWI3cjJPUlQ4TkNJY05EVTB6M2pyNEZMdVJ0a1NTQlNJamJsSWpTcUlXNjU5cGM?oc=5",
-  "publisher": "The Economic Times",
-  "published": "2026-04-25T07:00:00+00:00",
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-12-19",
-  "companies": [
-   "shopflo"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "The Economic Times"
   ],
   "relevance": {
    "shopflo": "headline"
@@ -2901,27 +2943,6 @@
    "shopflo": "headline"
   }
  },
- "fdc30932c741f2d3": {
-  "id": "fdc30932c741f2d3",
-  "title": "Pine Labs acquires Shopflo to boost D2C checkout and merchant solutions",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNenB0WTg2RWFpV0Eta1JkeERlbXU0VFgzZWFwcUg1dlE4UU96N0g2YTA4S3dEQW1xbkZZR3pUSDBCQUJ4TXJ3LUtzUVF6QWloQW5GNjJ1ajJJZEhSTWl1MFUzNWk0ejVCTzJSaTVyRnJteGZyczhkYWNCemFBeGROeGRNWDJUa1R6OUZYYkNTbm5wTFJPeFpRdXhlOHBjSzRLOEJYRFZSNmh3TnJ1NEdsaFZEUlBkemR2bnc0RHFBVUlRMUZkZVdsaWh0UdIB0gFBVV95cUxNQkpJaEtXYUxoWU94RWJFU2xQQmd6Y3ViQlhzQUhtQWNNdExDR2hoOGowamJxLUdyMmU1VUxyajloSnAybl84OXZNelNQdGNWVnhxU3I2OFhrTkstQUtSQk1jX2ZJTVFjbWJxYjhrTWlHU0FQRUdudXFmN19DUHBQRUhjQmE5aGYzQnNZdjZLVTdsb2t4N3BpUDJxYjlFemdkc2otenEtTUJEWHpNSjFzSW5QeUFVaUw5dWVlQ0NBUGktTkZ5b25PR1I4YnlubFd0bEE?oc=5",
-  "publisher": "The Financial Express",
-  "published": "2026-04-25T07:00:00+00:00",
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-19",
-  "companies": [
-   "shopflo"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "The Financial Express"
-  ],
-  "relevance": {
-   "shopflo": "headline"
-  }
- },
  "4cd052caa56b5d03": {
   "id": "4cd052caa56b5d03",
   "title": "Pine Labs acquires D2C checkout startup Shopflo in Rs 88 crore deal",
@@ -2967,6 +2988,28 @@
    "shopflo": "headline"
   }
  },
+ "fdc30932c741f2d3": {
+  "id": "fdc30932c741f2d3",
+  "title": "Pine Labs acquires Shopflo to boost D2C checkout and merchant solutions",
+  "url": "https://www.financialexpress.com/business/industry-pine-labs-acquires-shopflo-to-boost-d2c-checkout-and-merchant-solutions-4218146/",
+  "publisher": "The Financial Express",
+  "published": "2026-04-25T03:25:00+00:00",
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-19",
+  "companies": [
+   "shopflo"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "The Financial Express"
+  ],
+  "relevance": {
+   "shopflo": "headline"
+  }
+ },
  "d90a16e6446cda97": {
   "id": "d90a16e6446cda97",
   "title": "Pine Labs Approves 100% Acquisition Of Shopflo For ₹88 Crore To Boost Commerce Platform",
@@ -2985,6 +3028,29 @@
   "outlets": [
    "The Free Press Journal",
    "Free Press Journal"
+  ],
+  "relevance": {
+   "shopflo": "headline"
+  }
+ },
+ "c29406ec8db22406": {
+  "id": "c29406ec8db22406",
+  "title": "Pine Labs acquires ecommerce enabler Shopflo for Rs 88 crore",
+  "url": "https://economictimes.indiatimes.com/tech/technology/pine-labs-acquires-100-stake-in-ecommerce-enabler-shopflo-for-rs-88-crore/articleshow/130511770.cms",
+  "publisher": "The Economic Times",
+  "published": "2026-04-25T02:58:00+00:00",
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-12-19",
+  "companies": [
+   "shopflo"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "The Economic Times",
+   "Indiatimes"
   ],
   "relevance": {
    "shopflo": "headline"
@@ -4141,7 +4207,7 @@
   "publisher": "CXO Digitalpulse",
   "published": "2025-08-18T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
@@ -4772,7 +4838,7 @@
   "publisher": "Indian Startup Times",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
@@ -6007,7 +6073,7 @@
   "publisher": "BW People",
   "published": "2023-12-18T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
@@ -8125,7 +8191,7 @@
   "publisher": "Mint",
   "published": "2021-11-17T04:08:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "companies": [
    "gokwik"
   ],
