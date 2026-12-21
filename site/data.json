@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:44:18+00:00",
+ "generated_at": "2026-12-21T09:24:05+00:00",
  "today": "2026-12-21",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,26 +33,26 @@
   }
  ],
  "totals": {
-  "articles": 410,
+  "articles": 411,
   "by_company": {
    "gokwik": 200,
    "shopflo": 55,
    "simpl": 136,
-   "razorpay_magic": 22
+   "razorpay_magic": 23
   },
   "by_company_headline": {
    "gokwik": 173,
    "shopflo": 52,
    "simpl": 121,
-   "razorpay_magic": 4
+   "razorpay_magic": 5
   },
   "shares": {
-   "gokwik": 48.4,
+   "gokwik": 48.3,
    "shopflo": 13.3,
    "simpl": 32.9,
-   "razorpay_magic": 5.3
+   "razorpay_magic": 5.6
   },
-  "added_today": 0,
+  "added_today": 1,
   "last_30_days": 25
  },
  "window": {
@@ -654,9 +654,9 @@
     "gokwik": 0,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 0
+    "razorpay_magic": 1
    },
-   "total": 0
+   "total": 1
   },
   {
    "date": "2026-12-09",
@@ -664,9 +664,9 @@
     "gokwik": 0,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 1
+    "razorpay_magic": 0
    },
-   "total": 1
+   "total": 0
   },
   {
    "date": "2026-12-10",
@@ -836,7 +836,7 @@
    "title": "Best WooCommerce Checkout Plugins to Boost Conversions and Reduce COD Returns in 2026",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XeGtENk0xZUt2cHF1LUlTdG5rQmhYck9uRzNTUDFVSEszQ18zWWU1bEpUbnF6UTNnN3oweHRzd3drblc2TE9aU3pDU1JUenIxXzZwRnRNeWFlVndKbTJETzQzemRQN2tjMmpIckd3Q3d1NXfSAXhBVV95cUxOVm5GTDk4MkRMbDdLTW1rU1pYZVZvWmxaQmV2cGJhbUx0VDN6Zmd3UXpPOUIzakFLa0xLaWR4ajVqRkFqdUdza1B3M3puaThXMWs4UHlvTU5tQTQ1MmtHbFg3V3NBS1M4ekVYM1JsSVZuT0FyLUtDZEo?oc=5",
    "publisher": "Shiprocket",
-   "published": "2026-12-09T07:06:23+00:00",
+   "published": "2026-12-08T08:00:00+00:00",
    "first_seen": "2026-12-09",
    "companies": [
     "razorpay_magic"
@@ -1622,8 +1622,8 @@
   }
  ],
  "review": {
-  "company_articles": 413,
-  "headline": 350,
+  "company_articles": 414,
+  "headline": 351,
   "mention_only": 63,
   "excluded": 2,
   "duplicates": 0,
@@ -1631,58 +1631,32 @@
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-20T18:44:18+00:00",
+   "run_at": "2026-12-21T09:24:05+00:00",
    "status": "ok",
-   "fetched": 261,
-   "new": 0,
+   "fetched": 258,
+   "new": 1,
    "per_company": {
     "gokwik": {
-     "fetched": 117,
+     "fetched": 118,
      "new": 0
     },
     "shopflo": {
-     "fetched": 45,
+     "fetched": 44,
      "new": 0
     },
     "simpl": {
-     "fetched": 86,
+     "fetched": 82,
      "new": 0
     },
     "razorpay_magic": {
-     "fetched": 13,
-     "new": 0
+     "fetched": 14,
+     "new": 1
     }
    },
    "problems": [],
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-06T10:41:17+00:00",
-    "status": "ok",
-    "fetched": 274,
-    "new": 2,
-    "per_company": {
-     "gokwik": {
-      "fetched": 124,
-      "new": 1
-     },
-     "shopflo": {
-      "fetched": 39,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 95,
-      "new": 1
-     },
-     "razorpay_magic": {
-      "fetched": 16,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-12-06T22:01:12+00:00",
     "status": "ok",
@@ -2442,6 +2416,32 @@
      "razorpay_magic": {
       "fetched": 13,
       "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-21T09:24:05+00:00",
+    "status": "ok",
+    "fetched": 258,
+    "new": 1,
+    "per_company": {
+     "gokwik": {
+      "fetched": 118,
+      "new": 0
+     },
+     "shopflo": {
+      "fetched": 44,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 82,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 14,
+      "new": 1
      }
     },
     "problems": [],
