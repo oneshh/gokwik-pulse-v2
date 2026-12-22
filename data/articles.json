@@ -4131,7 +4131,7 @@
   "publisher": "Inc42",
   "published": "2025-09-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-22",
   "companies": [
    "simpl"
   ],
@@ -4888,7 +4888,7 @@
   "publisher": "thesaasnews",
   "published": "2025-06-24T01:59:00+00:00",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "companies": [
    "gokwik"
   ],
@@ -5354,7 +5354,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2024-06-06T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "companies": [
    "simpl"
   ],
@@ -5593,7 +5593,7 @@
   "publisher": "BW Disrupt",
   "published": "2024-05-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-22",
   "companies": [
    "gokwik"
   ],
@@ -6883,7 +6883,7 @@
   "publisher": "Indiatimes",
   "published": "2022-11-03T04:39:00+00:00",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-22",
   "companies": [
    "gokwik"
   ],
@@ -7672,7 +7672,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-04-11T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-22",
   "companies": [
    "gokwik"
   ],
@@ -7680,7 +7680,8 @@
    "google"
   ],
   "outlets": [
-   "ETHRWorld.com"
+   "ETHRWorld.com",
+   "ETHRWorld"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -8243,7 +8244,7 @@
   "publisher": "abp LIVE",
   "published": "2021-11-17T10:14:00+00:00",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "companies": [
    "gokwik"
   ],
