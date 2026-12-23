@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T08:58:06+00:00",
- "today": "2026-12-23",
+ "generated_at": "2026-12-23T20:07:16+00:00",
+ "today": "2026-12-24",
  "tracking_since": "2026-11-13",
  "companies": [
   {
@@ -33,61 +33,61 @@
   }
  ],
  "totals": {
-  "articles": 413,
+  "articles": 416,
   "by_company": {
-   "gokwik": 202,
+   "gokwik": 204,
    "shopflo": 55,
-   "simpl": 136,
+   "simpl": 137,
    "razorpay_magic": 23
   },
   "by_company_headline": {
-   "gokwik": 175,
+   "gokwik": 177,
    "shopflo": 52,
-   "simpl": 121,
+   "simpl": 122,
    "razorpay_magic": 5
   },
   "shares": {
-   "gokwik": 48.6,
-   "shopflo": 13.2,
+   "gokwik": 48.7,
+   "shopflo": 13.1,
    "simpl": 32.7,
    "razorpay_magic": 5.5
   },
-  "added_today": 2,
-  "last_30_days": 26
+  "added_today": 3,
+  "last_30_days": 28
  },
  "window": {
   "weeks": 12,
   "from": "2026-10-05",
   "counts": {
-   "gokwik": 43,
+   "gokwik": 45,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 10
   },
   "shares": {
-   "gokwik": 76.8,
-   "shopflo": 3.6,
-   "simpl": 1.8,
-   "razorpay_magic": 17.9
+   "gokwik": 77.6,
+   "shopflo": 3.4,
+   "simpl": 1.7,
+   "razorpay_magic": 17.2
   },
-  "total": 56
+  "total": 58
  },
  "window_headline": {
   "weeks": 12,
   "from": "2026-10-05",
   "counts": {
-   "gokwik": 24,
+   "gokwik": 26,
    "shopflo": 1,
    "simpl": 1,
    "razorpay_magic": 0
   },
   "shares": {
-   "gokwik": 92.3,
-   "shopflo": 3.8,
-   "simpl": 3.8,
+   "gokwik": 92.9,
+   "shopflo": 3.6,
+   "simpl": 3.6,
    "razorpay_magic": 0.0
   },
-  "total": 26
+  "total": 28
  },
  "weeks": [
   {
@@ -458,7 +458,7 @@
    "label": "21 Dec",
    "is_current": true,
    "counts": {
-    "gokwik": 2,
+    "gokwik": 4,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -469,10 +469,10 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 2,
+   "total": 4,
    "headline": {
     "counts": {
-     "gokwik": 2,
+     "gokwik": 4,
      "shopflo": 0,
      "simpl": 0,
      "razorpay_magic": 0
@@ -483,21 +483,11 @@
      "simpl": 0.0,
      "razorpay_magic": 0.0
     },
-    "total": 2
+    "total": 4
    }
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-24",
-   "counts": {
-    "gokwik": 0,
-    "shopflo": 0,
-    "simpl": 0,
-    "razorpay_magic": 0
-   },
-   "total": 0
-  },
   {
    "date": "2026-11-25",
    "counts": {
@@ -761,12 +751,12 @@
   {
    "date": "2026-12-21",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 0
+   "total": 1
   },
   {
    "date": "2026-12-22",
@@ -781,15 +771,46 @@
   {
    "date": "2026-12-23",
    "counts": {
-    "gokwik": 1,
+    "gokwik": 2,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 1
+   "total": 2
+  },
+  {
+   "date": "2026-12-24",
+   "counts": {
+    "gokwik": 0,
+    "shopflo": 0,
+    "simpl": 0,
+    "razorpay_magic": 0
+   },
+   "total": 0
   }
  ],
  "latest": [
+  {
+   "id": "0a28401ebf65ccec",
+   "title": "UPI beats COD for the first time in D2C as Tier 3 orders surge 83%: GoKwik report",
+   "url": "https://www.storyboard18.com/brand-marketing/upi-overtakes-cash-on-delivery-for-first-time-in-india-d2c-market-ws-l-117353.htm",
+   "publisher": "Storyboard18",
+   "published": "2026-12-23T01:57:00+00:00",
+   "first_seen": "2026-12-24",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Storyboard18"
+   ],
+   "sources": [
+    "google",
+    "bing"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
   {
    "id": "db440afa77b284da",
    "title": "UPI overtakes cash on delivery in India's D2C market: GoKwik report",
@@ -828,6 +849,26 @@
    "sources": [
     "google",
     "bing"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
+  {
+   "id": "c21a2338ee9fce6c",
+   "title": "UPI Overtakes Cash on Delivery in India\u2019s D2C Market: GoKwik",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZaW9ab21lY2x2UUxGUDUwdW5wQ1lSQWFfeFZJUW82NkliX3QwMV9SUjRfc2lNV1J2TnV2blFwTHZvcE54bzhabTRaaUExZHFvQzR6VmNfTWFmMFVLaTJGUUtiY0Z4aDlVeW5ERy1R?oc=5",
+   "publisher": "Elets BFSI",
+   "published": "2026-12-21T08:00:00+00:00",
+   "first_seen": "2026-12-24",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Elets BFSI"
+   ],
+   "sources": [
+    "google"
    ],
    "relevance": {
     "gokwik": "headline"
@@ -1159,39 +1200,21 @@
    "relevance": {
     "gokwik": "headline"
    }
-  },
+  }
+ ],
+ "latest_headline": [
   {
-   "id": "b59a044bd8fd26ec",
-   "title": "Festive carts swell 14% as Black Friday gives brands another shot at India's shopper",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUE9qXzlBaGNJMGthLVNWRWc2WG8yUXpfMGM3bDJvSV9OSnBfanVLUmRiaDlodGNHTGVvZXhUanNwYTY1bllsajlVMWJlUHlHUWFXMVlyc3VzcnVsUjBiR1lYQTFCXzIxMDBjRURVWVhZMjdFWlhlYndCbE5CYm1BbExxMUNmRC1XMkVoYlFLbzY1UVdUWDFhNkJydElpSUhxRHVxV3JXSXVETFV2WUpKUXlJczRqQU12OWN0VVQ1bTZnQzAxZEx0eU81RTlfZFdLenJ2U2dJMkhwU1nSAeABQVVfeXFMT3lieHl5MHpkNWtnLTc0aDRJc2Z2aURfMjR5cG9KQzgtR2JXLXA4VzJ5by1LeWs1MU5NQUFUWHYxbUFWTHdsZldwSUFaWC1xbXFPWmo1cF9sUmtwdFhlU3FZSEVKUFktTjhSN1VBZ21GWmt0eTR6dFZkQkp5d1YtLW1OU3RjZWhBUHZrMW5zbmhZNDA3ejVUYS1nWE8wU0ZFUHNCUDJVS01QTEkwclZsMVR5OG1IemtoT3p6MG1PQnd0RnNqdzFkcEttc0stSDlfSGw0UkNySjFUdmtYam1GODI?oc=5",
+   "id": "0a28401ebf65ccec",
+   "title": "UPI beats COD for the first time in D2C as Tier 3 orders surge 83%: GoKwik report",
+   "url": "https://www.storyboard18.com/brand-marketing/upi-overtakes-cash-on-delivery-for-first-time-in-india-d2c-market-ws-l-117353.htm",
    "publisher": "Storyboard18",
-   "published": "2026-11-27T03:03:45+00:00",
-   "first_seen": "2026-12-14",
+   "published": "2026-12-23T01:57:00+00:00",
+   "first_seen": "2026-12-24",
    "companies": [
     "gokwik"
    ],
    "outlets": [
     "Storyboard18"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "mention"
-   }
-  },
-  {
-   "id": "e8e2397ac6a79884",
-   "title": "GoKwik launches district-level e-commerce intelligence platform \u2018KwikAtlas\u2019 ahead of BFCM 2026",
-   "url": "https://mediabrief.com/gokwik-launches-district-level-e-commerce-intelligence-platform-kwikatlas-ahead-of-bfcm-2026/",
-   "publisher": "MediaBrief",
-   "published": "2026-11-27T02:12:00+00:00",
-   "first_seen": "2026-11-27",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "MediaBrief"
    ],
    "sources": [
     "google",
@@ -1200,9 +1223,7 @@
    "relevance": {
     "gokwik": "headline"
    }
-  }
- ],
- "latest_headline": [
+  },
   {
    "id": "db440afa77b284da",
    "title": "UPI overtakes cash on delivery in India's D2C market: GoKwik report",
@@ -1241,6 +1262,26 @@
    "sources": [
     "google",
     "bing"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
+  {
+   "id": "c21a2338ee9fce6c",
+   "title": "UPI Overtakes Cash on Delivery in India\u2019s D2C Market: GoKwik",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZaW9ab21lY2x2UUxGUDUwdW5wQ1lSQWFfeFZJUW82NkliX3QwMV9SUjRfc2lNV1J2TnV2blFwTHZvcE54bzhabTRaaUExZHFvQzR6VmNfTWFmMFVLaTJGUUtiY0Z4aDlVeW5ERy1R?oc=5",
+   "publisher": "Elets BFSI",
+   "published": "2026-12-21T08:00:00+00:00",
+   "first_seen": "2026-12-24",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "Elets BFSI"
+   ],
+   "sources": [
+    "google"
    ],
    "relevance": {
     "gokwik": "headline"
@@ -1579,75 +1620,34 @@
    "relevance": {
     "gokwik": "headline"
    }
-  },
-  {
-   "id": "a41ff7572cf3c8ba",
-   "title": "GoKwik Announces \u20b97.57 Crore Employee ESOP Liquidity",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGN0bXNHdVRNT0dMQkZtR2ZldkZsLTRFZXFTNVpibDJxVkV5b3J5ZVdHQkJ6eVlBVTRvTFNoeXVJS1dDeXlXNTlUVWFDUkpvVHA3SWhaZzJnYXJQbjFWR25DZkhWV293eTF1ZUM2TmpFR2xNYV9oZEF4X1Etd1NKcFc3Rl8tWDRHRmtRcVZDOTg2czhuZ0RuMVRvMkNScHJSd2NBUm9sRmZCZk5ObkNDVlRETFVVR0xma3ZJODZ1RTd6Yk5ldUl4dEFnUE5Qam14d2NBU0FMdGdYcjRU?oc=5",
-   "publisher": "Passionate In Marketing",
-   "published": "2026-11-03T06:38:37+00:00",
-   "first_seen": "2026-12-02",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "Passionate In Marketing"
-   ],
-   "sources": [
-    "google"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
-  },
-  {
-   "id": "6f0e6df4959877b5",
-   "title": "GoKwik Offers Rs 7.57 Cr ESOP Liquidity To 69 Employees",
-   "url": "https://www.bwpeople.in/article/gokwik-offers-rs-7-57-cr-esop-liquidity-to-69-employees-631850",
-   "publisher": "BW People",
-   "published": "2026-11-02T16:00:00+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "BW People"
-   ],
-   "sources": [
-    "google",
-    "bing"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
   }
  ],
  "review": {
-  "company_articles": 416,
-  "headline": 353,
+  "company_articles": 419,
+  "headline": 356,
   "mention_only": 63,
   "excluded": 2,
   "duplicates": 0,
-  "same_story_other_outlets": 80
+  "same_story_other_outlets": 81
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-23T08:58:06+00:00",
+   "run_at": "2026-12-23T20:07:16+00:00",
    "status": "ok",
-   "fetched": 264,
-   "new": 1,
+   "fetched": 267,
+   "new": 3,
    "per_company": {
     "gokwik": {
-     "fetched": 119,
-     "new": 1
+     "fetched": 121,
+     "new": 2
     },
     "shopflo": {
-     "fetched": 44,
+     "fetched": 43,
      "new": 0
     },
     "simpl": {
-     "fetched": 87,
-     "new": 0
+     "fetched": 89,
+     "new": 1
     },
     "razorpay_magic": {
      "fetched": 14,
@@ -1658,32 +1658,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-09T00:55:33+00:00",
-    "status": "ok",
-    "fetched": 272,
-    "new": 1,
-    "per_company": {
-     "gokwik": {
-      "fetched": 123,
-      "new": 1
-     },
-     "shopflo": {
-      "fetched": 38,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 96,
-      "new": 0
-     },
-     "razorpay_magic": {
-      "fetched": 15,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-12-09T15:15:16+00:00",
     "status": "ok",
@@ -2437,6 +2411,32 @@
      "simpl": {
       "fetched": 87,
       "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 14,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-23T20:07:16+00:00",
+    "status": "ok",
+    "fetched": 267,
+    "new": 3,
+    "per_company": {
+     "gokwik": {
+      "fetched": 121,
+      "new": 2
+     },
+     "shopflo": {
+      "fetched": 43,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 89,
+      "new": 1
      },
      "razorpay_magic": {
       "fetched": 14,
