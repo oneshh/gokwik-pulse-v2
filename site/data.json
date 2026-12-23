@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:29:47+00:00",
+ "generated_at": "2026-12-23T08:58:06+00:00",
  "today": "2026-12-23",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,61 +33,61 @@
   }
  ],
  "totals": {
-  "articles": 412,
+  "articles": 413,
   "by_company": {
-   "gokwik": 201,
+   "gokwik": 202,
    "shopflo": 55,
    "simpl": 136,
    "razorpay_magic": 23
   },
   "by_company_headline": {
-   "gokwik": 174,
+   "gokwik": 175,
    "shopflo": 52,
    "simpl": 121,
    "razorpay_magic": 5
   },
   "shares": {
-   "gokwik": 48.4,
-   "shopflo": 13.3,
-   "simpl": 32.8,
+   "gokwik": 48.6,
+   "shopflo": 13.2,
+   "simpl": 32.7,
    "razorpay_magic": 5.5
   },
-  "added_today": 1,
-  "last_30_days": 25
+  "added_today": 2,
+  "last_30_days": 26
  },
  "window": {
   "weeks": 12,
   "from": "2026-10-05",
   "counts": {
-   "gokwik": 42,
+   "gokwik": 43,
    "shopflo": 2,
    "simpl": 1,
    "razorpay_magic": 10
   },
   "shares": {
-   "gokwik": 76.4,
+   "gokwik": 76.8,
    "shopflo": 3.6,
    "simpl": 1.8,
-   "razorpay_magic": 18.2
+   "razorpay_magic": 17.9
   },
-  "total": 55
+  "total": 56
  },
  "window_headline": {
   "weeks": 12,
   "from": "2026-10-05",
   "counts": {
-   "gokwik": 23,
+   "gokwik": 24,
    "shopflo": 1,
    "simpl": 1,
    "razorpay_magic": 0
   },
   "shares": {
-   "gokwik": 92.0,
-   "shopflo": 4.0,
-   "simpl": 4.0,
+   "gokwik": 92.3,
+   "shopflo": 3.8,
+   "simpl": 3.8,
    "razorpay_magic": 0.0
   },
-  "total": 25
+  "total": 26
  },
  "weeks": [
   {
@@ -458,7 +458,7 @@
    "label": "21 Dec",
    "is_current": true,
    "counts": {
-    "gokwik": 1,
+    "gokwik": 2,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
@@ -469,10 +469,10 @@
     "simpl": 0.0,
     "razorpay_magic": 0.0
    },
-   "total": 1,
+   "total": 2,
    "headline": {
     "counts": {
-     "gokwik": 1,
+     "gokwik": 2,
      "shopflo": 0,
      "simpl": 0,
      "razorpay_magic": 0
@@ -483,7 +483,7 @@
      "simpl": 0.0,
      "razorpay_magic": 0.0
     },
-    "total": 1
+    "total": 2
    }
   }
  ],
@@ -781,15 +781,36 @@
   {
    "date": "2026-12-23",
    "counts": {
-    "gokwik": 0,
+    "gokwik": 1,
     "shopflo": 0,
     "simpl": 0,
     "razorpay_magic": 0
    },
-   "total": 0
+   "total": 1
   }
  ],
  "latest": [
+  {
+   "id": "db440afa77b284da",
+   "title": "UPI overtakes cash on delivery in India's D2C market: GoKwik report",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/the-pitch-report/upi-overtakes-cash-on-delivery-in-indias-d2c-market-gokwik-report/136971011",
+   "publisher": "ET BrandEquity",
+   "published": "2026-12-22T21:53:00+00:00",
+   "first_seen": "2026-12-23",
+   "companies": [
+    "gokwik"
+   ],
+   "outlets": [
+    "ET BrandEquity"
+   ],
+   "sources": [
+    "google",
+    "bing"
+   ],
+   "relevance": {
+    "gokwik": "headline"
+   }
+  },
   {
    "id": "a8d86fd35345934e",
    "title": "UPI Overtakes Cash on Delivery on India's D2C Websites for the First Time, as per The State of D2C in India 2026 by GoKwik",
@@ -1179,19 +1200,21 @@
    "relevance": {
     "gokwik": "headline"
    }
-  },
+  }
+ ],
+ "latest_headline": [
   {
-   "id": "fa7d0600ea299457",
-   "title": "Black Friday D2C Spending Rises 63% as Orders Jump 55%: GoKwik",
-   "url": "https://www.medianews4u.com/black-friday-d2c-spending-rises-63-as-orders-jump-55-gokwik/",
-   "publisher": "MediaNews4U",
-   "published": "2026-11-27T01:23:00+00:00",
-   "first_seen": "2026-11-27",
+   "id": "db440afa77b284da",
+   "title": "UPI overtakes cash on delivery in India's D2C market: GoKwik report",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/the-pitch-report/upi-overtakes-cash-on-delivery-in-indias-d2c-market-gokwik-report/136971011",
+   "publisher": "ET BrandEquity",
+   "published": "2026-12-22T21:53:00+00:00",
+   "first_seen": "2026-12-23",
    "companies": [
     "gokwik"
    ],
    "outlets": [
-    "MediaNews4U"
+    "ET BrandEquity"
    ],
    "sources": [
     "google",
@@ -1200,9 +1223,7 @@
    "relevance": {
     "gokwik": "headline"
    }
-  }
- ],
- "latest_headline": [
+  },
   {
    "id": "a8d86fd35345934e",
    "title": "UPI Overtakes Cash on Delivery on India's D2C Websites for the First Time, as per The State of D2C in India 2026 by GoKwik",
@@ -1599,34 +1620,11 @@
    "relevance": {
     "gokwik": "headline"
    }
-  },
-  {
-   "id": "189dd8cf638fc079",
-   "title": "GoKwik\u2019s earliest ESOP holders are expected to get 9x average returns",
-   "url": "https://hr.economictimes.indiatimes.com/news/industry/gokwiks-earliest-esop-holders-are-expected-to-get-9x-average-returns/135461821",
-   "publisher": "ETHRWorld.com",
-   "published": "2026-11-02T04:25:00+00:00",
-   "first_seen": "2026-11-13",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "ETHRWorld.com",
-    "ETHRWorld",
-    "hr.economictimes.indiatimes"
-   ],
-   "sources": [
-    "google",
-    "bing"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
   }
  ],
  "review": {
-  "company_articles": 415,
-  "headline": 352,
+  "company_articles": 416,
+  "headline": 353,
   "mention_only": 63,
   "excluded": 2,
   "duplicates": 0,
@@ -1634,13 +1632,13 @@
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-22T20:29:47+00:00",
+   "run_at": "2026-12-23T08:58:06+00:00",
    "status": "ok",
-   "fetched": 257,
+   "fetched": 264,
    "new": 1,
    "per_company": {
     "gokwik": {
-     "fetched": 116,
+     "fetched": 119,
      "new": 1
     },
     "shopflo": {
@@ -1648,7 +1646,7 @@
      "new": 0
     },
     "simpl": {
-     "fetched": 83,
+     "fetched": 87,
      "new": 0
     },
     "razorpay_magic": {
@@ -1660,32 +1658,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-08T13:33:20+00:00",
-    "status": "ok",
-    "fetched": 275,
-    "new": 0,
-    "per_company": {
-     "gokwik": {
-      "fetched": 124,
-      "new": 0
-     },
-     "shopflo": {
-      "fetched": 38,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 97,
-      "new": 0
-     },
-     "razorpay_magic": {
-      "fetched": 16,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-12-09T00:55:33+00:00",
     "status": "ok",
@@ -2438,6 +2410,32 @@
      },
      "simpl": {
       "fetched": 83,
+      "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 14,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-23T08:58:06+00:00",
+    "status": "ok",
+    "fetched": 264,
+    "new": 1,
+    "per_company": {
+     "gokwik": {
+      "fetched": 119,
+      "new": 1
+     },
+     "shopflo": {
+      "fetched": 44,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 87,
       "new": 0
      },
      "razorpay_magic": {

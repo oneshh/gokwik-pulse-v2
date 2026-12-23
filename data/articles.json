@@ -1,4 +1,26 @@
 {
+ "db440afa77b284da": {
+  "id": "db440afa77b284da",
+  "title": "UPI overtakes cash on delivery in India's D2C market: GoKwik report",
+  "url": "https://brandequity.economictimes.indiatimes.com/news/the-pitch-report/upi-overtakes-cash-on-delivery-in-indias-d2c-market-gokwik-report/136971011",
+  "publisher": "ET BrandEquity",
+  "published": "2026-12-22T21:53:00+00:00",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "ET BrandEquity"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "a8d86fd35345934e": {
   "id": "a8d86fd35345934e",
   "title": "UPI Overtakes Cash on Delivery on India's D2C Websites for the First Time, as per The State of D2C in India 2026 by GoKwik",
@@ -2025,7 +2047,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2026-06-18T07:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "companies": [
    "gokwik"
   ],
@@ -2365,7 +2387,7 @@
   "publisher": "MediaBrief",
   "published": "2026-05-08T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "companies": [
    "gokwik"
   ],
@@ -2701,7 +2723,7 @@
   "publisher": "newsbytesapp.com",
   "published": "2026-04-26T07:08:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "companies": [
    "shopflo"
   ],
@@ -2850,7 +2872,7 @@
   "publisher": "BusinessLine",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "companies": [
    "shopflo"
   ],
@@ -4154,7 +4176,7 @@
   "publisher": "Inc42",
   "published": "2025-09-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "companies": [
    "simpl"
   ],
@@ -4799,27 +4821,6 @@
    "gokwik": "headline"
   }
  },
- "a6d2ddb2215ad1e4": {
-  "id": "a6d2ddb2215ad1e4",
-  "title": "GoKwik raises $13 million to boost global expansion and AI-led growth",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbDBzdVNVMEdpazlXZnloMldjbDBTUS1Rb2tUaVZCZDBEQndjZWFJVEF5RzFWZURib1JRR3RIN1Y5WUkxRVZFcHFCQzVxSUI0c2RBQV9fdFRWaGlhSlpJTlZpeks0cDE3dUpUdmUybTQ1SjRwMEVIaXoxQlVORDBES0daanN1NEM5dU41WmRMbXRTSkNqaTVZMGUyQUZrYWxFMms2d0UzRG5IaXlpLVozd00xVExidkduWHRlT3RNSF9JLXpVOGJybnlR0gHKAUFVX3lxTE1sMHN1U1UwR2lrOVdmeWgyV2NsMFNRLVFva1RpVkJkMERCd2NlYUlUQXlHMVZlRGJvUlFHdEg3VjlZSTFFVkVwcUJDNXFJQjRzZEFBX190VFZoaWFKWklOVml6SzRwMTd1SlR2ZTJtNDVKNHAwRUhpejFCVU5EMERLR1pqc3U0Qzl1TjVaZExtdFNKQ2ppNVkwZTJBRmthbEUyazZ3RTNEbkhpeWktWjN3TTFUTGJ2R25YdGVPdE1IX0ktelU4YnJueVE?oc=5",
-  "publisher": "BMI",
-  "published": "2025-06-24T07:00:00+00:00",
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-12-21",
-  "companies": [
-   "gokwik"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "BMI"
-  ],
-  "relevance": {
-   "gokwik": "headline"
-  }
- },
  "9364443c1f0325dc": {
   "id": "9364443c1f0325dc",
   "title": "E-commerce enabler GoKwik raises $13 Mn led by RTP Global",
@@ -4920,6 +4921,29 @@
   ],
   "outlets": [
    "thesaasnews"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "a6d2ddb2215ad1e4": {
+  "id": "a6d2ddb2215ad1e4",
+  "title": "GoKwik raises $13 million to boost global expansion and AI-led growth",
+  "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/gokwik-raises-13-million-to-boost-global-expansion-and-ai-led-growth-9396725",
+  "publisher": "BMI",
+  "published": "2025-06-24T00:55:00+00:00",
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-12-23",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "BMI",
+   "Best Media"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -5916,7 +5940,7 @@
   "publisher": "Exchange4Media",
   "published": "2024-03-22T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "companies": [
    "simpl"
   ],
@@ -8267,7 +8291,7 @@
   "publisher": "abp LIVE",
   "published": "2021-11-17T10:14:00+00:00",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "companies": [
    "gokwik"
   ],
@@ -8460,7 +8484,7 @@
   "publisher": "Inc42",
   "published": "2021-03-11T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "companies": [
    "simpl"
   ],
@@ -8523,7 +8547,7 @@
   "publisher": "orfonline.org",
   "published": "2020-11-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "companies": [
    "simpl"
   ],
