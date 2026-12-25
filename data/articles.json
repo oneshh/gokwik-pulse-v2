@@ -1,4 +1,26 @@
 {
+ "6bd10f7031608425": {
+  "id": "6bd10f7031608425",
+  "title": "UPI overtakes cash on delivery on D2C websites for first time: GoKwik report",
+  "url": "https://www.medianews4u.com/upi-overtakes-cash-on-delivery-on-d2c-websites-for-first-time-gokwik-report/",
+  "publisher": "MediaNews4U",
+  "published": "2026-12-24T16:00:00+00:00",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "MediaNews4U"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "13155d15d0d1ebdd": {
   "id": "13155d15d0d1ebdd",
   "title": "2026 IN REVIEW | Why does India shop at 10 pm? Inside the buying habits of 5.72 crore shoppers",
@@ -1386,7 +1408,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-09-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "gokwik"
   ],
@@ -2871,7 +2893,7 @@
   "publisher": "varindia",
   "published": "2026-04-26T07:00:00+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-25",
   "companies": [
    "shopflo"
   ],
@@ -3228,7 +3250,8 @@
   ],
   "outlets": [
    "The Economic Times",
-   "Indiatimes"
+   "Indiatimes",
+   "MSN"
   ],
   "relevance": {
    "shopflo": "headline"
@@ -3920,7 +3943,7 @@
   "publisher": "Indian Startup News",
   "published": "2025-10-03T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "simpl"
   ],
@@ -5252,7 +5275,7 @@
   "publisher": "The Financial Express",
   "published": "2024-09-10T03:39:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "gokwik"
   ],
@@ -5537,6 +5560,27 @@
   ],
   "outlets": [
    "The Economic Times"
+  ],
+  "relevance": {
+   "simpl": "headline"
+  }
+ },
+ "4312e4e617047bae": {
+  "id": "4312e4e617047bae",
+  "title": "BNPL startup Simpl undertakes second round of layoffs in less than a month",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2p6SXBZTjVVNU5meXk3U19nWmg3VXJqc0JvQW14VmlXN09Bc3ZOa2NzOU1sMUdPZHR5clVfeldzVndkWFhESDU1bUdzZHEyem1NOWR2NjRBTEFBM20tVlctLVdQbU04MXcybENaSlVpclFLWTBWc1RhTWtTN2QwWG5nTWN0Z21GZVhtZEZZZDlydmFDa3pyY3lBbHp1VnlTTVN5MGlvTXVjUlV3Yi1KSzFKZzFwR2FNcGx3OFk1ZWtjTWZTVk9QYVVyYmNLMnBVbU9XMjlubzZJZFXSAeABQVVfeXFMTTA5TkZKN25jeWpfdjI1M1NEX0Q5UHdSVi1sZXAyWDJMZFJKbGF6NDh5RV9kQ29hU0RQT0VXRzBuWDhwVy1NaDM2NFJMb240ekZ4S29ULWdoeEp1YmhFSHMwM3hITEVLeDBUbGtab3NRMEc2VGhDM1NMaVF5SDRlcDMycDVBdy1kNG83UW12Vl9yeWtmVWJHd0FoSU0yREdsR0NHdGRDMExWSC1XZXU3Sml0MDh4WjdLNHk1bTVTVDBTSWtnT1BNLU9vTkZrNC1GejNxc0w0VEIyWGpfNjN6RzM?oc=5",
+  "publisher": "Business Standard",
+  "published": "2024-06-06T07:00:00+00:00",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Business Standard"
   ],
   "relevance": {
    "simpl": "headline"
@@ -6257,7 +6301,7 @@
   "publisher": "CNBC TV18",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-25",
   "companies": [
    "simpl"
   ],
@@ -7078,7 +7122,7 @@
   "publisher": "indianstartupnews",
   "published": "2022-10-19T11:30:00+00:00",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "shopflo"
   ],
@@ -8101,7 +8145,7 @@
   "publisher": "Exchange 4 Media",
   "published": "2022-01-19T03:58:00+00:00",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "gokwik"
   ],
@@ -8439,7 +8483,7 @@
   "publisher": "abp LIVE",
   "published": "2021-11-17T10:14:00+00:00",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "gokwik"
   ],
@@ -8481,7 +8525,7 @@
   "publisher": "Mint",
   "published": "2021-11-17T02:49:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "gokwik"
   ],
@@ -8546,7 +8590,7 @@
   "publisher": "The Financial Express",
   "published": "2021-11-08T23:58:00+00:00",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "companies": [
    "gokwik"
   ],
