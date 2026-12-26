@@ -28,7 +28,7 @@
   "publisher": "Open Magazine",
   "published": "2026-12-24T06:33:28+00:00",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "companies": [
    "gokwik"
   ],
@@ -374,7 +374,7 @@
   "publisher": "Livemint",
   "published": "2026-11-30T08:00:00+00:00",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "companies": [
    "gokwik"
   ],
@@ -1829,7 +1829,7 @@
   "publisher": "CNBC TV18",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "companies": [
    "gokwik"
   ],
@@ -3351,7 +3351,7 @@
   "publisher": "Dailyhunt",
   "published": "2026-03-17T15:02:56+00:00",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "companies": [
    "simpl"
   ],
@@ -3944,7 +3944,7 @@
   "publisher": "Indian Startup News",
   "published": "2025-10-03T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "companies": [
    "simpl"
   ],
@@ -6386,7 +6386,7 @@
   "publisher": "Adgully",
   "published": "2023-11-28T08:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "companies": [
    "gokwik"
   ],
@@ -6500,6 +6500,27 @@
   ],
   "outlets": [
    "Indian Startup News"
+  ],
+  "relevance": {
+   "simpl": "headline"
+  }
+ },
+ "63ae2fb7289dc597": {
+  "id": "63ae2fb7289dc597",
+  "title": "Road travel surges in India ahead of festive season: Simpl Checkout report",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUjJ5Vmd4XzFtSkdaYW1qLXd4dF9CVkFYMlJaV1FNdGRDd3JZUndoOWZXRzlTUlZZVWlRRlFKSUVDNEJiTnhJRU4yT1l6SmFuMUlUNDJwQ0dnZjRiR1FpZUp2blczZGVHd0lLNHJHbTl3elRVWDRmSlp4WDJtR3dOSlhHWFEycURzb29wODUxX0toQ0NnUUs5TnRta0dnR2pnRjBuVjF3Q0J1OU9QTlVycnhyMDk2bmR2MzJxTmJCUnRHTnFROTVJ0gHMAUFVX3lxTE55cDlaNlhDTWVwaF9MMWlUVzBGQ24zWGtDdGZpckxCTlZUT0ZMX3JNV0VSUG1rZVp0bjJqdVRZRXE3dDl3ZUc0dlB1QkhWMFRpcHNTZUxtak5HbVM5OWNMOWh5N0lHR1NRZjBXWU5sOWJreDJrX015c3lFRzR0ZTZfbHhvUEhTczJoMTdkQUk1MF84UmQ0YlcxVU1jdkoxb2JFUEI1Wmc1YklVaWFYWTlVNVlGdmlsSjJmWFVYNktub1BweE5LUmpFLXhwNg?oc=5",
+  "publisher": "Livemint",
+  "published": "2023-09-20T07:00:00+00:00",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Livemint"
   ],
   "relevance": {
    "simpl": "headline"
@@ -7060,7 +7081,7 @@
   "publisher": "Forbes India",
   "published": "2022-11-15T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "companies": [
    "gokwik"
   ],
@@ -7123,7 +7144,7 @@
   "publisher": "indianstartupnews",
   "published": "2022-10-19T11:30:00+00:00",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "companies": [
    "shopflo"
   ],
@@ -7159,28 +7180,6 @@
    "simpl": "headline"
   }
  },
- "68175102f2ef03e2": {
-  "id": "68175102f2ef03e2",
-  "title": "Gokwik appoints Adit Agrawal as Senior Director - Data Science",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkQyMU90eW40eDhlYUdNY1lfVEZLbXU2a19Jbll3MEpKRGFTdU5qNWJWT3lyRko5VnRlcTA1UDRva1lLR2FoYVRtZEZyb3FZZUZ3N3A3SlpnR29MSmM4S2xmMlFxY2NFdm1FTldQLWVsc19MUDg1NVEzLWN2eWU0RDJKWkpEZExMS0EyeWpkVmZDVEMwQzh6SUpIeWlEUG50LTVwdHhlNFZvd04ySVZRMUd3SE1xaHJHbl9ZekY1UmjSAcYBQVVfeXFMTm93VDlZUlZRTzRaejhtVFZLU0pja01wSTNqcG9JNVRGNE1CTlYxN0N1UEtOTUJQSDRsVWFkREtDdURyWk5jT2ZqYk1iVUpCV1FfSThuS2MzU2xlV1VUcVhuUjJVMW9ieGRESmNpZ1NWcDRfUlIwaG1GSGpCOXlnQ1ZGTXFocS1EQmdSWlBNSzZCMC1pZ0RoNGZRTlRUM0NDTzM3cTAzLTVBUlFabEpjNVBOTmxMT0VEWU1iYTZ3NWVGOXVJN2xB?oc=5",
-  "publisher": "ETHRWorld.com",
-  "published": "2022-09-06T07:00:00+00:00",
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-16",
-  "companies": [
-   "gokwik"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "ETHRWorld.com",
-   "ETHRWorld"
-  ],
-  "relevance": {
-   "gokwik": "headline"
-  }
- },
  "29c345e2ea7a1a05": {
   "id": "29c345e2ea7a1a05",
   "title": "Gokwik names Adit Agrawal as Senior Director, Data Science",
@@ -7197,6 +7196,30 @@
   ],
   "outlets": [
    "Exchange4Media"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
+ "68175102f2ef03e2": {
+  "id": "68175102f2ef03e2",
+  "title": "Gokwik appoints Adit Agrawal as Senior Director - Data Science",
+  "url": "https://hr.economictimes.indiatimes.com/news/industry/gokwik-appoints-adit-agrawal-as-senior-director-data-science/94027387",
+  "publisher": "ETHRWorld.com",
+  "published": "2022-09-06T03:54:00+00:00",
+  "first_seen": "2026-11-24",
+  "last_seen": "2026-12-26",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "ETHRWorld.com",
+   "ETHRWorld",
+   "hr.economictimes.indiatimes"
   ],
   "relevance": {
    "gokwik": "headline"
@@ -8095,6 +8118,27 @@
    "simpl": "headline"
   }
  },
+ "2b7d542546f8eae1": {
+  "id": "2b7d542546f8eae1",
+  "title": "India's ecom firm Snapdeal partners with GoKwik to adopt AI model",
+  "url": "https://www.fibre2fashion.com/news/e-commerce-industry/india-s-ecom-firm-snapdeal-partners-with-gokwik-to-adopt-ai-model-278945-newsdetails.htm",
+  "publisher": "Fibre2Fashion",
+  "published": "2022-02-15T06:25:00+00:00",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "Fibre2Fashion"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "a44cc5f0bdb60943": {
   "id": "a44cc5f0bdb60943",
   "title": "Snapdeal partners with GoKwik to enhance shopping experience",
@@ -8633,7 +8677,7 @@
   "publisher": "Inc42",
   "published": "2021-09-25T07:00:00+00:00",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-26",
   "companies": [
    "simpl"
   ],
