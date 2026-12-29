@@ -69,9 +69,9 @@
   "title": "Late-night shopping peaks, 10 pm is India's busiest hour for online orders: Report",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0JsYTJGUVNnS1hSNWRtbFU1Mk1XYVllRlR0VEVCM2RxcW5rdk1neTNvZ1VpQUlNbzdBQVhEV3gyUUtKUWEwNGdnblRrR2ZXVW50cm42XzhMdGRhWnVMY1lLak5hSzRIWjNVSGN3anh1a2ZuQ2NVNTNHeHM2QlY0Ry1SXzFQczh1RUNkWlhKYkhkV01TODdJTkFUMXo3dXVjTU5hejVMak9xbExDNEhUVDAyNFRIX2tuaFd2eVFQX0h6dGt3SmJaWHgtMjMxQdIB0wFBVV95cUxNTDFYemVvZkZtNUJUR3ZBV2p1aFR2Rl9TUGh1Qi1QdEI3SVVNemthNmRMZ2tYakFNUWcwQXo3UnR4dC10ZGE1dnN3VHdVWFlIb2wzNEVzTzh6WVBlQWktS3hVY1ZxcF81TlkxYjBPY09QdVVLODZjT0o5LV9Pd21xTnpSczRnalNFS055TDY5d1NWUjZobHU3RjZHYndESUdiNEFUNkx6LUUwTjFBUWJqaE1fWlBoN25kM2hhV2JHUEw5RG1PSG9zUVJwemJHZ2JrUHJn?oc=5",
   "publisher": "Devdiscourse",
-  "published": "2026-12-24T05:19:48+00:00",
+  "published": "2026-12-24T05:06:00+00:00",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "companies": [
    "gokwik"
   ],
@@ -79,7 +79,8 @@
    "google"
   ],
   "outlets": [
-   "Devdiscourse"
+   "Devdiscourse",
+   "ANI News"
   ],
   "relevance": {
    "gokwik": "mention"
@@ -4959,7 +4960,7 @@
   "publisher": "VCCircle",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-29",
   "companies": [
    "gokwik"
   ],
@@ -5403,7 +5404,7 @@
   "publisher": "McKinsey & Company",
   "published": "2024-07-24T19:31:40+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-29",
   "companies": [
    "shopflo"
   ],
@@ -6197,7 +6198,7 @@
   "publisher": "Business Standard",
   "published": "2024-02-23T08:00:00+00:00",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-29",
   "companies": [
    "simpl"
   ],
@@ -7478,6 +7479,27 @@
    "gokwik": "headline"
   }
  },
+ "df11b6c1ffc31559": {
+  "id": "df11b6c1ffc31559",
+  "title": "Simpl Partners with Nicobar to Enable Pay-in-3",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tdkFzaF9uRlpGWkI4NkgwdGZYVHpsVkRLa1ZIT25Qcnl6dHRlZTZ3Zml5aHVqZi16RlQ4R0lXWmNwU0YtWmRtUUYybmxVUm5lRUZ0RFBZRGRxMFVOVVhKajdYanU4TFVvNGUzc0w4T1ZPd1BxRHRJTUoxXzVHQQ?oc=5",
+  "publisher": "Financial IT",
+  "published": "2022-07-26T07:00:00+00:00",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Financial IT"
+  ],
+  "relevance": {
+   "simpl": "headline"
+  }
+ },
  "a8ee67f27f59a439": {
   "id": "a8ee67f27f59a439",
   "title": "E-commerce enabler GoKwik appoints Amitt Sharma as its chief customer officer",
@@ -7688,6 +7710,27 @@
   ],
   "relevance": {
    "shopflo": "headline"
+  }
+ },
+ "6612a26444fe1054": {
+  "id": "6612a26444fe1054",
+  "title": "E-commerce enablement platform GoKwik raises $35 mn",
+  "url": "https://www.dtnext.in/business/2022/05/12/e-commerce-enablement-platform-gokwik-raises-35-mn",
+  "publisher": "dtnext",
+  "published": "2022-05-11T20:37:00+00:00",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "dtnext"
+  ],
+  "relevance": {
+   "gokwik": "headline"
   }
  },
  "4908b15cea3f3dff": {
@@ -8317,7 +8360,7 @@
   "publisher": "Fortune India",
   "published": "2022-01-10T08:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-29",
   "companies": [
    "simpl"
   ],
@@ -8634,7 +8677,7 @@
   "publisher": "Mint",
   "published": "2021-11-17T04:08:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "companies": [
    "gokwik"
   ],

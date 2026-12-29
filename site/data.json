@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:55:18+00:00",
+ "generated_at": "2026-12-29T09:51:36+00:00",
  "today": "2026-12-29",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,26 +33,26 @@
   }
  ],
  "totals": {
-  "articles": 429,
+  "articles": 431,
   "by_company": {
-   "gokwik": 213,
+   "gokwik": 214,
    "shopflo": 55,
-   "simpl": 140,
+   "simpl": 141,
    "razorpay_magic": 24
   },
   "by_company_headline": {
-   "gokwik": 182,
+   "gokwik": 183,
    "shopflo": 52,
-   "simpl": 125,
+   "simpl": 126,
    "razorpay_magic": 5
   },
   "shares": {
    "gokwik": 49.3,
    "shopflo": 12.7,
-   "simpl": 32.4,
-   "razorpay_magic": 5.6
+   "simpl": 32.5,
+   "razorpay_magic": 5.5
   },
-  "added_today": 1,
+  "added_today": 3,
   "last_30_days": 20
  },
  "window": {
@@ -857,13 +857,14 @@
    "title": "Late-night shopping peaks, 10 pm is India's busiest hour for online orders: Report",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0JsYTJGUVNnS1hSNWRtbFU1Mk1XYVllRlR0VEVCM2RxcW5rdk1neTNvZ1VpQUlNbzdBQVhEV3gyUUtKUWEwNGdnblRrR2ZXVW50cm42XzhMdGRhWnVMY1lLak5hSzRIWjNVSGN3anh1a2ZuQ2NVNTNHeHM2QlY0Ry1SXzFQczh1RUNkWlhKYkhkV01TODdJTkFUMXo3dXVjTU5hejVMak9xbExDNEhUVDAyNFRIX2tuaFd2eVFQX0h6dGt3SmJaWHgtMjMxQdIB0wFBVV95cUxNTDFYemVvZkZtNUJUR3ZBV2p1aFR2Rl9TUGh1Qi1QdEI3SVVNemthNmRMZ2tYakFNUWcwQXo3UnR4dC10ZGE1dnN3VHdVWFlIb2wzNEVzTzh6WVBlQWktS3hVY1ZxcF81TlkxYjBPY09QdVVLODZjT0o5LV9Pd21xTnpSczRnalNFS055TDY5d1NWUjZobHU3RjZHYndESUdiNEFUNkx6LUUwTjFBUWJqaE1fWlBoN25kM2hhV2JHUEw5RG1PSG9zUVJwemJHZ2JrUHJn?oc=5",
    "publisher": "Devdiscourse",
-   "published": "2026-12-24T05:19:48+00:00",
+   "published": "2026-12-24T05:06:00+00:00",
    "first_seen": "2026-12-28",
    "companies": [
     "gokwik"
    ],
    "outlets": [
-    "Devdiscourse"
+    "Devdiscourse",
+    "ANI News"
    ],
    "sources": [
     "google"
@@ -1624,31 +1625,31 @@
   }
  ],
  "review": {
-  "company_articles": 432,
-  "headline": 364,
+  "company_articles": 434,
+  "headline": 366,
   "mention_only": 68,
   "excluded": 2,
   "duplicates": 0,
-  "same_story_other_outlets": 82
+  "same_story_other_outlets": 83
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-28T23:55:18+00:00",
+   "run_at": "2026-12-29T09:51:36+00:00",
    "status": "ok",
-   "fetched": 260,
-   "new": 1,
+   "fetched": 257,
+   "new": 2,
    "per_company": {
     "gokwik": {
      "fetched": 118,
      "new": 1
     },
     "shopflo": {
-     "fetched": 41,
+     "fetched": 38,
      "new": 0
     },
     "simpl": {
      "fetched": 86,
-     "new": 0
+     "new": 1
     },
     "razorpay_magic": {
      "fetched": 15,
@@ -1659,32 +1660,6 @@
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-14T17:50:42+00:00",
-    "status": "ok",
-    "fetched": 276,
-    "new": 4,
-    "per_company": {
-     "gokwik": {
-      "fetched": 121,
-      "new": 3
-     },
-     "shopflo": {
-      "fetched": 43,
-      "new": 1
-     },
-     "simpl": {
-      "fetched": 98,
-      "new": 0
-     },
-     "razorpay_magic": {
-      "fetched": 14,
-      "new": 0
-     }
-    },
-    "problems": [],
-    "warnings": []
-   },
    {
     "run_at": "2026-12-15T11:38:07+00:00",
     "status": "ok",
@@ -2433,6 +2408,32 @@
      "simpl": {
       "fetched": 86,
       "new": 0
+     },
+     "razorpay_magic": {
+      "fetched": 15,
+      "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2026-12-29T09:51:36+00:00",
+    "status": "ok",
+    "fetched": 257,
+    "new": 2,
+    "per_company": {
+     "gokwik": {
+      "fetched": 118,
+      "new": 1
+     },
+     "shopflo": {
+      "fetched": 38,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 86,
+      "new": 1
      },
      "razorpay_magic": {
       "fetched": 15,
