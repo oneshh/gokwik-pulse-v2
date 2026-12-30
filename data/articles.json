@@ -2826,27 +2826,6 @@
    "shopflo": "headline"
   }
  },
- "d3649cb4ed47e1f1": {
-  "id": "d3649cb4ed47e1f1",
-  "title": "Petpooja On Taxmen’s Radar, Pine Labs Acquires Shopflo & More",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFJ5Q1pjck81a2xzeW8zTHRzYWRyMmx2dWVfZnJQdWpfZjFRTjVMcXdVd2ZrT3RqVHAzcEMyUHh4UUpjRTFGT1UxSUtrbWFPN0xBNjBuTkgySGNMb1dRbzc4M3NHX0hLSkQ3bEY0RDJ0UDZYYmNXQkRaeUliUTc2ZFRVMjNVcGRu?oc=5",
-  "publisher": "Inc42",
-  "published": "2026-04-27T07:00:00+00:00",
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-12-30",
-  "companies": [
-   "shopflo"
-  ],
-  "sources": [
-   "google"
-  ],
-  "outlets": [
-   "Inc42"
-  ],
-  "relevance": {
-   "shopflo": "headline"
-  }
- },
  "86f459b72271209f": {
   "id": "86f459b72271209f",
   "title": "Pine Labs buys Shopflo to close the cart-to-payment gap in Indian e-commerce",
@@ -2905,6 +2884,29 @@
   ],
   "outlets": [
    "IBS"
+  ],
+  "relevance": {
+   "shopflo": "headline"
+  }
+ },
+ "d3649cb4ed47e1f1": {
+  "id": "d3649cb4ed47e1f1",
+  "title": "Petpooja On Taxmen’s Radar, Pine Labs Acquires Shopflo & More",
+  "url": "https://www.msn.com/en-in/money/news/petpooja-on-taxmen-s-radar-pine-labs-acquires-shopflo-more/ar-AA21MWqA",
+  "publisher": "Inc42",
+  "published": "2026-04-26T19:30:00+00:00",
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-12-30",
+  "companies": [
+   "shopflo"
+  ],
+  "sources": [
+   "google",
+   "bing"
+  ],
+  "outlets": [
+   "Inc42",
+   "MSN"
   ],
   "relevance": {
    "shopflo": "headline"
@@ -3129,7 +3131,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-30",
   "companies": [
    "shopflo"
   ],
@@ -4872,16 +4874,17 @@
  "ef20e0657d807f9f": {
   "id": "ef20e0657d807f9f",
   "title": "Decoding GoKwik’s extended Series B round, current valuation and captable",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWFpGZ1lEMFp5TFo5c0YzN1JyUDM2czFWUkE5OHh5eEQwaEQxVlhQcHJtenY3d2tHb1BKWTNmUlBQRDhNdU9Gc1d1U2NienY1aExCRFBJa3A5b3l6aDhoeGR3Q3YzT0JMWGxuUE1QMzZyUUViN3RzbkpWd2pEUnc0TnlLZHpPYVZ4TGZZRXJjUXlnYkJJRTBlSkpKaFAxQ3NSdXdJLWtraFMzMXBvQXfSAa4BQVVfeXFMTlhaRmdZRDBaeUxaOXNGMzdSclAzNnMxVlJBOTh4eXhEMGhEMVZYUHBybXp2N3drR29QSlkzZlJQUEQ4TXVPRnNXdVNjYnp2NWhMQkRQSWtwOW95emg4aHhkd0N2M09CTFhsblBNUDM2clFFYjd0c25KVndqRFJ3NE55S2R6T2FWeExmWUVyY1F5Z2JCSUUwZUpKSmhQMUNzUnV3SS1ra2hTMzFwb0F3?oc=5",
+  "url": "https://entrackr.com/decoding/decoding-gokwiks-extended-series-b-round-current-valuation-and-captable-9441350",
   "publisher": "Entrackr",
-  "published": "2025-06-27T07:00:00+00:00",
+  "published": "2025-06-26T22:38:00+00:00",
   "first_seen": "2026-11-13",
   "last_seen": "2026-12-30",
   "companies": [
    "gokwik"
   ],
   "sources": [
-   "google"
+   "google",
+   "bing"
   ],
   "outlets": [
    "Entrackr"
@@ -6345,7 +6348,7 @@
   "publisher": "ET HospitalityWorld",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "companies": [
    "simpl"
   ],
@@ -6577,7 +6580,7 @@
   "publisher": "Livemint",
   "published": "2023-09-20T07:00:00+00:00",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "companies": [
    "simpl"
   ],
@@ -7020,7 +7023,7 @@
   "publisher": "afaqs!",
   "published": "2023-01-25T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-30",
   "companies": [
    "simpl"
   ],
