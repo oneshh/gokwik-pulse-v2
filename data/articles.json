@@ -266,7 +266,7 @@
   "publisher": "DD News",
   "published": "2026-12-03T06:17:27+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-31",
   "companies": [
    "razorpay_magic"
   ],
@@ -3949,7 +3949,7 @@
   "publisher": "Indian Startup Times",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "companies": [
    "gokwik"
   ],
@@ -3970,7 +3970,7 @@
   "publisher": "Indian Startup News",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "companies": [
    "gokwik"
   ],
@@ -6137,7 +6137,7 @@
   "publisher": "YourStory.com",
   "published": "2024-03-26T21:30:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "companies": [
    "razorpay_magic"
   ],
@@ -6708,7 +6708,7 @@
   "publisher": "Business Line",
   "published": "2023-07-26T04:33:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "companies": [
    "razorpay_magic"
   ],
@@ -6877,7 +6877,7 @@
   "publisher": "Indian Retailer",
   "published": "2023-05-13T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "companies": [
    "shopflo"
   ],
@@ -7249,6 +7249,27 @@
    "simpl": "headline"
   }
  },
+ "e9b3840bece13944": {
+  "id": "e9b3840bece13944",
+  "title": "Simpl partners with CCAvenue to offer BNPL facility",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdHI2NUNjZ0R3T3g4SU5EaHRiZ2NZQ3ItQXAwUTlJQ25VZUpxQzYxclZqdWFFMVBuUlV1S2lhVTZ6ajlNUkNaZW9DcXJKTy1jVW9jTEhfMGx2MHh3S3YyclJxMXF0MmY4YjNYNDIyeWhGRmFDaGpuSlRFdU5oQUswUV9xOENUWEhGeVNHdlpxVnp6V251eE80WEV4MUpSWldDcl9WRnZwQ1VEWjBuMUozbE1mRVZZVmhQVDNv0gHAAUFVX3lxTE5JSnVKSlZIZGZyNWxaSlhVRERNNTBiU0xULXJVYTVvbFZ5VDRMNkVJcEw4WHBnX2taUmhPUmhXYnhHRV9mUXdqZldZaVJDd3dia2lJVklvaWR6Qk8ycWZDa3NYWHhSOUhVMXY4YnA0aTE5TlNpTS10LU9RTVlyVWFXT1ZHR1lxYjBnRkhDanRMdEljUDFYaURneU14NFB5b3VQSUlUUkFUMUxKV3B4SVd3bHpmZmU5WTVYaURrSGFoQw?oc=5",
+  "publisher": "Livemint",
+  "published": "2022-09-28T07:00:00+00:00",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Livemint"
+  ],
+  "relevance": {
+   "simpl": "headline"
+  }
+ },
  "29c345e2ea7a1a05": {
   "id": "29c345e2ea7a1a05",
   "title": "Gokwik names Adit Agrawal as Senior Director, Data Science",
@@ -7343,7 +7364,7 @@
   "publisher": "Inc42",
   "published": "2022-08-29T07:00:00+00:00",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-11-21",
+  "last_seen": "2026-12-31",
   "companies": [
    "simpl"
   ],
@@ -7702,7 +7723,7 @@
   "publisher": "dtnext",
   "published": "2022-05-11T20:45:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "companies": [
    "shopflo"
   ],
@@ -8110,7 +8131,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-04-07T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-31",
   "companies": [
    "simpl"
   ],
@@ -8118,7 +8139,8 @@
    "google"
   ],
   "outlets": [
-   "ETHRWorld.com"
+   "ETHRWorld.com",
+   "ETHRWorld"
   ],
   "relevance": {
    "simpl": "headline"
@@ -8299,7 +8321,7 @@
   "publisher": "YourStory.com",
   "published": "2022-02-08T01:47:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "companies": [
    "razorpay_magic"
   ],
@@ -8427,7 +8449,7 @@
   "publisher": "SiliconIndia",
   "published": "2021-12-09T01:18:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "companies": [
    "razorpay_magic"
   ],
@@ -8448,7 +8470,7 @@
   "publisher": "The Financial Express",
   "published": "2021-12-08T23:11:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "companies": [
    "razorpay_magic"
   ],
