@@ -28,7 +28,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-12-24T16:00:00+00:00",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -50,7 +50,7 @@
   "publisher": "Open Magazine",
   "published": "2026-12-24T06:33:28+00:00",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -71,7 +71,7 @@
   "publisher": "Devdiscourse",
   "published": "2026-12-24T05:06:00+00:00",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -107,6 +107,27 @@
    "gokwik": "mention"
   }
  },
+ "29218c930fa7563b": {
+  "id": "29218c930fa7563b",
+  "title": "UPI overtakes cash on delivery on India’s D2C brand websites in 2026",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON1FIbDB4MzVPdXR6YldQSkFyM1FTTURNaFJxRGVBYUk5UnlXQ2plSnE0a2E2dE1UajNpd2ljVnRSalgweUhwNXNxU25pYVJrVjJRelV3Sm1iNS1xeWRBODE2cjBpQ2staDU1SEJJSDVnVmx4RmRpbndORnJYNkVxM2xpdDNYWXAzQU9QTkhoMU5KbmkxUFlsUDFrLTYwckg1TlAwakNGMA?oc=5",
+  "publisher": "Indian Television Dot Com",
+  "published": "2026-12-23T14:04:36+00:00",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Indian Television Dot Com"
+  ],
+  "relevance": {
+   "gokwik": "mention"
+  }
+ },
  "0a28401ebf65ccec": {
   "id": "0a28401ebf65ccec",
   "title": "UPI beats COD for the first time in D2C as Tier 3 orders surge 83%: GoKwik report",
@@ -136,7 +157,7 @@
   "publisher": "ET BrandEquity",
   "published": "2026-12-22T21:53:00+00:00",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -181,7 +202,7 @@
   "publisher": "Elets BFSI",
   "published": "2026-12-20T08:00:00+00:00",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -202,7 +223,7 @@
   "publisher": "Adgully",
   "published": "2026-12-17T16:00:00+00:00",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -224,15 +245,17 @@
   "publisher": "YourStory",
   "published": "2026-12-16T16:00:00+00:00",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
   "sources": [
-   "bing"
+   "bing",
+   "google"
   ],
   "outlets": [
-   "YourStory"
+   "YourStory",
+   "YourStory.com"
   ],
   "relevance": {
    "gokwik": "mention"
@@ -245,7 +268,7 @@
   "publisher": "Shiprocket",
   "published": "2026-12-08T08:00:00+00:00",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -266,7 +289,7 @@
   "publisher": "DD News",
   "published": "2026-12-03T06:17:27+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -373,7 +396,7 @@
   "publisher": "BMI",
   "published": "2026-12-01T02:12:00+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -396,7 +419,7 @@
   "publisher": "BW Marketing World",
   "published": "2026-11-30T16:00:00+00:00",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -481,7 +504,7 @@
   "publisher": "The Economic Times",
   "published": "2026-11-27T08:00:00+00:00",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -544,7 +567,7 @@
   "publisher": "MediaBrief",
   "published": "2026-11-27T04:12:00+00:00",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -609,7 +632,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-11-27T01:23:00+00:00",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -653,7 +676,7 @@
   "publisher": "MediaBrief",
   "published": "2026-11-26T03:54:30+00:00",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -674,7 +697,7 @@
   "publisher": "The Economic Times",
   "published": "2026-11-26T03:06:00+00:00",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -804,7 +827,7 @@
   "publisher": "The Economic Times",
   "published": "2026-11-18T00:34:00+00:00",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -892,7 +915,7 @@
   "publisher": "The Economic Times",
   "published": "2026-11-13T08:00:00+00:00",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -913,7 +936,7 @@
   "publisher": "YourStory.com",
   "published": "2026-11-13T07:37:37+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -979,7 +1002,7 @@
   "publisher": "Inc42",
   "published": "2026-11-11T16:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1003,7 +1026,7 @@
   "publisher": "Inc42",
   "published": "2026-11-10T17:30:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1112,7 +1135,7 @@
   "publisher": "The Economic Times",
   "published": "2026-11-09T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1176,7 +1199,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2026-11-02T04:25:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1200,7 +1223,7 @@
   "publisher": "Indian Startup Times",
   "published": "2026-10-30T08:26:47+00:00",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1221,7 +1244,7 @@
   "publisher": "YourStory.com",
   "published": "2026-10-30T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -1242,7 +1265,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-10-29T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1284,7 +1307,7 @@
   "publisher": "Exchange4Media",
   "published": "2026-10-23T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1327,7 +1350,7 @@
   "publisher": "CXOToday.com",
   "published": "2026-10-15T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1348,7 +1371,7 @@
   "publisher": "Business Connect Magazine",
   "published": "2026-10-14T07:00:00+00:00",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -1369,7 +1392,7 @@
   "publisher": "MarkHub24",
   "published": "2026-10-08T04:00:24+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -1432,7 +1455,7 @@
   "publisher": "Campaign India",
   "published": "2026-09-25T06:36:53+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1516,7 +1539,7 @@
   "publisher": "IMPACT Magazine",
   "published": "2026-09-11T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1537,7 +1560,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-09-11T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1558,7 +1581,7 @@
   "publisher": "ET BrandEquity",
   "published": "2026-09-09T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1579,7 +1602,7 @@
   "publisher": "MediaBrief",
   "published": "2026-09-03T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1600,7 +1623,7 @@
   "publisher": "The Economic Times",
   "published": "2026-09-01T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1621,7 +1644,7 @@
   "publisher": "Indian Startup Times",
   "published": "2026-08-18T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -1684,7 +1707,7 @@
   "publisher": "ANI News",
   "published": "2026-08-07T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -1705,7 +1728,7 @@
   "publisher": "Express Computer",
   "published": "2026-07-30T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1726,7 +1749,7 @@
   "publisher": "IBS Intelligence",
   "published": "2026-07-29T07:00:00+00:00",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1747,7 +1770,7 @@
   "publisher": "Business Today",
   "published": "2026-07-28T17:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1811,7 +1834,7 @@
   "publisher": "MediaBrief",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1832,7 +1855,7 @@
   "publisher": "BMI",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1853,7 +1876,7 @@
   "publisher": "IMPACT Magazine",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1895,7 +1918,7 @@
   "publisher": "CNBC TV18",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1916,7 +1939,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2026-07-28T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1937,7 +1960,7 @@
   "publisher": "afaqs!",
   "published": "2026-07-28T04:45:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -1981,7 +2004,7 @@
   "publisher": "Inc42",
   "published": "2026-07-18T19:55:52+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2067,7 +2090,7 @@
   "publisher": "Inc42",
   "published": "2026-07-11T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2109,7 +2132,7 @@
   "publisher": "Adgully",
   "published": "2026-07-08T07:00:00+00:00",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2130,7 +2153,7 @@
   "publisher": "Exchange4Media",
   "published": "2026-07-08T04:23:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2153,7 +2176,7 @@
   "publisher": "IMPACT Magazine",
   "published": "2026-07-08T03:45:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2176,7 +2199,7 @@
   "publisher": "BMI",
   "published": "2026-07-08T01:57:00+00:00",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2199,7 +2222,7 @@
   "publisher": "ET Entrepreneur",
   "published": "2026-06-19T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2241,7 +2264,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2026-06-18T07:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2262,7 +2285,7 @@
   "publisher": "Fortune India",
   "published": "2026-06-18T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2304,7 +2327,7 @@
   "publisher": "ANI News",
   "published": "2026-06-15T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -2348,7 +2371,7 @@
   "publisher": "Business Standard",
   "published": "2026-06-11T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2390,7 +2413,7 @@
   "publisher": "Storyboard18",
   "published": "2026-06-07T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2411,7 +2434,7 @@
   "publisher": "Local Samosa",
   "published": "2026-06-05T07:00:00+00:00",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2432,7 +2455,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-06-04T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2453,7 +2476,7 @@
   "publisher": "MediaBrief",
   "published": "2026-06-03T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2474,7 +2497,7 @@
   "publisher": "Fortune India",
   "published": "2026-06-03T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2495,7 +2518,7 @@
   "publisher": "Adgully",
   "published": "2026-06-03T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2516,7 +2539,7 @@
   "publisher": "ET BrandEquity",
   "published": "2026-06-03T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2537,7 +2560,7 @@
   "publisher": "afaqs!",
   "published": "2026-06-03T05:14:00+00:00",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2582,7 +2605,7 @@
   "publisher": "MediaBrief",
   "published": "2026-05-08T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2624,7 +2647,7 @@
   "publisher": "The Economic Times",
   "published": "2026-05-08T07:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2645,7 +2668,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2026-05-07T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2666,7 +2689,7 @@
   "publisher": "Adgully",
   "published": "2026-05-07T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -2687,7 +2710,7 @@
   "publisher": "Bar and Bench",
   "published": "2026-05-04T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2708,7 +2731,7 @@
   "publisher": "FinTech Futures",
   "published": "2026-05-01T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2792,7 +2815,7 @@
   "publisher": "Entrepreneur India",
   "published": "2026-04-27T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2813,7 +2836,7 @@
   "publisher": "VCCircle",
   "published": "2026-04-27T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2834,7 +2857,7 @@
   "publisher": "FinanceX Magazine",
   "published": "2026-04-27T07:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2897,7 +2920,7 @@
   "publisher": "Inc42",
   "published": "2026-04-26T19:30:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2941,7 +2964,7 @@
   "publisher": "FF News",
   "published": "2026-04-26T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2983,7 +3006,7 @@
   "publisher": "Business Standard",
   "published": "2026-04-25T20:28:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3005,7 +3028,7 @@
   "publisher": "money.rediff",
   "published": "2026-04-25T08:00:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3027,7 +3050,7 @@
   "publisher": "rediff.com",
   "published": "2026-04-25T07:58:00+00:00",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3048,7 +3071,7 @@
   "publisher": "Entrackr",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3069,7 +3092,7 @@
   "publisher": "BusinessLine",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3090,7 +3113,7 @@
   "publisher": "NiftyTrader",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3132,7 +3155,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3154,7 +3177,7 @@
   "publisher": "YourStory.com",
   "published": "2026-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3219,7 +3242,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2026-04-25T05:55:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3241,7 +3264,7 @@
   "publisher": "CNBC TV18",
   "published": "2026-04-25T03:48:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3264,7 +3287,7 @@
   "publisher": "The Financial Express",
   "published": "2026-04-25T03:25:00+00:00",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3309,7 +3332,7 @@
   "publisher": "The Economic Times",
   "published": "2026-04-25T02:58:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3333,7 +3356,7 @@
   "publisher": "Inc42",
   "published": "2026-04-25T02:41:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -3356,7 +3379,7 @@
   "publisher": "MediaNews4U",
   "published": "2026-04-15T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3377,7 +3400,7 @@
   "publisher": "ET BrandEquity",
   "published": "2026-04-14T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3398,7 +3421,7 @@
   "publisher": "Storyboard18",
   "published": "2026-04-14T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3419,7 +3442,7 @@
   "publisher": "Dailyhunt",
   "published": "2026-03-17T15:02:56+00:00",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -3440,7 +3463,7 @@
   "publisher": "Banking Frontiers",
   "published": "2026-03-12T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3482,7 +3505,7 @@
   "publisher": "Business Standard",
   "published": "2026-03-09T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3505,7 +3528,7 @@
   "publisher": "Business Standard",
   "published": "2026-03-09T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3547,7 +3570,7 @@
   "publisher": "IBS Intelligence",
   "published": "2026-03-09T01:37:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3570,7 +3593,7 @@
   "publisher": "Fintech Singapore",
   "published": "2026-03-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -3591,7 +3614,7 @@
   "publisher": "The New Indian Express",
   "published": "2026-02-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -3612,7 +3635,7 @@
   "publisher": "Siliconindia",
   "published": "2026-01-07T20:52:28+00:00",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -3696,7 +3719,7 @@
   "publisher": "afaqs!",
   "published": "2025-12-11T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3717,7 +3740,7 @@
   "publisher": "ET BrandEquity",
   "published": "2025-12-11T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3739,7 +3762,7 @@
   "publisher": "IMPACT Magazine",
   "published": "2025-12-11T08:00:00+00:00",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3760,7 +3783,7 @@
   "publisher": "Exchange4Media",
   "published": "2025-12-11T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3886,7 +3909,7 @@
   "publisher": "Exchange4Media",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3949,7 +3972,7 @@
   "publisher": "Indian Startup Times",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -3970,7 +3993,7 @@
   "publisher": "Indian Startup News",
   "published": "2025-11-03T08:00:00+00:00",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -4012,7 +4035,7 @@
   "publisher": "Indian Startup News",
   "published": "2025-10-03T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4033,7 +4056,7 @@
   "publisher": "People Matters - HR News",
   "published": "2025-10-02T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4054,7 +4077,7 @@
   "publisher": "Inc42",
   "published": "2025-10-01T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4075,7 +4098,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2025-10-01T06:08:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4118,7 +4141,7 @@
   "publisher": "The Times of India",
   "published": "2025-09-29T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4139,7 +4162,7 @@
   "publisher": "ET Government",
   "published": "2025-09-26T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4160,7 +4183,7 @@
   "publisher": "MediaNama",
   "published": "2025-09-26T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4181,7 +4204,7 @@
   "publisher": "Upstox",
   "published": "2025-09-26T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4202,7 +4225,7 @@
   "publisher": "The Economic Times",
   "published": "2025-09-26T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4223,7 +4246,7 @@
   "publisher": "Business Today",
   "published": "2025-09-26T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4286,7 +4309,7 @@
   "publisher": "The Lallantop",
   "published": "2025-09-26T04:49:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4330,7 +4353,7 @@
   "publisher": "CNBC TV18",
   "published": "2025-09-25T21:49:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4353,7 +4376,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2025-09-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4374,7 +4397,7 @@
   "publisher": "Inc42",
   "published": "2025-09-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4395,7 +4418,7 @@
   "publisher": "The Economic Times",
   "published": "2025-09-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4416,7 +4439,7 @@
   "publisher": "The Economic Times",
   "published": "2025-09-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4500,7 +4523,7 @@
   "publisher": "BusinessLine",
   "published": "2025-08-06T07:00:00+00:00",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -4521,7 +4544,7 @@
   "publisher": "ET Edge Insights",
   "published": "2025-08-01T07:00:00+00:00",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -4542,7 +4565,7 @@
   "publisher": "ET BrandEquity",
   "published": "2025-07-29T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -4648,7 +4671,7 @@
   "publisher": "MediaNama",
   "published": "2025-07-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4690,7 +4713,7 @@
   "publisher": "BW Disrupt",
   "published": "2025-07-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -4711,7 +4734,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2025-07-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4732,7 +4755,7 @@
   "publisher": "YourStory.com",
   "published": "2025-07-24T07:00:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4753,7 +4776,7 @@
   "publisher": "The New Indian Express",
   "published": "2025-07-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4774,7 +4797,7 @@
   "publisher": "Entrackr",
   "published": "2025-07-24T07:00:00+00:00",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4795,7 +4818,7 @@
   "publisher": "Business Standard",
   "published": "2025-07-23T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -4879,7 +4902,7 @@
   "publisher": "Entrackr",
   "published": "2025-06-26T22:38:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -4943,7 +4966,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -4964,7 +4987,7 @@
   "publisher": "VCCircle",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -4985,7 +5008,7 @@
   "publisher": "Inc42",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5006,7 +5029,7 @@
   "publisher": "TechCrunch",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5069,7 +5092,7 @@
   "publisher": "CXO Digitalpulse",
   "published": "2025-06-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5132,7 +5155,7 @@
   "publisher": "BMI",
   "published": "2025-06-24T00:55:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5176,7 +5199,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2025-05-07T22:08:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-26",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5282,7 +5305,7 @@
   "publisher": "Inc42",
   "published": "2024-11-13T08:00:00+00:00",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-23",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5324,7 +5347,7 @@
   "publisher": "YourStory.com",
   "published": "2024-09-10T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5345,7 +5368,7 @@
   "publisher": "The Financial Express",
   "published": "2024-09-10T03:39:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5366,7 +5389,7 @@
   "publisher": "Business Standard",
   "published": "2024-09-06T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5387,7 +5410,7 @@
   "publisher": "Inc42",
   "published": "2024-07-30T18:32:09+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -5408,7 +5431,7 @@
   "publisher": "McKinsey & Company",
   "published": "2024-07-24T19:31:40+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -5464,6 +5487,27 @@
    "gokwik": "headline"
   }
  },
+ "a6681499b0bfbe9c": {
+  "id": "a6681499b0bfbe9c",
+  "title": "mCaffeine Partners With GoKwik To Boost D2C Revenue by 70%",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE8xeVFJcko4SU9SdGVVTEUxVXBNXzQ4cERnWGNqOWx1QmJfU2ZVT1U4YWtaUGhZbnFTOTBITXNxOUJZRFZ3VHc0TFN3c3hZdVlITDYtU3Z3OUpfeHJMQnZQcXp3bWFncm5yc2o5TnY0c1hqWDF5OXFBU3VTdzBIODVzdFR2RklHNzFDelhUTThudl9zSzE1eg?oc=5",
+  "publisher": "CXOToday.com",
+  "published": "2024-07-09T07:00:00+00:00",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "CXOToday.com"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "7f2aac17a82d6c93": {
   "id": "7f2aac17a82d6c93",
   "title": "India embraces 24-hour retail, nighttime consumer spending soars by 60%",
@@ -5471,7 +5515,7 @@
   "publisher": "Business Standard",
   "published": "2024-06-27T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5577,7 +5621,7 @@
   "publisher": "Indiatimes",
   "published": "2024-06-06T07:00:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5600,7 +5644,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2024-06-06T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5663,7 +5707,7 @@
   "publisher": "YourStory.com",
   "published": "2024-06-06T04:05:00+00:00",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5686,7 +5730,7 @@
   "publisher": "YourStory.com",
   "published": "2024-05-21T19:01:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5709,7 +5753,7 @@
   "publisher": "Forbes",
   "published": "2024-05-15T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -5730,7 +5774,7 @@
   "publisher": "The Times of India",
   "published": "2024-05-10T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5751,7 +5795,7 @@
   "publisher": "bfsi.economictimes.indiatimes.com",
   "published": "2024-05-09T07:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5815,7 +5859,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2024-05-08T06:49:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5837,7 +5881,7 @@
   "publisher": "Your Story",
   "published": "2024-05-08T03:53:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5902,7 +5946,7 @@
   "publisher": "Adgully",
   "published": "2024-04-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5923,7 +5967,7 @@
   "publisher": "BMI",
   "published": "2024-04-25T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -5965,7 +6009,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2024-04-24T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6028,7 +6072,7 @@
   "publisher": "Business Standard",
   "published": "2024-04-12T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6071,7 +6115,7 @@
   "publisher": "Inc42",
   "published": "2024-03-28T09:46:09+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo",
    "simpl"
@@ -6116,7 +6160,7 @@
   "publisher": "Business Standard",
   "published": "2024-03-27T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6137,7 +6181,7 @@
   "publisher": "YourStory.com",
   "published": "2024-03-26T21:30:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -6160,7 +6204,7 @@
   "publisher": "Exchange4Media",
   "published": "2024-03-22T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6181,7 +6225,7 @@
   "publisher": "Business Standard",
   "published": "2024-03-07T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6202,7 +6246,7 @@
   "publisher": "Business Standard",
   "published": "2024-02-23T08:00:00+00:00",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6223,7 +6267,7 @@
   "publisher": "Forbes India",
   "published": "2024-02-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -6286,7 +6330,7 @@
   "publisher": "India Retailing",
   "published": "2024-01-09T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6328,7 +6372,7 @@
   "publisher": "Verdict Foodservice",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6349,7 +6393,7 @@
   "publisher": "ET HospitalityWorld",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6371,7 +6415,7 @@
   "publisher": "CNBC TV18",
   "published": "2023-12-21T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6497,7 +6541,7 @@
   "publisher": "The Times of India",
   "published": "2023-11-14T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -6623,7 +6667,7 @@
   "publisher": "ET Retail",
   "published": "2023-08-08T07:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -6665,7 +6709,7 @@
   "publisher": "Business Standard",
   "published": "2023-07-26T07:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6708,7 +6752,7 @@
   "publisher": "Business Line",
   "published": "2023-07-26T04:33:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -6729,7 +6773,7 @@
   "publisher": "ET Retail",
   "published": "2023-07-25T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -6856,7 +6900,7 @@
   "publisher": "Financial IT",
   "published": "2023-05-15T07:00:00+00:00",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -6877,7 +6921,7 @@
   "publisher": "Indian Retailer",
   "published": "2023-05-13T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -6940,7 +6984,7 @@
   "publisher": "Entrackr",
   "published": "2023-04-19T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7003,7 +7047,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2023-02-14T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7024,7 +7068,7 @@
   "publisher": "afaqs!",
   "published": "2023-01-25T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7087,7 +7131,7 @@
   "publisher": "Forbes India",
   "published": "2022-11-29T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -7150,7 +7194,7 @@
   "publisher": "Forbes India",
   "published": "2022-11-15T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -7183,6 +7227,27 @@
   ],
   "relevance": {
    "simpl": "headline"
+  }
+ },
+ "813c9c2430d93415": {
+  "id": "813c9c2430d93415",
+  "title": "GoKwik case study: D2C brands from Tier II, III towns drive festive online sales",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNREhrRmdIVFRUT1J2SnNBYmNEOS02dkJlSUNGVzVJaFBSZmFBSmFYSEFmR1VlbUNkTllJbEpQZTltQUFWeUg5djRFMldSTGNjeER4ZklFZVRQRXJjelZ2NHVoZDY2ZUV5NHpHQzA3MlB5RkREREs3cGNFZ2NYUXpDOHNndV84SkczX1NCQll5N3lPR1l4NVpQb2FLd09fT3p0X1ZhaWNyV2p4MHZtNzRSTEdkSUxhNDBJOXpDVWZFMlUzSU5vbER4c1NxNWZZM0s2bWsxMHZfWXktX0N3RTNhcTFPM2VCREpD0gHuAUFVX3lxTE03TzFOS1VfMmFjYXljZXYwSm1sbVl1cWNmOWdmUzNKRWFLN2VwMG5VREhPQ1JjU0hlN2dHNk00ZFFGVUVreWFnb29IYUsxQ0hscXhwUzJBQy1yc0FQRTI0UDhxMDZfaTBBZVFKaVMxdE5xNXlRbGV1SGxSQTE4YUFnaC1NTWQyZDMtUmpYMjNPZXFmSXl1VDJRSzl0N1dHaUFxVVRzYXZhS2NoOEVUR051MjhhTUc2VElqQWllUXRrOFNZMTY3NlFPUi1mRUl6ODJVallQdVpJeUFGZUN3RTNXX2E2cVNiRDE1YWxsY0E?oc=5",
+  "publisher": "Business Today",
+  "published": "2022-11-11T08:00:00+00:00",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Business Today"
+  ],
+  "relevance": {
+   "gokwik": "headline"
   }
  },
  "16d9f3408dbe8ab5": {
@@ -7256,7 +7321,7 @@
   "publisher": "Livemint",
   "published": "2022-09-28T07:00:00+00:00",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7364,7 +7429,7 @@
   "publisher": "Inc42",
   "published": "2022-08-29T07:00:00+00:00",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7406,7 +7471,7 @@
   "publisher": "The Times of India",
   "published": "2022-08-23T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7448,7 +7513,7 @@
   "publisher": "Financial IT",
   "published": "2022-08-10T07:00:00+00:00",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7511,7 +7576,7 @@
   "publisher": "Financial IT",
   "published": "2022-07-26T07:00:00+00:00",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7555,7 +7620,7 @@
   "publisher": "Elets BFSI",
   "published": "2022-07-20T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7576,7 +7641,7 @@
   "publisher": "Passionate In Marketing",
   "published": "2022-07-19T07:00:00+00:00",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -7681,7 +7746,7 @@
   "publisher": "hr.economictimes.indiatimes",
   "published": "2022-05-31T00:21:00+00:00",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -7723,7 +7788,7 @@
   "publisher": "dtnext",
   "published": "2022-05-11T20:45:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -7744,7 +7809,7 @@
   "publisher": "dtnext",
   "published": "2022-05-11T20:37:00+00:00",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -7765,7 +7830,7 @@
   "publisher": "YourStory.com",
   "published": "2022-05-11T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -7786,7 +7851,7 @@
   "publisher": "Entrackr",
   "published": "2022-05-11T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -7807,7 +7872,7 @@
   "publisher": "Grit Daily News",
   "published": "2022-05-11T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -7828,7 +7893,7 @@
   "publisher": "VCCircle",
   "published": "2022-05-11T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -7870,7 +7935,7 @@
   "publisher": "VCCircle",
   "published": "2022-05-11T07:00:00+00:00",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -7912,7 +7977,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2022-05-11T01:27:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -7955,7 +8020,7 @@
   "publisher": "The Free Press Journal",
   "published": "2022-05-10T22:50:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -7997,7 +8062,7 @@
   "publisher": "Indiatimes",
   "published": "2022-05-10T21:02:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -8020,7 +8085,7 @@
   "publisher": "Indian Startup News",
   "published": "2022-05-10T11:30:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -8131,7 +8196,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-04-07T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8174,7 +8239,7 @@
   "publisher": "Livemint",
   "published": "2022-03-31T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8195,7 +8260,7 @@
   "publisher": "Medium",
   "published": "2022-03-15T07:00:00+00:00",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8216,7 +8281,7 @@
   "publisher": "VCCircle",
   "published": "2022-03-10T08:00:00+00:00",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -8321,7 +8386,7 @@
   "publisher": "YourStory.com",
   "published": "2022-02-08T01:47:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -8344,7 +8409,7 @@
   "publisher": "Exchange 4 Media",
   "published": "2022-01-19T03:58:00+00:00",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -8386,7 +8451,7 @@
   "publisher": "Fortune India",
   "published": "2022-01-10T08:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8449,7 +8514,7 @@
   "publisher": "SiliconIndia",
   "published": "2021-12-09T01:18:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -8470,7 +8535,7 @@
   "publisher": "The Financial Express",
   "published": "2021-12-08T23:11:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
   ],
@@ -8491,7 +8556,7 @@
   "publisher": "YourStory.com",
   "published": "2021-12-07T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8512,7 +8577,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2021-12-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8533,7 +8598,7 @@
   "publisher": "TNGlobal",
   "published": "2021-12-03T08:00:00+00:00",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8575,7 +8640,7 @@
   "publisher": "FF News",
   "published": "2021-12-01T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8598,7 +8663,7 @@
   "publisher": "Entrackr",
   "published": "2021-12-01T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8619,7 +8684,7 @@
   "publisher": "YourStory.com",
   "published": "2021-12-01T08:00:00+00:00",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8661,7 +8726,7 @@
   "publisher": "CNBC TV18",
   "published": "2021-11-24T08:00:00+00:00",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8703,7 +8768,7 @@
   "publisher": "Mint",
   "published": "2021-11-17T04:08:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -8724,7 +8789,7 @@
   "publisher": "Mint",
   "published": "2021-11-17T02:49:00+00:00",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -8768,7 +8833,7 @@
   "publisher": "The Morning Context",
   "published": "2021-11-09T08:00:00+00:00",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8789,7 +8854,7 @@
   "publisher": "The Financial Express",
   "published": "2021-11-08T23:58:00+00:00",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -8831,7 +8896,7 @@
   "publisher": "Inc42",
   "published": "2021-09-25T07:00:00+00:00",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8896,7 +8961,7 @@
   "publisher": "Inc42",
   "published": "2021-03-11T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8917,7 +8982,7 @@
   "publisher": "Inc42",
   "published": "2021-01-21T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8938,7 +9003,7 @@
   "publisher": "The Ken",
   "published": "2020-12-11T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8959,7 +9024,7 @@
   "publisher": "orfonline.org",
   "published": "2020-11-03T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8980,7 +9045,7 @@
   "publisher": "YourStory.com",
   "published": "2020-07-08T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9043,7 +9108,7 @@
   "publisher": "YourStory.com",
   "published": "2019-11-17T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9106,7 +9171,7 @@
   "publisher": "YourStory.com",
   "published": "2019-09-17T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9127,7 +9192,7 @@
   "publisher": "Livemint",
   "published": "2019-07-10T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9148,7 +9213,7 @@
   "publisher": "Moneycontrol.com",
   "published": "2018-07-24T07:00:00+00:00",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9169,7 +9234,7 @@
   "publisher": "Gadgets 360",
   "published": "2017-10-05T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9190,7 +9255,7 @@
   "publisher": "VCCircle",
   "published": "2017-08-17T07:00:00+00:00",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9211,7 +9276,7 @@
   "publisher": "Gadgets 360",
   "published": "2016-12-01T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -9232,7 +9297,7 @@
   "publisher": "YourStory.com",
   "published": "2016-11-15T08:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
