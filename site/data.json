@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:59:45+00:00",
+ "generated_at": "2027-01-01T10:01:13+00:00",
  "today": "2027-01-01",
  "tracking_since": "2026-11-13",
  "companies": [
@@ -33,27 +33,27 @@
   }
  ],
  "totals": {
-  "articles": 435,
+  "articles": 439,
   "by_company": {
-   "gokwik": 217,
+   "gokwik": 219,
    "shopflo": 55,
-   "simpl": 142,
-   "razorpay_magic": 24
+   "simpl": 143,
+   "razorpay_magic": 25
   },
   "by_company_headline": {
-   "gokwik": 185,
+   "gokwik": 187,
    "shopflo": 52,
-   "simpl": 127,
+   "simpl": 128,
    "razorpay_magic": 5
   },
   "shares": {
    "gokwik": 49.5,
-   "shopflo": 12.6,
+   "shopflo": 12.4,
    "simpl": 32.4,
-   "razorpay_magic": 5.5
+   "razorpay_magic": 5.7
   },
-  "added_today": 3,
-  "last_30_days": 14
+  "added_today": 7,
+  "last_30_days": 15
  },
  "window": {
   "weeks": 12,
@@ -62,15 +62,15 @@
    "gokwik": 52,
    "shopflo": 2,
    "simpl": 1,
-   "razorpay_magic": 10
+   "razorpay_magic": 11
   },
   "shares": {
-   "gokwik": 80.0,
-   "shopflo": 3.1,
+   "gokwik": 78.8,
+   "shopflo": 3.0,
    "simpl": 1.5,
-   "razorpay_magic": 15.4
+   "razorpay_magic": 16.7
   },
-  "total": 65
+  "total": 66
  },
  "window_headline": {
   "weeks": 12,
@@ -362,7 +362,7 @@
     "gokwik": 0,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 1
+    "razorpay_magic": 2
    },
    "shares": {
     "gokwik": 0.0,
@@ -370,7 +370,7 @@
     "simpl": 0.0,
     "razorpay_magic": 100.0
    },
-   "total": 1,
+   "total": 2,
    "headline": {
     "counts": {
      "gokwik": 0,
@@ -544,9 +544,9 @@
     "gokwik": 0,
     "shopflo": 0,
     "simpl": 0,
-    "razorpay_magic": 1
+    "razorpay_magic": 2
    },
-   "total": 1
+   "total": 2
   },
   {
    "date": "2026-12-09",
@@ -1061,6 +1061,26 @@
    }
   },
   {
+   "id": "76c06bb81938388a",
+   "title": "Best WooCommerce Checkout Plugins for 2027 to Cut COD RTO",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XeGtENk0xZUt2cHF1LUlTdG5rQmhYck9uRzNTUDFVSEszQ18zWWU1bEpUbnF6UTNnN3oweHRzd3drblc2TE9aU3pDU1JUenIxXzZwRnRNeWFlVndKbTJETzQzemRQN2tjMmpIckd3Q3d1NXfSAXhBVV95cUxOVm5GTDk4MkRMbDdLTW1rU1pYZVZvWmxaQmV2cGJhbUx0VDN6Zmd3UXpPOUIzakFLa0xLaWR4ajVqRkFqdUdza1B3M3puaThXMWs4UHlvTU5tQTQ1MmtHbFg3V3NBS1M4ekVYM1JsSVZuT0FyLUtDZEo?oc=5",
+   "publisher": "Shiprocket",
+   "published": "2026-12-08T08:00:00+00:00",
+   "first_seen": "2027-01-01",
+   "companies": [
+    "razorpay_magic"
+   ],
+   "outlets": [
+    "Shiprocket"
+   ],
+   "sources": [
+    "google"
+   ],
+   "relevance": {
+    "razorpay_magic": "mention"
+   }
+  },
+  {
    "id": "46894673fec23f57",
    "title": "Razorpay launches AI-powered payments foundation model \u2018Vulcan\u2019 for more reliable, secure transactions",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNC1DT09OVVdmYkpBRUtfMXp5MTFUZDZMcmd3NTAySkNBakVCeU41OW0tcUpvU2tiYjBkZVhnbVJwM2hxUXZ6N09PTGhNalNZbjU2Q2hET0tVbkhiTTQtM0hJRV9PX01ZeFNUVFl6WG1nZXdBeEJaYzVsS1ZpZjh2VVZqMXY3eU1GSmFaclpUX2Q4ODJBdkQ0QXozR2N2dmhtbjhjbVVvYVh1Z09ZNWwwQlN2bnU3NXg5U1lQaklYWFdlZUU?oc=5",
@@ -1175,27 +1195,6 @@
    "outlets": [
     "BMI",
     "Best Media Info"
-   ],
-   "sources": [
-    "google",
-    "bing"
-   ],
-   "relevance": {
-    "gokwik": "headline"
-   }
-  },
-  {
-   "id": "8408a927ecbddedb",
-   "title": "India's D2C Black Friday Sales Cross Rs 400 Cr, Small Town Orders Drive Growth: GoKwik",
-   "url": "https://www.bwmarketingworld.com/article/india-s-d2c-black-friday-sales-cross-rs-400-cr-small-town-orders-drive-growth-gokwik-636085",
-   "publisher": "BW Marketing World",
-   "published": "2026-11-30T16:00:00+00:00",
-   "first_seen": "2026-12-02",
-   "companies": [
-    "gokwik"
-   ],
-   "outlets": [
-    "BW Marketing World"
    ],
    "sources": [
     "google",
@@ -1627,70 +1626,41 @@
   }
  ],
  "review": {
-  "company_articles": 438,
-  "headline": 369,
-  "mention_only": 69,
+  "company_articles": 442,
+  "headline": 372,
+  "mention_only": 70,
   "excluded": 2,
   "duplicates": 0,
   "same_story_other_outlets": 85
  },
  "health": {
   "last_run": {
-   "run_at": "2026-12-31T20:59:45+00:00",
+   "run_at": "2027-01-01T10:01:13+00:00",
    "status": "ok",
    "fetched": 264,
-   "new": 3,
+   "new": 4,
    "per_company": {
     "gokwik": {
      "fetched": 117,
-     "new": 3
+     "new": 2
     },
     "shopflo": {
      "fetched": 40,
      "new": 0
     },
     "simpl": {
-     "fetched": 92,
-     "new": 0
+     "fetched": 93,
+     "new": 1
     },
     "razorpay_magic": {
-     "fetched": 15,
-     "new": 0
+     "fetched": 14,
+     "new": 1
     }
    },
    "problems": [],
    "warnings": []
   },
   "recent_runs": [
-   {
-    "run_at": "2026-12-17T08:42:33+00:00",
-    "status": "warn",
-    "fetched": 250,
-    "new": 1,
-    "per_company": {
-     "gokwik": {
-      "fetched": 111,
-      "new": 0
-     },
-     "shopflo": {
-      "fetched": 31,
-      "new": 0
-     },
-     "simpl": {
-      "fetched": 95,
-      "new": 0
-     },
-     "razorpay_magic": {
-      "fetched": 13,
-      "new": 1
-     }
-    },
-    "problems": [],
-    "warnings": [
-     "bing/gokwik: bad XML from bing: not well-formed (invalid token): line 1, column 41",
-     "bing/shopflo: bad XML from bing: not well-formed (invalid token): line 1, column 41"
-    ]
-   },
    {
     "run_at": "2026-12-17T19:13:45+00:00",
     "status": "ok",
@@ -2442,6 +2412,32 @@
      "razorpay_magic": {
       "fetched": 15,
       "new": 0
+     }
+    },
+    "problems": [],
+    "warnings": []
+   },
+   {
+    "run_at": "2027-01-01T10:01:13+00:00",
+    "status": "ok",
+    "fetched": 264,
+    "new": 4,
+    "per_company": {
+     "gokwik": {
+      "fetched": 117,
+      "new": 2
+     },
+     "shopflo": {
+      "fetched": 40,
+      "new": 0
+     },
+     "simpl": {
+      "fetched": 93,
+      "new": 1
+     },
+     "razorpay_magic": {
+      "fetched": 14,
+      "new": 1
      }
     },
     "problems": [],

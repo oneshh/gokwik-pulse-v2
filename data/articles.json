@@ -135,7 +135,7 @@
   "publisher": "Storyboard18",
   "published": "2026-12-23T01:57:00+00:00",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -268,6 +268,27 @@
   "publisher": "Shiprocket",
   "published": "2026-12-08T08:00:00+00:00",
   "first_seen": "2026-12-09",
+  "last_seen": "2027-01-01",
+  "companies": [
+   "razorpay_magic"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Shiprocket"
+  ],
+  "relevance": {
+   "razorpay_magic": "mention"
+  }
+ },
+ "76c06bb81938388a": {
+  "id": "76c06bb81938388a",
+  "title": "Best WooCommerce Checkout Plugins for 2027 to Cut COD RTO",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XeGtENk0xZUt2cHF1LUlTdG5rQmhYck9uRzNTUDFVSEszQ18zWWU1bEpUbnF6UTNnN3oweHRzd3drblc2TE9aU3pDU1JUenIxXzZwRnRNeWFlVndKbTJETzQzemRQN2tjMmpIckd3Q3d1NXfSAXhBVV95cUxOVm5GTDk4MkRMbDdLTW1rU1pYZVZvWmxaQmV2cGJhbUx0VDN6Zmd3UXpPOUIzakFLa0xLaWR4ajVqRkFqdUdza1B3M3puaThXMWs4UHlvTU5tQTQ1MmtHbFg3V3NBS1M4ekVYM1JsSVZuT0FyLUtDZEo?oc=5",
+  "publisher": "Shiprocket",
+  "published": "2026-12-08T08:00:00+00:00",
+  "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
   "companies": [
    "razorpay_magic"
@@ -2773,7 +2794,7 @@
   "publisher": "tradebrains",
   "published": "2026-04-29T22:10:00+00:00",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-27",
+  "last_seen": "2027-01-01",
   "companies": [
    "shopflo"
   ],
@@ -2781,7 +2802,8 @@
    "bing"
   ],
   "outlets": [
-   "tradebrains"
+   "tradebrains",
+   "MSN"
   ],
   "relevance": {
    "shopflo": "headline"
@@ -5127,6 +5149,27 @@
    "gokwik": "headline"
   }
  },
+ "b3b33b89c1208bcf": {
+  "id": "b3b33b89c1208bcf",
+  "title": "GoKwik Raises $13 Mn from RTP Global, Peak XV, Other Investors",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDVFOTVVVlcwenI2WnNremJ3UW5uVl9kS2lVVHp4b1VrZ2ZZNG9QRUVLSC1FcFFyVEtDc0FyMXhKT1AxdjZCRG9HV05uVUJ3SlB4dVM2WGt1eUJVcGV3aHdOc2tqQ3MyWlMtLWpIYWJGZVM5TzRLS19BN2FvU2VmZG9WMklSZG5UTVh3NTUwSlZDVDg4TGNKZGZLX202WTdHQzV30gGwAUFVX3lxTE1mZTRfeDNFTlloaFdMS19EdVBTa045TFNZeFFLUmZEcXhDSnRYLU9uS1FmZERSUnhBelhIZXlaWlhJOWl1T3FLU3NGclJURVNsUldraE5pTXlXZFdRSFhSczQ3cnZZVFhSanFiUWRib1pEbEIzTW9JRXFMUFNqMzFvM1RycS1ScTlDSGhJaHVwSGhhLS11QUJuZ3VXZkh6YzgwNnMtMWNCWldhRGpxYXhG?oc=5",
+  "publisher": "Outlook Business",
+  "published": "2025-06-24T07:00:00+00:00",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "Outlook Business"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "eba504df7c00a74a": {
   "id": "eba504df7c00a74a",
   "title": "GoKwik Secures $13 Million in Funding",
@@ -5338,6 +5381,27 @@
   ],
   "relevance": {
    "simpl": "mention"
+  }
+ },
+ "da235b8f7dd80b8b": {
+  "id": "da235b8f7dd80b8b",
+  "title": "GoKwik Acquires Global Returns Management Platform Return Prime",
+  "url": "https://india.entrepreneur.com/news-and-trends/gokwik-acquires-global-returns-management-platform-return/479707",
+  "publisher": "india.entrepreneur.com",
+  "published": "2024-09-11T05:41:00+00:00",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "india.entrepreneur.com"
+  ],
+  "relevance": {
+   "gokwik": "headline"
   }
  },
  "1eeea70416a6e1be": {
@@ -7215,7 +7279,7 @@
   "publisher": "Financial IT",
   "published": "2022-11-11T08:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-26",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],
@@ -8153,7 +8217,7 @@
   "publisher": "ETHRWorld.com",
   "published": "2022-04-11T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-22",
+  "last_seen": "2027-01-01",
   "companies": [
    "gokwik"
   ],
@@ -8400,6 +8464,27 @@
   ],
   "relevance": {
    "razorpay_magic": "headline"
+  }
+ },
+ "a729b9305ae993a7": {
+  "id": "a729b9305ae993a7",
+  "title": "Dukaan partners with Simpl to Provide Buy Now, Pay Later (BNPL) Services to its merchants",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQazBmaEJLU3NpcmRTMHlZUmNXdk9zZ3lzUVVOVExrWGpDSEh2NzJPSHN4TWNZRl9oNlkyNjdXcWVaLXBqRm1NQUFTNzFRZFZaWkYtelJ4NHREMXhIcEc5YmhURDN4UXpHbExZMk9GX21UdDdvalFmQWdOZnBrYXhkZlRQTjhHdEdtWi1YeXJzNHZKcWlDblNLYmZEZnpER2ZsTGVkZER4NjNpdDhDX2FWMTFXM3ZOZnV0bThyeDlQTUZwcE03UGdiODdVZUNhZ9IB0wFBVV95cUxPTHd3SURKdldZOG1LRHpjc3ZFTmM4SjFKOVR6ZTVOSGRCREtzZFRSZXlEaGxTZjdHRjVuZF9uczZnTHlFTkRTa1FaMlNlT2dvR2VFQmY0SnZQV25LTFoxMnNPaHRGMEpKWEtJbHlheHAtbEpQWHV3Slg3YkEtbFJIc0NDZkNSejVqM1d1QUVPVW1EQlM0TW1WMjZxTWJ3T2NwWUdvV2szUjQtM0Q1aXJ6R29JYkVXVW4yajRDeUZndGJFRjM4Vjl0aWEzdkFuUWdYMk1V?oc=5",
+  "publisher": "ThePrint",
+  "published": "2022-02-02T08:00:00+00:00",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "companies": [
+   "simpl"
+  ],
+  "sources": [
+   "google"
+  ],
+  "outlets": [
+   "ThePrint"
+  ],
+  "relevance": {
+   "simpl": "headline"
   }
  },
  "cf000f522d72fdb0": {
@@ -8705,7 +8790,7 @@
   "publisher": "VCCircle",
   "published": "2021-12-01T08:00:00+00:00",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "companies": [
    "simpl"
   ],

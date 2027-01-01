@@ -2567,5 +2567,31 @@
   },
   "problems": [],
   "warnings": []
+ },
+ {
+  "run_at": "2027-01-01T10:01:13+00:00",
+  "status": "ok",
+  "fetched": 264,
+  "new": 4,
+  "per_company": {
+   "gokwik": {
+    "fetched": 117,
+    "new": 2
+   },
+   "shopflo": {
+    "fetched": 40,
+    "new": 0
+   },
+   "simpl": {
+    "fetched": 93,
+    "new": 1
+   },
+   "razorpay_magic": {
+    "fetched": 14,
+    "new": 1
+   }
+  },
+  "problems": [],
+  "warnings": []
  }
 ]
