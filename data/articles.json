@@ -1518,7 +1518,7 @@
   "publisher": "Social Samosa",
   "published": "2026-09-24T07:00:00+00:00",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-15",
+  "last_seen": "2027-01-02",
   "companies": [
    "gokwik"
   ],
@@ -2794,7 +2794,7 @@
   "publisher": "tradebrains",
   "published": "2026-04-29T22:10:00+00:00",
   "first_seen": "2026-12-19",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "companies": [
    "shopflo"
   ],
@@ -3506,7 +3506,7 @@
   "publisher": "CXO Digitalpulse",
   "published": "2026-03-10T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-02",
   "companies": [
    "gokwik"
   ],
@@ -3571,7 +3571,7 @@
   "publisher": "Social Samosa",
   "published": "2026-03-09T07:00:00+00:00",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-28",
+  "last_seen": "2027-01-02",
   "companies": [
    "gokwik"
   ],
@@ -4268,7 +4268,7 @@
   "publisher": "Business Today",
   "published": "2025-09-26T07:00:00+00:00",
   "first_seen": "2026-11-13",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "companies": [
    "simpl"
   ],
@@ -8119,6 +8119,27 @@
    "shopflo": "headline"
   }
  },
+ "2d1878f662a5d879": {
+  "id": "2d1878f662a5d879",
+  "title": "GoKwik raises $35 million in Series B",
+  "url": "https://www.thehindubusinessline.com/companies/gokwik-raises-35-million-in-series-b/article65404410.ece",
+  "publisher": "Business Line",
+  "published": "2022-05-10T23:51:00+00:00",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "companies": [
+   "gokwik"
+  ],
+  "sources": [
+   "bing"
+  ],
+  "outlets": [
+   "Business Line"
+  ],
+  "relevance": {
+   "gokwik": "headline"
+  }
+ },
  "4e30dc783a2050e3": {
   "id": "4e30dc783a2050e3",
   "title": "E-commerce enablement platform GoKwik raises $35 mn for expansion",
@@ -8599,7 +8620,7 @@
   "publisher": "Fortune India",
   "published": "2022-01-10T08:00:00+00:00",
   "first_seen": "2026-11-15",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "companies": [
    "simpl"
   ],
